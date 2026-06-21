@@ -1,0 +1,147 @@
+team,period_id,period_type,start_datetime,end_datetime,start_timezone,end_timezone,opponent,home_away,host_city,origin_city,destination_city,notes
+MIL,MIL_001,TDP,2024-10-22 21:00,2024-10-23 01:30,America/Chicago,America/New_York,,,,Milwaukee,Philadelphia,inferred travel from Basketball-Reference schedule before game vs PHI
+MIL,MIL_002,GDP,2024-10-23 19:30,2024-10-23 21:58,America/New_York,America/New_York,PHI,AWAY,Philadelphia,,,Basketball-Reference schedule; LOG=2:28; arena=Wells Fargo Center
+MIL,MIL_003,TDP,2024-10-24 22:30,2024-10-25 01:00,America/New_York,America/Chicago,,,,Philadelphia,Milwaukee,inferred travel from Basketball-Reference schedule before game vs CHI
+MIL,MIL_004,GDP,2024-10-25 19:00,2024-10-25 21:13,America/Chicago,America/Chicago,CHI,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:13; arena=Fiserv Forum
+MIL,MIL_005,TDP,2024-10-26 19:30,2024-10-27 00:00,America/Chicago,America/New_York,,,,Milwaukee,Brooklyn,inferred travel from Basketball-Reference schedule before game vs BKN
+MIL,MIL_006,GDP,2024-10-27 18:00,2024-10-27 20:19,America/New_York,America/New_York,BKN,AWAY,Brooklyn,,,Basketball-Reference schedule; LOG=2:19; arena=Barclays Center
+MIL,MIL_007,TDP,2024-10-27 23:00,2024-10-28 01:30,America/New_York,America/New_York,,,,Brooklyn,Boston,inferred travel from Basketball-Reference schedule before game vs BOS
+MIL,MIL_008,GDP,2024-10-28 19:30,2024-10-28 21:48,America/New_York,America/New_York,BOS,AWAY,Boston,,,Basketball-Reference schedule; LOG=2:18; arena=TD Garden
+MIL,MIL_009,TDP,2024-10-30 22:30,2024-10-31 01:00,America/New_York,America/Chicago,,,,Boston,Memphis,inferred travel from Basketball-Reference schedule before game vs MEM
+MIL,MIL_010,GDP,2024-10-31 19:00,2024-10-31 21:12,America/Chicago,America/Chicago,MEM,AWAY,Memphis,,,Basketball-Reference schedule; LOG=2:12; arena=FedEx Forum
+MIL,MIL_011,TDP,2024-11-01 22:30,2024-11-02 01:00,America/Chicago,America/Chicago,,,,Memphis,Milwaukee,inferred travel from Basketball-Reference schedule before game vs CLE
+MIL,MIL_012,GDP,2024-11-02 19:00,2024-11-02 21:15,America/Chicago,America/Chicago,CLE,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:15; arena=Fiserv Forum
+MIL,MIL_013,TDP,2024-11-03 20:30,2024-11-04 01:00,America/Chicago,America/New_York,,,,Milwaukee,Cleveland,inferred travel from Basketball-Reference schedule before game vs CLE
+MIL,MIL_014,GDP,2024-11-04 19:00,2024-11-04 21:02,America/New_York,America/New_York,CLE,AWAY,Cleveland,,,Basketball-Reference schedule; LOG=2:02; arena=Rocket Arena
+MIL,MIL_015,TDP,2024-11-06 22:30,2024-11-07 01:00,America/New_York,America/Chicago,,,,Cleveland,Milwaukee,inferred travel from Basketball-Reference schedule before game vs UTA
+MIL,MIL_016,GDP,2024-11-07 19:00,2024-11-07 21:14,America/Chicago,America/Chicago,UTA,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:14; arena=Fiserv Forum
+MIL,MIL_017,TDP,2024-11-07 23:14,2024-11-08 03:44,America/Chicago,America/New_York,,,,Milwaukee,New York,inferred travel from Basketball-Reference schedule before game vs NYK
+MIL,MIL_018,GDP,2024-11-08 19:30,2024-11-08 21:37,America/New_York,America/New_York,NYK,AWAY,New York,,,Basketball-Reference schedule; LOG=2:07; arena=Madison Square Garden (IV)
+MIL,MIL_019,TDP,2024-11-09 18:00,2024-11-09 20:30,America/New_York,America/Chicago,,,,New York,Milwaukee,inferred travel from Basketball-Reference schedule before game vs BOS
+MIL,MIL_020,GDP,2024-11-10 14:30,2024-11-10 16:46,America/Chicago,America/Chicago,BOS,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:16; arena=Fiserv Forum
+MIL,MIL_021,GDP,2024-11-12 19:00,2024-11-12 21:14,America/Chicago,America/Chicago,TOR,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:14; arena=Fiserv Forum; notes=NBA Cup
+MIL,MIL_022,GDP,2024-11-13 19:00,2024-11-13 21:43,America/Chicago,America/Chicago,DET,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:43; arena=Fiserv Forum; notes=OT
+MIL,MIL_023,TDP,2024-11-15 16:30,2024-11-15 21:00,America/Chicago,America/New_York,,,,Milwaukee,Charlotte,inferred travel from Basketball-Reference schedule before game vs CHA
+MIL,MIL_024,GDP,2024-11-16 15:00,2024-11-16 17:15,America/New_York,America/New_York,CHA,AWAY,Charlotte,,,Basketball-Reference schedule; LOG=2:15; arena=Spectrum Center
+MIL,MIL_025,TDP,2024-11-17 22:30,2024-11-18 01:00,America/New_York,America/Chicago,,,,Charlotte,Milwaukee,inferred travel from Basketball-Reference schedule before game vs HOU
+MIL,MIL_026,GDP,2024-11-18 19:00,2024-11-18 21:12,America/Chicago,America/Chicago,HOU,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:12; arena=Fiserv Forum
+MIL,MIL_027,GDP,2024-11-20 18:30,2024-11-20 20:48,America/Chicago,America/Chicago,CHI,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:18; arena=Fiserv Forum
+MIL,MIL_028,GDP,2024-11-22 19:00,2024-11-22 21:16,America/Chicago,America/Chicago,IND,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:16; arena=Fiserv Forum; notes=NBA Cup
+MIL,MIL_029,GDP,2024-11-23 19:00,2024-11-23 21:21,America/Chicago,America/Chicago,CHA,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:21; arena=Fiserv Forum
+MIL,MIL_030,TDP,2024-11-25 21:00,2024-11-26 01:30,America/Chicago,America/New_York,,,,Milwaukee,Miami,inferred travel from Basketball-Reference schedule before game vs MIA
+MIL,MIL_031,GDP,2024-11-26 19:30,2024-11-26 21:51,America/New_York,America/New_York,MIA,AWAY,Miami,,,Basketball-Reference schedule; LOG=2:21; arena=Kaseya Center; notes=NBA Cup
+MIL,MIL_032,TDP,2024-11-29 22:30,2024-11-30 01:00,America/New_York,America/Chicago,,,,Miami,Milwaukee,inferred travel from Basketball-Reference schedule before game vs WAS
+MIL,MIL_033,GDP,2024-11-30 19:00,2024-11-30 21:20,America/Chicago,America/Chicago,WAS,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:20; arena=Fiserv Forum
+MIL,MIL_034,TDP,2024-12-02 20:30,2024-12-03 01:00,America/Chicago,America/New_York,,,,Milwaukee,Detroit,inferred travel from Basketball-Reference schedule before game vs DET
+MIL,MIL_035,GDP,2024-12-03 19:00,2024-12-03 21:10,America/New_York,America/New_York,DET,AWAY,Detroit,,,Basketball-Reference schedule; LOG=2:10; arena=Little Caesars Arena; notes=NBA Cup
+MIL,MIL_036,TDP,2024-12-03 23:10,2024-12-04 01:40,America/New_York,America/Chicago,,,,Detroit,Milwaukee,inferred travel from Basketball-Reference schedule before game vs ATL
+MIL,MIL_037,GDP,2024-12-04 19:00,2024-12-04 21:21,America/Chicago,America/Chicago,ATL,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:21; arena=Fiserv Forum
+MIL,MIL_038,TDP,2024-12-05 21:00,2024-12-06 01:30,America/Chicago,America/New_York,,,,Milwaukee,Boston,inferred travel from Basketball-Reference schedule before game vs BOS
+MIL,MIL_039,GDP,2024-12-06 19:30,2024-12-06 21:46,America/New_York,America/New_York,BOS,AWAY,Boston,,,Basketball-Reference schedule; LOG=2:16; arena=TD Garden
+MIL,MIL_040,TDP,2024-12-07 19:00,2024-12-07 21:30,America/New_York,America/New_York,,,,Boston,Brooklyn,inferred travel from Basketball-Reference schedule before game vs BKN
+MIL,MIL_041,GDP,2024-12-08 15:30,2024-12-08 17:49,America/New_York,America/New_York,BKN,AWAY,Brooklyn,,,Basketball-Reference schedule; LOG=2:19; arena=Barclays Center
+MIL,MIL_042,TDP,2024-12-09 21:30,2024-12-10 00:00,America/New_York,America/Chicago,,,,Brooklyn,Milwaukee,inferred travel from Basketball-Reference schedule before game vs ORL
+MIL,MIL_043,GDP,2024-12-10 18:00,2024-12-10 20:35,America/Chicago,America/Chicago,ORL,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:35; arena=Fiserv Forum; notes=NBA Cup
+MIL,MIL_044,TDP,2024-12-13 17:00,2024-12-13 19:30,America/Chicago,America/Los_Angeles,,,,Milwaukee,Las Vegas,inferred travel from Basketball-Reference schedule before game vs ATL
+MIL,MIL_045,GDP,2024-12-14 13:30,2024-12-14 16:00,America/Los_Angeles,America/Los_Angeles,ATL,HOME,Las Vegas,,,Basketball-Reference schedule; LOG=2:30; arena=T-Mobile Arena; notes=NBA Cup
+MIL,MIL_046,TDP,2024-12-19 17:00,2024-12-20 01:30,America/Los_Angeles,America/New_York,,,,Las Vegas,Cleveland,inferred travel from Basketball-Reference schedule before game vs CLE
+MIL,MIL_047,GDP,2024-12-20 19:30,2024-12-20 21:33,America/New_York,America/New_York,CLE,AWAY,Cleveland,,,Basketball-Reference schedule; LOG=2:03; arena=Rocket Arena
+MIL,MIL_048,TDP,2024-12-20 23:33,2024-12-21 02:03,America/New_York,America/Chicago,,,,Cleveland,Milwaukee,inferred travel from Basketball-Reference schedule before game vs WAS
+MIL,MIL_049,GDP,2024-12-21 19:00,2024-12-21 20:54,America/Chicago,America/Chicago,WAS,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=1:54; arena=Fiserv Forum
+MIL,MIL_050,TDP,2024-12-22 22:30,2024-12-23 01:00,America/Chicago,America/Chicago,,,,Milwaukee,Chicago,inferred travel from Basketball-Reference schedule before game vs CHI
+MIL,MIL_051,GDP,2024-12-23 19:00,2024-12-23 21:02,America/Chicago,America/Chicago,CHI,AWAY,Chicago,,,Basketball-Reference schedule; LOG=2:02; arena=United Center
+MIL,MIL_052,TDP,2024-12-25 22:30,2024-12-26 01:00,America/Chicago,America/Chicago,,,,Chicago,Milwaukee,inferred travel from Basketball-Reference schedule before game vs BKN
+MIL,MIL_053,GDP,2024-12-26 19:00,2024-12-26 21:16,America/Chicago,America/Chicago,BKN,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:16; arena=Fiserv Forum
+MIL,MIL_054,TDP,2024-12-27 22:30,2024-12-28 01:00,America/Chicago,America/Chicago,,,,Milwaukee,Chicago,inferred travel from Basketball-Reference schedule before game vs CHI
+MIL,MIL_055,GDP,2024-12-28 19:00,2024-12-28 21:10,America/Chicago,America/Chicago,CHI,AWAY,Chicago,,,Basketball-Reference schedule; LOG=2:10; arena=United Center
+MIL,MIL_056,TDP,2024-12-30 16:30,2024-12-30 21:00,America/Chicago,America/Indiana/Indianapolis,,,,Chicago,Indianapolis,inferred travel from Basketball-Reference schedule before game vs IND
+MIL,MIL_057,GDP,2024-12-31 15:00,2024-12-31 17:24,America/Indiana/Indianapolis,America/Indiana/Indianapolis,IND,AWAY,Indianapolis,,,Basketball-Reference schedule; LOG=2:24; arena=Gainbridge Fieldhouse
+MIL,MIL_058,TDP,2025-01-01 22:30,2025-01-02 01:00,America/Indiana/Indianapolis,America/Chicago,,,,Indianapolis,Milwaukee,inferred travel from Basketball-Reference schedule before game vs BKN
+MIL,MIL_059,GDP,2025-01-02 19:00,2025-01-02 21:27,America/Chicago,America/Chicago,BKN,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:27; arena=Fiserv Forum
+MIL,MIL_060,GDP,2025-01-04 19:00,2025-01-04 21:01,America/Chicago,America/Chicago,POR,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:01; arena=Fiserv Forum
+MIL,MIL_061,TDP,2025-01-05 21:00,2025-01-06 01:30,America/Chicago,America/Toronto,,,,Milwaukee,Toronto,inferred travel from Basketball-Reference schedule before game vs TOR
+MIL,MIL_062,GDP,2025-01-06 19:30,2025-01-06 21:35,America/Toronto,America/Toronto,TOR,AWAY,Toronto,,,Basketball-Reference schedule; LOG=2:05; arena=Scotiabank Arena
+MIL,MIL_063,TDP,2025-01-08 00:00,2025-01-08 02:30,America/Toronto,America/Chicago,,,,Toronto,Milwaukee,inferred travel from Basketball-Reference schedule before game vs SAS
+MIL,MIL_064,GDP,2025-01-08 20:30,2025-01-08 22:40,America/Chicago,America/Chicago,SAS,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:10; arena=Fiserv Forum
+MIL,MIL_065,TDP,2025-01-09 20:30,2025-01-10 01:00,America/Chicago,America/New_York,,,,Milwaukee,Orlando,inferred travel from Basketball-Reference schedule before game vs ORL
+MIL,MIL_066,GDP,2025-01-10 19:00,2025-01-10 21:24,America/New_York,America/New_York,ORL,AWAY,Orlando,,,Basketball-Reference schedule; LOG=2:24; arena=Kia Center
+MIL,MIL_067,TDP,2025-01-11 18:30,2025-01-11 21:00,America/New_York,America/New_York,,,,Orlando,New York,inferred travel from Basketball-Reference schedule before game vs NYK
+MIL,MIL_068,GDP,2025-01-12 15:00,2025-01-12 17:14,America/New_York,America/New_York,NYK,AWAY,New York,,,Basketball-Reference schedule; LOG=2:14; arena=Madison Square Garden (IV)
+MIL,MIL_069,TDP,2025-01-13 22:30,2025-01-14 01:00,America/New_York,America/Chicago,,,,New York,Milwaukee,inferred travel from Basketball-Reference schedule before game vs SAC
+MIL,MIL_070,GDP,2025-01-14 19:00,2025-01-14 21:08,America/Chicago,America/Chicago,SAC,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:08; arena=Fiserv Forum
+MIL,MIL_071,GDP,2025-01-15 19:00,2025-01-15 21:13,America/Chicago,America/Chicago,ORL,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:13; arena=Fiserv Forum
+MIL,MIL_072,GDP,2025-01-17 19:00,2025-01-17 21:17,America/Chicago,America/Chicago,TOR,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:17; arena=Fiserv Forum
+MIL,MIL_073,GDP,2025-01-19 18:00,2025-01-19 20:09,America/Chicago,America/Chicago,PHI,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:09; arena=Fiserv Forum
+MIL,MIL_074,GDP,2025-01-23 19:30,2025-01-23 21:46,America/Chicago,America/Chicago,MIA,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:16; arena=Fiserv Forum
+MIL,MIL_075,TDP,2025-01-24 23:00,2025-01-25 01:30,America/Chicago,America/Los_Angeles,,,,Milwaukee,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAC
+MIL,MIL_076,GDP,2025-01-25 19:30,2025-01-25 21:52,America/Los_Angeles,America/Los_Angeles,LAC,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:22; arena=Intuit Dome
+MIL,MIL_077,TDP,2025-01-26 20:30,2025-01-27 01:00,America/Los_Angeles,America/Denver,,,,Los Angeles,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs UTA
+MIL,MIL_078,GDP,2025-01-27 19:00,2025-01-27 21:13,America/Denver,America/Denver,UTA,AWAY,Salt Lake City,,,Basketball-Reference schedule; LOG=2:13; arena=Delta Center
+MIL,MIL_079,TDP,2025-01-27 23:13,2025-01-28 01:43,America/Denver,America/Los_Angeles,,,,Salt Lake City,Portland,inferred travel from Basketball-Reference schedule before game vs POR
+MIL,MIL_080,GDP,2025-01-28 19:00,2025-01-28 21:20,America/Los_Angeles,America/Los_Angeles,POR,AWAY,Portland,,,Basketball-Reference schedule; LOG=2:20; arena=Moda Center
+MIL,MIL_081,TDP,2025-01-30 18:30,2025-01-31 01:00,America/Los_Angeles,America/Chicago,,,,Portland,San Antonio,inferred travel from Basketball-Reference schedule before game vs SAS
+MIL,MIL_082,GDP,2025-01-31 19:00,2025-01-31 21:21,America/Chicago,America/Chicago,SAS,AWAY,San Antonio,,,Basketball-Reference schedule; LOG=2:21; arena=Frost Bank Center
+MIL,MIL_083,TDP,2025-02-01 23:00,2025-02-02 01:30,America/Chicago,America/Chicago,,,,San Antonio,Milwaukee,inferred travel from Basketball-Reference schedule before game vs MEM
+MIL,MIL_084,GDP,2025-02-02 19:30,2025-02-02 21:48,America/Chicago,America/Chicago,MEM,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:18; arena=Fiserv Forum
+MIL,MIL_085,TDP,2025-02-02 23:48,2025-02-03 02:18,America/Chicago,America/Chicago,,,,Milwaukee,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs OKC
+MIL,MIL_086,GDP,2025-02-03 19:00,2025-02-03 21:00,America/Chicago,America/Chicago,OKC,AWAY,Oklahoma City,,,Basketball-Reference schedule; LOG=2:00; arena=Paycom Center
+MIL,MIL_087,TDP,2025-02-04 20:30,2025-02-05 01:00,America/Chicago,America/New_York,,,,Oklahoma City,Charlotte,inferred travel from Basketball-Reference schedule before game vs CHA
+MIL,MIL_088,GDP,2025-02-05 19:00,2025-02-05 21:00,America/New_York,America/New_York,CHA,AWAY,Charlotte,,,Basketball-Reference schedule; LOG=2:00; arena=Spectrum Center
+MIL,MIL_089,TDP,2025-02-06 23:00,2025-02-07 01:30,America/New_York,America/New_York,,,,Charlotte,Atlanta,inferred travel from Basketball-Reference schedule before game vs ATL
+MIL,MIL_090,GDP,2025-02-07 19:30,2025-02-07 21:41,America/New_York,America/New_York,ATL,AWAY,Atlanta,,,Basketball-Reference schedule; LOG=2:11; arena=State Farm Arena
+MIL,MIL_091,TDP,2025-02-08 16:30,2025-02-08 19:00,America/New_York,America/Chicago,,,,Atlanta,Milwaukee,inferred travel from Basketball-Reference schedule before game vs PHI
+MIL,MIL_092,GDP,2025-02-09 13:00,2025-02-09 15:20,America/Chicago,America/Chicago,PHI,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:20; arena=Fiserv Forum
+MIL,MIL_093,GDP,2025-02-10 19:00,2025-02-10 21:23,America/Chicago,America/Chicago,GSW,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:23; arena=Fiserv Forum
+MIL,MIL_094,TDP,2025-02-11 22:30,2025-02-12 01:00,America/Chicago,America/Chicago,,,,Milwaukee,Minneapolis,inferred travel from Basketball-Reference schedule before game vs MIN
+MIL,MIL_095,GDP,2025-02-12 19:00,2025-02-12 21:06,America/Chicago,America/Chicago,MIN,AWAY,Minneapolis,,,Basketball-Reference schedule; LOG=2:06; arena=Target Center
+MIL,MIL_096,TDP,2025-02-19 22:30,2025-02-20 01:00,America/Chicago,America/Chicago,,,,Minneapolis,Milwaukee,inferred travel from Basketball-Reference schedule before game vs LAC
+MIL,MIL_097,GDP,2025-02-20 19:00,2025-02-20 21:20,America/Chicago,America/Chicago,LAC,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:20; arena=Fiserv Forum
+MIL,MIL_098,TDP,2025-02-20 23:20,2025-02-21 03:50,America/Chicago,America/New_York,,,,Milwaukee,Washington,inferred travel from Basketball-Reference schedule before game vs WAS
+MIL,MIL_099,GDP,2025-02-21 19:00,2025-02-21 21:23,America/New_York,America/New_York,WAS,AWAY,Washington,,,Basketball-Reference schedule; LOG=2:23; arena=Capital One Arena
+MIL,MIL_100,TDP,2025-02-22 20:30,2025-02-22 23:00,America/New_York,America/Chicago,,,,Washington,Milwaukee,inferred travel from Basketball-Reference schedule before game vs MIA
+MIL,MIL_101,GDP,2025-02-23 17:00,2025-02-23 19:18,America/Chicago,America/Chicago,MIA,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:18; arena=Fiserv Forum
+MIL,MIL_102,TDP,2025-02-24 22:30,2025-02-25 01:00,America/Chicago,America/Chicago,,,,Milwaukee,Houston,inferred travel from Basketball-Reference schedule before game vs HOU
+MIL,MIL_103,GDP,2025-02-25 19:00,2025-02-25 21:14,America/Chicago,America/Chicago,HOU,AWAY,Houston,,,Basketball-Reference schedule; LOG=2:14; arena=Toyota Center
+MIL,MIL_104,TDP,2025-02-26 22:30,2025-02-27 01:00,America/Chicago,America/Chicago,,,,Houston,Milwaukee,inferred travel from Basketball-Reference schedule before game vs DEN
+MIL,MIL_105,GDP,2025-02-27 19:00,2025-02-27 21:15,America/Chicago,America/Chicago,DEN,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:15; arena=Fiserv Forum
+MIL,MIL_106,TDP,2025-02-28 23:00,2025-03-01 01:30,America/Chicago,America/Chicago,,,,Milwaukee,Dallas,inferred travel from Basketball-Reference schedule before game vs DAL
+MIL,MIL_107,GDP,2025-03-01 19:30,2025-03-01 21:46,America/Chicago,America/Chicago,DAL,AWAY,Dallas,,,Basketball-Reference schedule; LOG=2:16; arena=American Airlines Center
+MIL,MIL_108,TDP,2025-03-03 21:00,2025-03-04 01:30,America/Chicago,America/New_York,,,,Dallas,Atlanta,inferred travel from Basketball-Reference schedule before game vs ATL
+MIL,MIL_109,GDP,2025-03-04 19:30,2025-03-04 21:42,America/New_York,America/New_York,ATL,AWAY,Atlanta,,,Basketball-Reference schedule; LOG=2:12; arena=State Farm Arena
+MIL,MIL_110,TDP,2025-03-04 23:42,2025-03-05 02:12,America/New_York,America/Chicago,,,,Atlanta,Milwaukee,inferred travel from Basketball-Reference schedule before game vs DAL
+MIL,MIL_111,GDP,2025-03-05 19:00,2025-03-05 20:55,America/Chicago,America/Chicago,DAL,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=1:55; arena=Fiserv Forum
+MIL,MIL_112,GDP,2025-03-08 19:00,2025-03-08 21:27,America/Chicago,America/Chicago,ORL,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:27; arena=Fiserv Forum
+MIL,MIL_113,GDP,2025-03-09 19:00,2025-03-09 21:12,America/Chicago,America/Chicago,CLE,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:12; arena=Fiserv Forum
+MIL,MIL_114,TDP,2025-03-10 21:00,2025-03-11 01:30,America/Chicago,America/Indiana/Indianapolis,,,,Milwaukee,Indianapolis,inferred travel from Basketball-Reference schedule before game vs IND
+MIL,MIL_115,GDP,2025-03-11 19:30,2025-03-11 22:00,America/Indiana/Indianapolis,America/Indiana/Indianapolis,IND,AWAY,Indianapolis,,,Basketball-Reference schedule; LOG=2:30; arena=Gainbridge Fieldhouse
+MIL,MIL_116,TDP,2025-03-12 22:00,2025-03-13 00:30,America/Indiana/Indianapolis,America/Chicago,,,,Indianapolis,Milwaukee,inferred travel from Basketball-Reference schedule before game vs LAL
+MIL,MIL_117,GDP,2025-03-13 18:30,2025-03-13 20:55,America/Chicago,America/Chicago,LAL,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:25; arena=Fiserv Forum
+MIL,MIL_118,GDP,2025-03-15 19:00,2025-03-15 21:19,America/Chicago,America/Chicago,IND,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:19; arena=Fiserv Forum
+MIL,MIL_119,GDP,2025-03-16 20:00,2025-03-16 22:30,America/Chicago,America/Chicago,OKC,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:30; arena=Fiserv Forum
+MIL,MIL_120,TDP,2025-03-17 22:30,2025-03-18 01:00,America/Chicago,America/Los_Angeles,,,,Milwaukee,San Francisco,inferred travel from Basketball-Reference schedule before game vs GSW
+MIL,MIL_121,GDP,2025-03-18 19:00,2025-03-18 21:32,America/Los_Angeles,America/Los_Angeles,GSW,AWAY,San Francisco,,,Basketball-Reference schedule; LOG=2:32; arena=Chase Center
+MIL,MIL_122,TDP,2025-03-19 23:00,2025-03-20 01:30,America/Los_Angeles,America/Los_Angeles,,,,San Francisco,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAL
+MIL,MIL_123,GDP,2025-03-20 19:30,2025-03-20 21:40,America/Los_Angeles,America/Los_Angeles,LAL,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:10; arena=Crypto.com Arena
+MIL,MIL_124,TDP,2025-03-21 22:30,2025-03-22 01:00,America/Los_Angeles,America/Los_Angeles,,,,Los Angeles,Sacramento,inferred travel from Basketball-Reference schedule before game vs SAC
+MIL,MIL_125,GDP,2025-03-22 19:00,2025-03-22 21:10,America/Los_Angeles,America/Los_Angeles,SAC,AWAY,Sacramento,,,Basketball-Reference schedule; LOG=2:10; arena=Golden 1 Center
+MIL,MIL_126,TDP,2025-03-23 21:30,2025-03-24 01:00,America/Los_Angeles,America/Phoenix,,,,Sacramento,Phoenix,inferred travel from Basketball-Reference schedule before game vs PHX
+MIL,MIL_127,GDP,2025-03-24 19:00,2025-03-24 21:24,America/Phoenix,America/Phoenix,PHX,AWAY,Phoenix,,,Basketball-Reference schedule; LOG=2:24; arena=Footprint Center
+MIL,MIL_128,TDP,2025-03-25 21:30,2025-03-26 01:00,America/Phoenix,America/Denver,,,,Phoenix,Denver,inferred travel from Basketball-Reference schedule before game vs DEN
+MIL,MIL_129,GDP,2025-03-26 19:00,2025-03-26 21:04,America/Denver,America/Denver,DEN,AWAY,Denver,,,Basketball-Reference schedule; LOG=2:04; arena=Ball Arena
+MIL,MIL_130,TDP,2025-03-27 20:30,2025-03-28 01:00,America/Denver,America/Chicago,,,,Denver,Milwaukee,inferred travel from Basketball-Reference schedule before game vs NYK
+MIL,MIL_131,GDP,2025-03-28 19:00,2025-03-28 21:09,America/Chicago,America/Chicago,NYK,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:09; arena=Fiserv Forum
+MIL,MIL_132,GDP,2025-03-30 18:00,2025-03-30 20:26,America/Chicago,America/Chicago,ATL,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:26; arena=Fiserv Forum
+MIL,MIL_133,GDP,2025-04-01 18:30,2025-04-01 20:58,America/Chicago,America/Chicago,PHX,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:28; arena=Fiserv Forum
+MIL,MIL_134,TDP,2025-04-02 20:30,2025-04-03 01:00,America/Chicago,America/New_York,,,,Milwaukee,Philadelphia,inferred travel from Basketball-Reference schedule before game vs PHI
+MIL,MIL_135,GDP,2025-04-03 19:00,2025-04-03 21:13,America/New_York,America/New_York,PHI,AWAY,Philadelphia,,,Basketball-Reference schedule; LOG=2:13; arena=Wells Fargo Center
+MIL,MIL_136,TDP,2025-04-04 23:30,2025-04-05 02:00,America/New_York,America/New_York,,,,Philadelphia,Miami,inferred travel from Basketball-Reference schedule before game vs MIA
+MIL,MIL_137,GDP,2025-04-05 20:00,2025-04-05 22:33,America/New_York,America/New_York,MIA,AWAY,Miami,,,Basketball-Reference schedule; LOG=2:33; arena=Kaseya Center; notes=OT
+MIL,MIL_138,TDP,2025-04-06 00:33,2025-04-06 03:03,America/New_York,America/Chicago,,,,Miami,New Orleans,inferred travel from Basketball-Reference schedule before game vs NOP
+MIL,MIL_139,GDP,2025-04-06 19:30,2025-04-06 21:36,America/Chicago,America/Chicago,NOP,AWAY,New Orleans,,,Basketball-Reference schedule; LOG=2:06; arena=Smoothie King Center
+MIL,MIL_140,TDP,2025-04-07 22:30,2025-04-08 01:00,America/Chicago,America/Chicago,,,,New Orleans,Milwaukee,inferred travel from Basketball-Reference schedule before game vs MIN
+MIL,MIL_141,GDP,2025-04-08 19:00,2025-04-08 21:17,America/Chicago,America/Chicago,MIN,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:17; arena=Fiserv Forum
+MIL,MIL_142,GDP,2025-04-10 19:00,2025-04-10 21:06,America/Chicago,America/Chicago,NOP,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:06; arena=Fiserv Forum
+MIL,MIL_143,TDP,2025-04-10 23:06,2025-04-11 03:36,America/Chicago,America/New_York,,,,Milwaukee,Detroit,inferred travel from Basketball-Reference schedule before game vs DET
+MIL,MIL_144,GDP,2025-04-11 19:00,2025-04-11 21:21,America/New_York,America/New_York,DET,AWAY,Detroit,,,Basketball-Reference schedule; LOG=2:21; arena=Little Caesars Arena
+MIL,MIL_145,TDP,2025-04-12 15:30,2025-04-12 18:00,America/New_York,America/Chicago,,,,Detroit,Milwaukee,inferred travel from Basketball-Reference schedule before game vs DET
+MIL,MIL_146,GDP,2025-04-13 12:00,2025-04-13 14:23,America/Chicago,America/Chicago,DET,HOME,Milwaukee,,,Basketball-Reference schedule; LOG=2:23; arena=Fiserv Forum; notes=OT

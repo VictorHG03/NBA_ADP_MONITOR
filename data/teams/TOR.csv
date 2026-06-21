@@ -1,0 +1,139 @@
+team,period_id,period_type,start_datetime,end_datetime,start_timezone,end_timezone,opponent,home_away,host_city,origin_city,destination_city,notes
+TOR,TOR_001,GDP,2024-10-23 19:30,2024-10-23 21:48,America/Toronto,America/Toronto,CLE,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:18; arena=Scotiabank Arena
+TOR,TOR_002,GDP,2024-10-25 19:00,2024-10-25 21:47,America/Toronto,America/Toronto,PHI,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:47; arena=Scotiabank Arena
+TOR,TOR_003,TDP,2024-10-25 23:47,2024-10-26 02:17,America/Toronto,America/Chicago,,,,Toronto,Minneapolis,inferred travel from Basketball-Reference schedule before game vs MIN
+TOR,TOR_004,GDP,2024-10-26 19:00,2024-10-26 21:12,America/Chicago,America/Chicago,MIN,AWAY,Minneapolis,,,Basketball-Reference schedule; LOG=2:12; arena=Target Center
+TOR,TOR_005,TDP,2024-10-27 21:00,2024-10-28 01:30,America/Chicago,America/Toronto,,,,Minneapolis,Toronto,inferred travel from Basketball-Reference schedule before game vs DEN
+TOR,TOR_006,GDP,2024-10-28 19:30,2024-10-28 22:05,America/Toronto,America/Toronto,DEN,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:35; arena=Scotiabank Arena; notes=OT
+TOR,TOR_007,TDP,2024-10-29 22:30,2024-10-30 01:00,America/Toronto,America/New_York,,,,Toronto,Charlotte,inferred travel from Basketball-Reference schedule before game vs CHA
+TOR,TOR_008,GDP,2024-10-30 19:00,2024-10-30 21:18,America/New_York,America/New_York,CHA,AWAY,Charlotte,,,Basketball-Reference schedule; LOG=2:18; arena=Spectrum Center
+TOR,TOR_009,TDP,2024-10-31 23:00,2024-11-01 01:30,America/New_York,America/Toronto,,,,Charlotte,Toronto,inferred travel from Basketball-Reference schedule before game vs LAL
+TOR,TOR_010,GDP,2024-11-01 19:30,2024-11-01 21:55,America/Toronto,America/Toronto,LAL,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:25; arena=Scotiabank Arena
+TOR,TOR_011,GDP,2024-11-02 19:30,2024-11-02 22:28,America/Toronto,America/Toronto,SAC,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:58; arena=Scotiabank Arena; notes=OT
+TOR,TOR_012,TDP,2024-11-03 23:30,2024-11-04 02:00,America/Toronto,America/Denver,,,,Toronto,Denver,inferred travel from Basketball-Reference schedule before game vs DEN
+TOR,TOR_013,GDP,2024-11-04 20:00,2024-11-04 22:19,America/Denver,America/Denver,DEN,AWAY,Denver,,,Basketball-Reference schedule; LOG=2:19; arena=Ball Arena
+TOR,TOR_014,TDP,2024-11-05 22:30,2024-11-06 01:00,America/Denver,America/Los_Angeles,,,,Denver,Sacramento,inferred travel from Basketball-Reference schedule before game vs SAC
+TOR,TOR_015,GDP,2024-11-06 19:00,2024-11-06 21:11,America/Los_Angeles,America/Los_Angeles,SAC,AWAY,Sacramento,,,Basketball-Reference schedule; LOG=2:11; arena=Golden 1 Center
+TOR,TOR_016,TDP,2024-11-08 23:00,2024-11-09 01:30,America/Los_Angeles,America/Los_Angeles,,,,Sacramento,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAC
+TOR,TOR_017,GDP,2024-11-09 19:30,2024-11-09 21:53,America/Los_Angeles,America/Los_Angeles,LAC,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:23; arena=Intuit Dome
+TOR,TOR_018,GDP,2024-11-10 18:30,2024-11-10 20:55,America/Los_Angeles,America/Los_Angeles,LAL,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:25; arena=Crypto.com Arena
+TOR,TOR_019,TDP,2024-11-11 18:30,2024-11-12 01:00,America/Los_Angeles,America/Chicago,,,,Los Angeles,Milwaukee,inferred travel from Basketball-Reference schedule before game vs MIL
+TOR,TOR_020,GDP,2024-11-12 19:00,2024-11-12 21:14,America/Chicago,America/Chicago,MIL,AWAY,Milwaukee,,,Basketball-Reference schedule; LOG=2:14; arena=Fiserv Forum; notes=NBA Cup
+TOR,TOR_021,TDP,2024-11-14 20:30,2024-11-15 01:00,America/Chicago,America/Toronto,,,,Milwaukee,Toronto,inferred travel from Basketball-Reference schedule before game vs DET
+TOR,TOR_022,GDP,2024-11-15 19:00,2024-11-15 21:20,America/Toronto,America/Toronto,DET,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:20; arena=Scotiabank Arena; notes=NBA Cup
+TOR,TOR_023,TDP,2024-11-15 23:30,2024-11-16 02:00,America/Toronto,America/New_York,,,,Toronto,Boston,inferred travel from Basketball-Reference schedule before game vs BOS
+TOR,TOR_024,GDP,2024-11-16 20:00,2024-11-16 22:27,America/New_York,America/New_York,BOS,AWAY,Boston,,,Basketball-Reference schedule; LOG=2:27; arena=TD Garden; notes=OT
+TOR,TOR_025,TDP,2024-11-17 23:00,2024-11-18 01:30,America/New_York,America/Toronto,,,,Boston,Toronto,inferred travel from Basketball-Reference schedule before game vs IND
+TOR,TOR_026,GDP,2024-11-18 19:30,2024-11-18 21:46,America/Toronto,America/Toronto,IND,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:16; arena=Scotiabank Arena
+TOR,TOR_027,GDP,2024-11-21 19:30,2024-11-21 21:54,America/Toronto,America/Toronto,MIN,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:24; arena=Scotiabank Arena
+TOR,TOR_028,TDP,2024-11-23 23:00,2024-11-24 01:30,America/Toronto,America/New_York,,,,Toronto,Cleveland,inferred travel from Basketball-Reference schedule before game vs CLE
+TOR,TOR_029,GDP,2024-11-24 19:30,2024-11-24 21:47,America/New_York,America/New_York,CLE,AWAY,Cleveland,,,Basketball-Reference schedule; LOG=2:17; arena=Rocket Arena
+TOR,TOR_030,TDP,2024-11-24 23:47,2024-11-25 02:17,America/New_York,America/New_York,,,,Cleveland,Detroit,inferred travel from Basketball-Reference schedule before game vs DET
+TOR,TOR_031,GDP,2024-11-25 19:00,2024-11-25 21:24,America/New_York,America/New_York,DET,AWAY,Detroit,,,Basketball-Reference schedule; LOG=2:24; arena=Little Caesars Arena
+TOR,TOR_032,TDP,2024-11-26 22:30,2024-11-27 01:00,America/New_York,America/Chicago,,,,Detroit,New Orleans,inferred travel from Basketball-Reference schedule before game vs NOP
+TOR,TOR_033,GDP,2024-11-27 19:00,2024-11-27 21:00,America/Chicago,America/Chicago,NOP,AWAY,New Orleans,,,Basketball-Reference schedule; LOG=2:00; arena=Smoothie King Center
+TOR,TOR_034,TDP,2024-11-28 21:30,2024-11-29 02:00,America/Chicago,America/New_York,,,,New Orleans,Miami,inferred travel from Basketball-Reference schedule before game vs MIA
+TOR,TOR_035,GDP,2024-11-29 20:00,2024-11-29 22:13,America/New_York,America/New_York,MIA,AWAY,Miami,,,Basketball-Reference schedule; LOG=2:13; arena=Kaseya Center; notes=NBA Cup
+TOR,TOR_036,TDP,2024-11-30 21:30,2024-12-01 00:00,America/New_York,America/Toronto,,,,Miami,Toronto,inferred travel from Basketball-Reference schedule before game vs MIA
+TOR,TOR_037,GDP,2024-12-01 18:00,2024-12-01 20:16,America/Toronto,America/Toronto,MIA,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:16; arena=Scotiabank Arena
+TOR,TOR_038,GDP,2024-12-03 19:30,2024-12-03 21:47,America/Toronto,America/Toronto,IND,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:17; arena=Scotiabank Arena; notes=NBA Cup
+TOR,TOR_039,GDP,2024-12-05 19:30,2024-12-05 21:32,America/Toronto,America/Toronto,OKC,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:02; arena=Scotiabank Arena
+TOR,TOR_040,GDP,2024-12-07 19:30,2024-12-07 21:41,America/Toronto,America/Toronto,DAL,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:11; arena=Scotiabank Arena
+TOR,TOR_041,GDP,2024-12-09 19:30,2024-12-09 21:47,America/Toronto,America/Toronto,NYK,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:17; arena=Scotiabank Arena
+TOR,TOR_042,TDP,2024-12-11 23:00,2024-12-12 01:30,America/Toronto,America/New_York,,,,Toronto,Miami,inferred travel from Basketball-Reference schedule before game vs MIA
+TOR,TOR_043,GDP,2024-12-12 19:30,2024-12-12 21:44,America/New_York,America/New_York,MIA,AWAY,Miami,,,Basketball-Reference schedule; LOG=2:14; arena=Kaseya Center
+TOR,TOR_044,TDP,2024-12-15 23:00,2024-12-16 01:30,America/New_York,America/Toronto,,,,Miami,Toronto,inferred travel from Basketball-Reference schedule before game vs CHI
+TOR,TOR_045,GDP,2024-12-16 19:30,2024-12-16 21:55,America/Toronto,America/Toronto,CHI,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:25; arena=Scotiabank Arena
+TOR,TOR_046,GDP,2024-12-19 19:30,2024-12-19 21:50,America/Toronto,America/Toronto,BKN,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:20; arena=Scotiabank Arena
+TOR,TOR_047,GDP,2024-12-22 18:00,2024-12-22 20:14,America/Toronto,America/Toronto,HOU,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:14; arena=Scotiabank Arena
+TOR,TOR_048,TDP,2024-12-22 23:00,2024-12-23 01:30,America/Toronto,America/New_York,,,,Toronto,New York,inferred travel from Basketball-Reference schedule before game vs NYK
+TOR,TOR_049,GDP,2024-12-23 19:30,2024-12-23 21:49,America/New_York,America/New_York,NYK,AWAY,New York,,,Basketball-Reference schedule; LOG=2:19; arena=Madison Square Garden (IV)
+TOR,TOR_050,TDP,2024-12-25 22:30,2024-12-26 01:00,America/New_York,America/Chicago,,,,New York,Memphis,inferred travel from Basketball-Reference schedule before game vs MEM
+TOR,TOR_051,GDP,2024-12-26 19:00,2024-12-26 21:12,America/Chicago,America/Chicago,MEM,AWAY,Memphis,,,Basketball-Reference schedule; LOG=2:12; arena=FedEx Forum
+TOR,TOR_052,TDP,2024-12-28 19:30,2024-12-29 00:00,America/Chicago,America/Toronto,,,,Memphis,Toronto,inferred travel from Basketball-Reference schedule before game vs ATL
+TOR,TOR_053,GDP,2024-12-29 18:00,2024-12-29 20:18,America/Toronto,America/Toronto,ATL,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:18; arena=Scotiabank Arena
+TOR,TOR_054,TDP,2024-12-30 18:30,2024-12-30 21:00,America/Toronto,America/New_York,,,,Toronto,Boston,inferred travel from Basketball-Reference schedule before game vs BOS
+TOR,TOR_055,GDP,2024-12-31 15:00,2024-12-31 16:59,America/New_York,America/New_York,BOS,AWAY,Boston,,,Basketball-Reference schedule; LOG=1:59; arena=TD Garden
+TOR,TOR_056,TDP,2024-12-31 23:00,2025-01-01 01:30,America/New_York,America/Toronto,,,,Boston,Toronto,inferred travel from Basketball-Reference schedule before game vs BKN
+TOR,TOR_057,GDP,2025-01-01 19:30,2025-01-01 21:40,America/Toronto,America/Toronto,BKN,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:10; arena=Scotiabank Arena
+TOR,TOR_058,GDP,2025-01-03 19:30,2025-01-03 21:37,America/Toronto,America/Toronto,ORL,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:07; arena=Scotiabank Arena
+TOR,TOR_059,GDP,2025-01-06 19:30,2025-01-06 21:35,America/Toronto,America/Toronto,MIL,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:05; arena=Scotiabank Arena
+TOR,TOR_060,TDP,2025-01-07 23:00,2025-01-08 01:30,America/Toronto,America/New_York,,,,Toronto,New York,inferred travel from Basketball-Reference schedule before game vs NYK
+TOR,TOR_061,GDP,2025-01-08 19:30,2025-01-08 21:41,America/New_York,America/New_York,NYK,AWAY,New York,,,Basketball-Reference schedule; LOG=2:11; arena=Madison Square Garden (IV)
+TOR,TOR_062,TDP,2025-01-08 23:41,2025-01-09 02:11,America/New_York,America/New_York,,,,New York,Cleveland,inferred travel from Basketball-Reference schedule before game vs CLE
+TOR,TOR_063,GDP,2025-01-09 19:00,2025-01-09 21:08,America/New_York,America/New_York,CLE,AWAY,Cleveland,,,Basketball-Reference schedule; LOG=2:08; arena=Rocket Arena
+TOR,TOR_064,TDP,2025-01-10 22:30,2025-01-11 01:00,America/New_York,America/New_York,,,,Cleveland,Detroit,inferred travel from Basketball-Reference schedule before game vs DET
+TOR,TOR_065,GDP,2025-01-11 19:00,2025-01-11 21:15,America/New_York,America/New_York,DET,AWAY,Detroit,,,Basketball-Reference schedule; LOG=2:15; arena=Little Caesars Arena
+TOR,TOR_066,TDP,2025-01-12 23:00,2025-01-13 01:30,America/New_York,America/Toronto,,,,Detroit,Toronto,inferred travel from Basketball-Reference schedule before game vs GSW
+TOR,TOR_067,GDP,2025-01-13 19:30,2025-01-13 21:42,America/Toronto,America/Toronto,GSW,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:12; arena=Scotiabank Arena
+TOR,TOR_068,GDP,2025-01-15 19:30,2025-01-15 21:39,America/Toronto,America/Toronto,BOS,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:09; arena=Scotiabank Arena
+TOR,TOR_069,TDP,2025-01-16 22:30,2025-01-17 01:00,America/Toronto,America/Chicago,,,,Toronto,Milwaukee,inferred travel from Basketball-Reference schedule before game vs MIL
+TOR,TOR_070,GDP,2025-01-17 19:00,2025-01-17 21:17,America/Chicago,America/Chicago,MIL,AWAY,Milwaukee,,,Basketball-Reference schedule; LOG=2:17; arena=Fiserv Forum
+TOR,TOR_071,TDP,2025-01-20 21:00,2025-01-21 01:30,America/Chicago,America/Toronto,,,,Milwaukee,Toronto,inferred travel from Basketball-Reference schedule before game vs ORL
+TOR,TOR_072,GDP,2025-01-21 19:30,2025-01-21 21:43,America/Toronto,America/Toronto,ORL,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:13; arena=Scotiabank Arena
+TOR,TOR_073,TDP,2025-01-22 23:00,2025-01-23 01:30,America/Toronto,America/New_York,,,,Toronto,Atlanta,inferred travel from Basketball-Reference schedule before game vs ATL
+TOR,TOR_074,GDP,2025-01-23 19:30,2025-01-23 21:45,America/New_York,America/New_York,ATL,AWAY,Atlanta,,,Basketball-Reference schedule; LOG=2:15; arena=State Farm Arena
+TOR,TOR_075,GDP,2025-01-25 19:30,2025-01-25 21:51,America/New_York,America/New_York,ATL,AWAY,Atlanta,,,Basketball-Reference schedule; LOG=2:21; arena=State Farm Arena
+TOR,TOR_076,TDP,2025-01-26 23:00,2025-01-27 01:30,America/New_York,America/Toronto,,,,Atlanta,Toronto,inferred travel from Basketball-Reference schedule before game vs NOP
+TOR,TOR_077,GDP,2025-01-27 19:30,2025-01-27 21:47,America/Toronto,America/Toronto,NOP,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:17; arena=Scotiabank Arena
+TOR,TOR_078,TDP,2025-01-28 22:30,2025-01-29 01:00,America/Toronto,America/New_York,,,,Toronto,Washington,inferred travel from Basketball-Reference schedule before game vs WAS
+TOR,TOR_079,GDP,2025-01-29 19:00,2025-01-29 21:19,America/New_York,America/New_York,WAS,AWAY,Washington,,,Basketball-Reference schedule; LOG=2:19; arena=Capital One Arena
+TOR,TOR_080,TDP,2025-01-30 23:00,2025-01-31 01:30,America/New_York,America/Toronto,,,,Washington,Toronto,inferred travel from Basketball-Reference schedule before game vs CHI
+TOR,TOR_081,GDP,2025-01-31 19:30,2025-01-31 21:36,America/Toronto,America/Toronto,CHI,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:06; arena=Scotiabank Arena
+TOR,TOR_082,GDP,2025-02-02 15:30,2025-02-02 17:34,America/Toronto,America/Toronto,LAC,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:04; arena=Scotiabank Arena
+TOR,TOR_083,GDP,2025-02-04 19:30,2025-02-04 21:45,America/Toronto,America/Toronto,NYK,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:15; arena=Scotiabank Arena
+TOR,TOR_084,GDP,2025-02-05 19:30,2025-02-05 21:43,America/Toronto,America/Toronto,MEM,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:13; arena=Scotiabank Arena
+TOR,TOR_085,TDP,2025-02-06 22:30,2025-02-07 01:00,America/Toronto,America/Chicago,,,,Toronto,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs OKC
+TOR,TOR_086,GDP,2025-02-07 19:00,2025-02-07 21:18,America/Chicago,America/Chicago,OKC,AWAY,Oklahoma City,,,Basketball-Reference schedule; LOG=2:18; arena=Paycom Center
+TOR,TOR_087,TDP,2025-02-08 16:30,2025-02-08 19:00,America/Chicago,America/Chicago,,,,Oklahoma City,Houston,inferred travel from Basketball-Reference schedule before game vs HOU
+TOR,TOR_088,GDP,2025-02-09 13:00,2025-02-09 15:18,America/Chicago,America/Chicago,HOU,AWAY,Houston,,,Basketball-Reference schedule; LOG=2:18; arena=Toyota Center
+TOR,TOR_089,TDP,2025-02-10 20:30,2025-02-11 01:00,America/Chicago,America/New_York,,,,Houston,Philadelphia,inferred travel from Basketball-Reference schedule before game vs PHI
+TOR,TOR_090,GDP,2025-02-11 19:00,2025-02-11 21:08,America/New_York,America/New_York,PHI,AWAY,Philadelphia,,,Basketball-Reference schedule; LOG=2:08; arena=Wells Fargo Center
+TOR,TOR_091,TDP,2025-02-11 23:08,2025-02-12 01:38,America/New_York,America/Toronto,,,,Philadelphia,Toronto,inferred travel from Basketball-Reference schedule before game vs CLE
+TOR,TOR_092,GDP,2025-02-12 19:30,2025-02-12 21:35,America/Toronto,America/Toronto,CLE,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:05; arena=Scotiabank Arena
+TOR,TOR_093,GDP,2025-02-21 19:30,2025-02-21 21:49,America/Toronto,America/Toronto,MIA,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:19; arena=Scotiabank Arena; notes=OT
+TOR,TOR_094,GDP,2025-02-23 18:00,2025-02-23 20:15,America/Toronto,America/Toronto,PHX,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:15; arena=Scotiabank Arena
+TOR,TOR_095,GDP,2025-02-25 19:00,2025-02-25 21:02,America/Toronto,America/Toronto,BOS,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:02; arena=Scotiabank Arena
+TOR,TOR_096,TDP,2025-02-25 23:02,2025-02-26 01:32,America/Toronto,America/Indiana/Indianapolis,,,,Toronto,Indianapolis,inferred travel from Basketball-Reference schedule before game vs IND
+TOR,TOR_097,GDP,2025-02-26 19:00,2025-02-26 21:05,America/Indiana/Indianapolis,America/Indiana/Indianapolis,IND,AWAY,Indianapolis,,,Basketball-Reference schedule; LOG=2:05; arena=Gainbridge Fieldhouse
+TOR,TOR_098,TDP,2025-02-27 22:30,2025-02-28 01:00,America/Indiana/Indianapolis,America/Chicago,,,,Indianapolis,Chicago,inferred travel from Basketball-Reference schedule before game vs CHI
+TOR,TOR_099,GDP,2025-02-28 19:00,2025-02-28 21:34,America/Chicago,America/Chicago,CHI,AWAY,Chicago,,,Basketball-Reference schedule; LOG=2:34; arena=United Center; notes=OT
+TOR,TOR_100,TDP,2025-03-01 19:30,2025-03-02 00:00,America/Chicago,America/New_York,,,,Chicago,Orlando,inferred travel from Basketball-Reference schedule before game vs ORL
+TOR,TOR_101,GDP,2025-03-02 18:00,2025-03-02 20:38,America/New_York,America/New_York,ORL,AWAY,Orlando,,,Basketball-Reference schedule; LOG=2:38; arena=Kia Center
+TOR,TOR_102,GDP,2025-03-04 19:00,2025-03-04 21:42,America/New_York,America/New_York,ORL,AWAY,Orlando,,,Basketball-Reference schedule; LOG=2:42; arena=Kia Center
+TOR,TOR_103,TDP,2025-03-06 23:00,2025-03-07 01:30,America/New_York,America/Toronto,,,,Orlando,Toronto,inferred travel from Basketball-Reference schedule before game vs UTA
+TOR,TOR_104,GDP,2025-03-07 19:30,2025-03-07 21:49,America/Toronto,America/Toronto,UTA,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:19; arena=Scotiabank Arena
+TOR,TOR_105,GDP,2025-03-08 19:30,2025-03-08 21:49,America/Toronto,America/Toronto,WAS,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:19; arena=Scotiabank Arena
+TOR,TOR_106,GDP,2025-03-10 19:30,2025-03-10 21:36,America/Toronto,America/Toronto,WAS,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:06; arena=Scotiabank Arena
+TOR,TOR_107,GDP,2025-03-12 19:30,2025-03-12 21:40,America/Toronto,America/Toronto,PHI,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:10; arena=Scotiabank Arena
+TOR,TOR_108,TDP,2025-03-13 23:00,2025-03-14 01:30,America/Toronto,America/Denver,,,,Toronto,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs UTA
+TOR,TOR_109,GDP,2025-03-14 19:30,2025-03-14 21:52,America/Denver,America/Denver,UTA,AWAY,Salt Lake City,,,Basketball-Reference schedule; LOG=2:22; arena=Delta Center
+TOR,TOR_110,TDP,2025-03-15 18:30,2025-03-15 21:00,America/Denver,America/Los_Angeles,,,,Salt Lake City,Portland,inferred travel from Basketball-Reference schedule before game vs POR
+TOR,TOR_111,GDP,2025-03-16 15:00,2025-03-16 17:15,America/Los_Angeles,America/Los_Angeles,POR,AWAY,Portland,,,Basketball-Reference schedule; LOG=2:15; arena=Moda Center
+TOR,TOR_112,TDP,2025-03-16 21:30,2025-03-17 01:00,America/Los_Angeles,America/Phoenix,,,,Portland,Phoenix,inferred travel from Basketball-Reference schedule before game vs PHX
+TOR,TOR_113,GDP,2025-03-17 19:00,2025-03-17 21:03,America/Phoenix,America/Phoenix,PHX,AWAY,Phoenix,,,Basketball-Reference schedule; LOG=2:03; arena=Footprint Center
+TOR,TOR_114,TDP,2025-03-19 21:30,2025-03-20 01:00,America/Phoenix,America/Los_Angeles,,,,Phoenix,San Francisco,inferred travel from Basketball-Reference schedule before game vs GSW
+TOR,TOR_115,GDP,2025-03-20 19:00,2025-03-20 21:23,America/Los_Angeles,America/Los_Angeles,GSW,AWAY,San Francisco,,,Basketball-Reference schedule; LOG=2:23; arena=Chase Center
+TOR,TOR_116,TDP,2025-03-22 15:30,2025-03-23 00:00,America/Los_Angeles,America/Toronto,,,,San Francisco,Toronto,inferred travel from Basketball-Reference schedule before game vs SAS
+TOR,TOR_117,GDP,2025-03-23 18:00,2025-03-23 20:07,America/Toronto,America/Toronto,SAS,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:07; arena=Scotiabank Arena
+TOR,TOR_118,TDP,2025-03-23 22:30,2025-03-24 01:00,America/Toronto,America/New_York,,,,Toronto,Washington,inferred travel from Basketball-Reference schedule before game vs WAS
+TOR,TOR_119,GDP,2025-03-24 19:00,2025-03-24 21:16,America/New_York,America/New_York,WAS,AWAY,Washington,,,Basketball-Reference schedule; LOG=2:16; arena=Capital One Arena
+TOR,TOR_120,TDP,2025-03-25 23:00,2025-03-26 01:30,America/New_York,America/New_York,,,,Washington,Brooklyn,inferred travel from Basketball-Reference schedule before game vs BKN
+TOR,TOR_121,GDP,2025-03-26 19:30,2025-03-26 21:43,America/New_York,America/New_York,BKN,AWAY,Brooklyn,,,Basketball-Reference schedule; LOG=2:13; arena=Barclays Center
+TOR,TOR_122,TDP,2025-03-27 23:00,2025-03-28 01:30,America/New_York,America/Toronto,,,,Brooklyn,Toronto,inferred travel from Basketball-Reference schedule before game vs CHA
+TOR,TOR_123,GDP,2025-03-28 19:30,2025-03-28 21:33,America/Toronto,America/Toronto,CHA,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:03; arena=Scotiabank Arena
+TOR,TOR_124,TDP,2025-03-29 23:00,2025-03-30 01:30,America/Toronto,America/New_York,,,,Toronto,Philadelphia,inferred travel from Basketball-Reference schedule before game vs PHI
+TOR,TOR_125,GDP,2025-03-30 19:30,2025-03-30 21:31,America/New_York,America/New_York,PHI,AWAY,Philadelphia,,,Basketball-Reference schedule; LOG=2:01; arena=Wells Fargo Center
+TOR,TOR_126,TDP,2025-03-31 22:30,2025-04-01 01:00,America/New_York,America/Chicago,,,,Philadelphia,Chicago,inferred travel from Basketball-Reference schedule before game vs CHI
+TOR,TOR_127,GDP,2025-04-01 19:00,2025-04-01 21:01,America/Chicago,America/Chicago,CHI,AWAY,Chicago,,,Basketball-Reference schedule; LOG=2:01; arena=United Center
+TOR,TOR_128,TDP,2025-04-02 21:00,2025-04-03 01:30,America/Chicago,America/Toronto,,,,Chicago,Toronto,inferred travel from Basketball-Reference schedule before game vs POR
+TOR,TOR_129,GDP,2025-04-03 19:30,2025-04-03 21:32,America/Toronto,America/Toronto,POR,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:02; arena=Scotiabank Arena
+TOR,TOR_130,GDP,2025-04-04 19:30,2025-04-04 21:45,America/Toronto,America/Toronto,DET,HOME,Toronto,,,Basketball-Reference schedule; LOG=2:15; arena=Scotiabank Arena
+TOR,TOR_131,TDP,2025-04-05 19:00,2025-04-05 21:30,America/Toronto,America/New_York,,,,Toronto,Brooklyn,inferred travel from Basketball-Reference schedule before game vs BKN
+TOR,TOR_132,GDP,2025-04-06 15:30,2025-04-06 17:42,America/New_York,America/New_York,BKN,AWAY,Brooklyn,,,Basketball-Reference schedule; LOG=2:12; arena=Barclays Center
+TOR,TOR_133,TDP,2025-04-08 23:00,2025-04-09 01:30,America/New_York,America/Toronto,,,,Brooklyn,Toronto,inferred travel from Basketball-Reference schedule before game vs CHA
+TOR,TOR_134,GDP,2025-04-09 19:30,2025-04-09 21:27,America/Toronto,America/Toronto,CHA,HOME,Toronto,,,Basketball-Reference schedule; LOG=1:57; arena=Scotiabank Arena
+TOR,TOR_135,TDP,2025-04-10 23:00,2025-04-11 01:30,America/Toronto,America/Chicago,,,,Toronto,Dallas,inferred travel from Basketball-Reference schedule before game vs DAL
+TOR,TOR_136,GDP,2025-04-11 19:30,2025-04-11 21:28,America/Chicago,America/Chicago,DAL,AWAY,Dallas,,,Basketball-Reference schedule; LOG=1:58; arena=American Airlines Center
+TOR,TOR_137,TDP,2025-04-12 18:00,2025-04-12 20:30,America/Chicago,America/Chicago,,,,Dallas,San Antonio,inferred travel from Basketball-Reference schedule before game vs SAS
+TOR,TOR_138,GDP,2025-04-13 14:30,2025-04-13 16:44,America/Chicago,America/Chicago,SAS,AWAY,San Antonio,,,Basketball-Reference schedule; LOG=2:14; arena=Frost Bank Center

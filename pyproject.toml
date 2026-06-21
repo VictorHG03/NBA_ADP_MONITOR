@@ -1,0 +1,27 @@
+[project]
+name = "nba-adp-monitor"
+version = "0.1.0"
+description = "NBA scheduling monitor based on Athletic Duty Periods."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "altair>=5.0",
+    "pandas>=2.0",
+    "pyyaml>=6.0",
+    "streamlit>=1.35",
+]
+
+[project.scripts]
+nba-adp-monitor = "nba_adp_monitor.cli:main"
+nba-adp-frontend = "nba_adp_monitor.web:main"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[dependency-groups]
+dev = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["nba_adp_monitor*"]

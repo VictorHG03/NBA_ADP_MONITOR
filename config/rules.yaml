@@ -1,0 +1,97 @@
+# Teams accepted by the importer and validators.
+# Keep this list aligned with the CSV team codes used in the data folder.
+valid_teams:
+  - ATL
+  - BOS
+  - BKN
+  - CHA
+  - CHI
+  - CLE
+  - DAL
+  - DEN
+  - DET
+  - GSW
+  - HOU
+  - IND
+  - LAC
+  - LAL
+  - MEM
+  - MIA
+  - MIL
+  - MIN
+  - NOP
+  - NYK
+  - OKC
+  - ORL
+  - PHI
+  - PHX
+  - POR
+  - SAC
+  - SAS
+  - TOR
+  - UTA
+  - WAS
+
+# Default buffer values are applied to every team.
+# GDP = game duty period, TDP = travel duty period.
+default_buffers:
+  GDP:
+    # Time added before the scheduled GDP start.
+    pre_minutes: 180
+    # Time added after the scheduled GDP end.
+    post_minutes: 60
+  TDP:
+    # Time added before the calculated TDP start.
+    pre_minutes: 90
+    # Time added after the calculated TDP end.
+    post_minutes: 60
+
+# Travel settings control how the TDP window is calculated from city-to-city routes.
+# earth_radius_miles and cruise_speed_mph are used in the great-circle distance estimate.
+# flight_operational_buffer_minutes adds taxi, boarding, and landing slack.
+# target_arrival_before_event_minutes sets how early the travel should finish before the next event.
+travel:
+  earth_radius_miles: 3956.0
+  cruise_speed_mph: 518.0
+  flight_operational_buffer_minutes: 30
+  target_arrival_before_event_minutes: 1080
+
+# Rules are enabled/disabled here and configured with their numeric thresholds.
+# These thresholds drive the flagging logic shown in the frontend.
+rules:
+  max_single_adp:
+    # Flags any single duty period whose ADP exceeds this many minutes.
+    enabled: true
+    limit_minutes: 720
+  min_rest_between_periods:
+    # Flags consecutive duty periods that do not leave enough rest between them.
+    enabled: true
+    minimum_minutes: 600
+  min_rest_after_travel_before_game:
+    # Flags games that happen too soon after a travel duty period.
+    enabled: true
+    minimum_minutes: 720
+  timezone_violation:
+    # If travel crosses 2+ time zones, TDP ADP is capped at 10 hours.
+    enabled: true
+    minimum_timezone_delta_hours: 2
+    limit_minutes: 600
+  late_night_duty_end:
+    # Flags duty periods whose effective end lands between 1 AM and 6 AM local time.
+    enabled: true
+    start_minute_of_day: 60
+    end_minute_of_day: 360
+  weekly_adp_cap:
+    # No player or staff member may exceed 60 duty hours in any 168-hour window.
+    enabled: true
+    window_hours: 168
+    limit_minutes: 3600
+  monthly_adp_cap:
+    # No player or staff member may exceed 190 duty hours in any 672-hour window.
+    enabled: true
+    window_hours: 672
+    limit_minutes: 11400
+  max_consecutive_duty_days:
+    # Flags long uninterrupted streaks of duty days.
+    enabled: true
+    limit_days: 6

@@ -1,0 +1,141 @@
+team,period_id,period_type,start_datetime,end_datetime,start_timezone,end_timezone,opponent,home_away,host_city,origin_city,destination_city,notes
+SAS,SAS_001,TDP,2024-10-23 22:00,2024-10-24 00:30,America/Chicago,America/Chicago,,,,San Antonio,Dallas,inferred travel from Basketball-Reference schedule before game vs DAL
+SAS,SAS_002,GDP,2024-10-24 18:30,2024-10-24 20:48,America/Chicago,America/Chicago,DAL,AWAY,Dallas,,,Basketball-Reference schedule; LOG=2:18; arena=American Airlines Center
+SAS,SAS_003,TDP,2024-10-25 23:00,2024-10-26 01:30,America/Chicago,America/Chicago,,,,Dallas,San Antonio,inferred travel from Basketball-Reference schedule before game vs HOU
+SAS,SAS_004,GDP,2024-10-26 19:30,2024-10-26 21:56,America/Chicago,America/Chicago,HOU,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:26; arena=Frost Bank Center
+SAS,SAS_005,GDP,2024-10-28 19:00,2024-10-28 21:23,America/Chicago,America/Chicago,HOU,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:23; arena=Frost Bank Center
+SAS,SAS_006,TDP,2024-10-30 00:00,2024-10-30 02:30,America/Chicago,America/Chicago,,,,San Antonio,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs OKC
+SAS,SAS_007,GDP,2024-10-30 20:30,2024-10-30 22:31,America/Chicago,America/Chicago,OKC,AWAY,Oklahoma City,,,Basketball-Reference schedule; LOG=2:01; arena=Paycom Center
+SAS,SAS_008,TDP,2024-10-31 00:31,2024-10-31 03:01,America/Chicago,America/Denver,,,,Oklahoma City,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs UTA
+SAS,SAS_009,GDP,2024-10-31 19:00,2024-10-31 21:10,America/Denver,America/Denver,UTA,AWAY,Salt Lake City,,,Basketball-Reference schedule; LOG=2:10; arena=Delta Center
+SAS,SAS_010,TDP,2024-11-01 20:30,2024-11-02 01:00,America/Denver,America/Chicago,,,,Salt Lake City,San Antonio,inferred travel from Basketball-Reference schedule before game vs MIN
+SAS,SAS_011,GDP,2024-11-02 19:00,2024-11-02 21:12,America/Chicago,America/Chicago,MIN,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:12; arena=Frost Bank Center
+SAS,SAS_012,TDP,2024-11-03 23:00,2024-11-04 01:30,America/Chicago,America/Los_Angeles,,,,San Antonio,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAC
+SAS,SAS_013,GDP,2024-11-04 19:30,2024-11-04 21:35,America/Los_Angeles,America/Los_Angeles,LAC,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:05; arena=Intuit Dome
+SAS,SAS_014,TDP,2024-11-05 18:30,2024-11-06 01:00,America/Los_Angeles,America/Chicago,,,,Los Angeles,Houston,inferred travel from Basketball-Reference schedule before game vs HOU
+SAS,SAS_015,GDP,2024-11-06 19:00,2024-11-06 20:59,America/Chicago,America/Chicago,HOU,AWAY,Houston,,,Basketball-Reference schedule; LOG=1:59; arena=Toyota Center
+SAS,SAS_016,TDP,2024-11-06 22:59,2024-11-07 01:29,America/Chicago,America/Chicago,,,,Houston,San Antonio,inferred travel from Basketball-Reference schedule before game vs POR
+SAS,SAS_017,GDP,2024-11-07 19:00,2024-11-07 21:09,America/Chicago,America/Chicago,POR,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:09; arena=Frost Bank Center
+SAS,SAS_018,GDP,2024-11-09 16:00,2024-11-09 18:22,America/Chicago,America/Chicago,UTA,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:22; arena=Frost Bank Center
+SAS,SAS_019,GDP,2024-11-11 19:00,2024-11-11 21:03,America/Chicago,America/Chicago,SAC,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:03; arena=Frost Bank Center
+SAS,SAS_020,GDP,2024-11-13 19:00,2024-11-13 21:22,America/Chicago,America/Chicago,WAS,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:22; arena=Frost Bank Center
+SAS,SAS_021,GDP,2024-11-15 18:30,2024-11-15 20:48,America/Chicago,America/Chicago,LAL,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:18; arena=Frost Bank Center; notes=NBA Cup
+SAS,SAS_022,TDP,2024-11-15 23:00,2024-11-16 01:30,America/Chicago,America/Chicago,,,,San Antonio,Dallas,inferred travel from Basketball-Reference schedule before game vs DAL
+SAS,SAS_023,GDP,2024-11-16 19:30,2024-11-16 21:40,America/Chicago,America/Chicago,DAL,AWAY,Dallas,,,Basketball-Reference schedule; LOG=2:10; arena=American Airlines Center
+SAS,SAS_024,TDP,2024-11-19 00:00,2024-11-19 02:30,America/Chicago,America/Chicago,,,,Dallas,San Antonio,inferred travel from Basketball-Reference schedule before game vs OKC
+SAS,SAS_025,GDP,2024-11-19 20:30,2024-11-19 22:46,America/Chicago,America/Chicago,OKC,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:16; arena=Frost Bank Center; notes=NBA Cup
+SAS,SAS_026,GDP,2024-11-21 19:00,2024-11-21 21:22,America/Chicago,America/Chicago,UTA,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:22; arena=Frost Bank Center
+SAS,SAS_027,GDP,2024-11-23 19:30,2024-11-23 21:40,America/Chicago,America/Chicago,GSW,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:10; arena=Frost Bank Center
+SAS,SAS_028,TDP,2024-11-25 22:30,2024-11-26 01:00,America/Chicago,America/Denver,,,,San Antonio,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs UTA
+SAS,SAS_029,GDP,2024-11-26 19:00,2024-11-26 21:19,America/Denver,America/Denver,UTA,AWAY,Salt Lake City,,,Basketball-Reference schedule; LOG=2:19; arena=Delta Center; notes=NBA Cup
+SAS,SAS_030,TDP,2024-11-26 23:19,2024-11-27 03:49,America/Denver,America/Chicago,,,,Salt Lake City,San Antonio,inferred travel from Basketball-Reference schedule before game vs LAL
+SAS,SAS_031,GDP,2024-11-27 19:30,2024-11-27 21:35,America/Chicago,America/Chicago,LAL,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:05; arena=Frost Bank Center
+SAS,SAS_032,TDP,2024-11-30 21:30,2024-12-01 00:00,America/Chicago,America/Los_Angeles,,,,San Antonio,Sacramento,inferred travel from Basketball-Reference schedule before game vs SAC
+SAS,SAS_033,GDP,2024-12-01 18:00,2024-12-01 20:18,America/Los_Angeles,America/Los_Angeles,SAC,AWAY,Sacramento,,,Basketball-Reference schedule; LOG=2:18; arena=Golden 1 Center
+SAS,SAS_034,TDP,2024-12-02 20:30,2024-12-03 01:00,America/Los_Angeles,America/Phoenix,,,,Sacramento,Phoenix,inferred travel from Basketball-Reference schedule before game vs PHX
+SAS,SAS_035,GDP,2024-12-03 19:00,2024-12-03 21:15,America/Phoenix,America/Phoenix,PHX,AWAY,Phoenix,,,Basketball-Reference schedule; LOG=2:15; arena=Footprint Center; notes=NBA Cup
+SAS,SAS_036,TDP,2024-12-04 20:30,2024-12-05 01:00,America/Phoenix,America/Chicago,,,,Phoenix,San Antonio,inferred travel from Basketball-Reference schedule before game vs CHI
+SAS,SAS_037,GDP,2024-12-05 19:00,2024-12-05 21:22,America/Chicago,America/Chicago,CHI,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:22; arena=Frost Bank Center
+SAS,SAS_038,GDP,2024-12-06 19:00,2024-12-06 21:13,America/Chicago,America/Chicago,SAC,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:13; arena=Frost Bank Center
+SAS,SAS_039,GDP,2024-12-08 18:00,2024-12-08 20:20,America/Chicago,America/Chicago,NOP,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:20; arena=Frost Bank Center
+SAS,SAS_040,TDP,2024-12-12 22:30,2024-12-13 01:00,America/Chicago,America/Los_Angeles,,,,San Antonio,Portland,inferred travel from Basketball-Reference schedule before game vs POR
+SAS,SAS_041,GDP,2024-12-13 19:00,2024-12-13 21:16,America/Los_Angeles,America/Los_Angeles,POR,AWAY,Portland,,,Basketball-Reference schedule; LOG=2:16; arena=Moda Center
+SAS,SAS_042,TDP,2024-12-14 17:30,2024-12-15 00:00,America/Los_Angeles,America/Chicago,,,,Portland,San Antonio,inferred travel from Basketball-Reference schedule before game vs MIN
+SAS,SAS_043,GDP,2024-12-15 18:00,2024-12-15 20:03,America/Chicago,America/Chicago,MIN,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:03; arena=Frost Bank Center
+SAS,SAS_044,GDP,2024-12-19 19:00,2024-12-19 21:36,America/Chicago,America/Chicago,ATL,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:36; arena=Frost Bank Center; notes=OT
+SAS,SAS_045,GDP,2024-12-21 19:30,2024-12-21 21:36,America/Chicago,America/Chicago,POR,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:06; arena=Frost Bank Center
+SAS,SAS_046,TDP,2024-12-22 20:30,2024-12-23 01:00,America/Chicago,America/New_York,,,,San Antonio,Philadelphia,inferred travel from Basketball-Reference schedule before game vs PHI
+SAS,SAS_047,GDP,2024-12-23 19:00,2024-12-23 21:20,America/New_York,America/New_York,PHI,AWAY,Philadelphia,,,Basketball-Reference schedule; LOG=2:20; arena=Wells Fargo Center
+SAS,SAS_048,TDP,2024-12-24 15:30,2024-12-24 18:00,America/New_York,America/New_York,,,,Philadelphia,New York,inferred travel from Basketball-Reference schedule before game vs NYK
+SAS,SAS_049,GDP,2024-12-25 12:00,2024-12-25 14:19,America/New_York,America/New_York,NYK,AWAY,New York,,,Basketball-Reference schedule; LOG=2:19; arena=Madison Square Garden (IV)
+SAS,SAS_050,TDP,2024-12-26 23:00,2024-12-27 01:30,America/New_York,America/New_York,,,,New York,Brooklyn,inferred travel from Basketball-Reference schedule before game vs BKN
+SAS,SAS_051,GDP,2024-12-27 19:30,2024-12-27 21:50,America/New_York,America/New_York,BKN,AWAY,Brooklyn,,,Basketball-Reference schedule; LOG=2:20; arena=Barclays Center
+SAS,SAS_052,TDP,2024-12-28 23:30,2024-12-29 02:00,America/New_York,America/Chicago,,,,Brooklyn,Minneapolis,inferred travel from Basketball-Reference schedule before game vs MIN
+SAS,SAS_053,GDP,2024-12-29 20:00,2024-12-29 22:20,America/Chicago,America/Chicago,MIN,AWAY,Minneapolis,,,Basketball-Reference schedule; LOG=2:20; arena=Target Center
+SAS,SAS_054,TDP,2024-12-30 21:30,2024-12-31 00:00,America/Chicago,America/Chicago,,,,Minneapolis,San Antonio,inferred travel from Basketball-Reference schedule before game vs LAC
+SAS,SAS_055,GDP,2024-12-31 18:00,2024-12-31 20:03,America/Chicago,America/Chicago,LAC,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:03; arena=Frost Bank Center
+SAS,SAS_056,TDP,2025-01-02 22:30,2025-01-03 01:00,America/Chicago,America/Denver,,,,San Antonio,Denver,inferred travel from Basketball-Reference schedule before game vs DEN
+SAS,SAS_057,GDP,2025-01-03 19:00,2025-01-03 21:02,America/Denver,America/Denver,DEN,AWAY,Denver,,,Basketball-Reference schedule; LOG=2:02; arena=Ball Arena
+SAS,SAS_058,TDP,2025-01-03 23:02,2025-01-04 03:32,America/Denver,America/Chicago,,,,Denver,San Antonio,inferred travel from Basketball-Reference schedule before game vs DEN
+SAS,SAS_059,GDP,2025-01-04 19:00,2025-01-04 21:31,America/Chicago,America/Chicago,DEN,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:31; arena=Frost Bank Center; notes=OT
+SAS,SAS_060,TDP,2025-01-05 22:30,2025-01-06 01:00,America/Chicago,America/Chicago,,,,San Antonio,Chicago,inferred travel from Basketball-Reference schedule before game vs CHI
+SAS,SAS_061,GDP,2025-01-06 19:00,2025-01-06 21:13,America/Chicago,America/Chicago,CHI,AWAY,Chicago,,,Basketball-Reference schedule; LOG=2:13; arena=United Center
+SAS,SAS_062,TDP,2025-01-08 00:00,2025-01-08 02:30,America/Chicago,America/Chicago,,,,Chicago,Milwaukee,inferred travel from Basketball-Reference schedule before game vs MIL
+SAS,SAS_063,GDP,2025-01-08 20:30,2025-01-08 22:40,America/Chicago,America/Chicago,MIL,AWAY,Milwaukee,,,Basketball-Reference schedule; LOG=2:10; arena=Fiserv Forum
+SAS,SAS_064,TDP,2025-01-12 23:00,2025-01-13 01:30,America/Chicago,America/Los_Angeles,,,,Milwaukee,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAL
+SAS,SAS_065,GDP,2025-01-13 19:30,2025-01-13 21:44,America/Los_Angeles,America/Los_Angeles,LAL,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:14; arena=Crypto.com Arena
+SAS,SAS_066,TDP,2025-01-14 18:30,2025-01-15 01:00,America/Los_Angeles,America/Chicago,,,,Los Angeles,San Antonio,inferred travel from Basketball-Reference schedule before game vs MEM
+SAS,SAS_067,GDP,2025-01-15 19:00,2025-01-15 21:08,America/Chicago,America/Chicago,MEM,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:08; arena=Frost Bank Center
+SAS,SAS_068,GDP,2025-01-17 20:30,2025-01-17 22:49,America/Chicago,America/Chicago,MEM,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:19; arena=Frost Bank Center
+SAS,SAS_069,TDP,2025-01-18 16:30,2025-01-18 21:00,America/Chicago,America/New_York,,,,San Antonio,Miami,inferred travel from Basketball-Reference schedule before game vs MIA
+SAS,SAS_070,GDP,2025-01-19 15:00,2025-01-19 17:00,America/New_York,America/New_York,MIA,AWAY,Miami,,,Basketball-Reference schedule; LOG=2:00; arena=Kaseya Center
+SAS,SAS_071,TDP,2025-01-22 17:30,2025-01-22 20:00,America/New_York,America/Indiana/Indianapolis,,,,Miami,Indianapolis,inferred travel from Basketball-Reference schedule before game vs IND
+SAS,SAS_072,GDP,2025-01-23 14:00,2025-01-23 16:02,America/Indiana/Indianapolis,America/Indiana/Indianapolis,IND,AWAY,Indianapolis,,,Basketball-Reference schedule; LOG=2:02; arena=AccorHotels Arena
+SAS,SAS_073,TDP,2025-01-24 14:30,2025-01-24 17:00,America/Indiana/Indianapolis,America/Chicago,,,,Indianapolis,San Antonio,inferred travel from Basketball-Reference schedule before game vs IND
+SAS,SAS_074,GDP,2025-01-25 11:00,2025-01-25 13:22,America/Chicago,America/Chicago,IND,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:22; arena=AccorHotels Arena
+SAS,SAS_075,GDP,2025-01-29 19:00,2025-01-29 21:09,America/Chicago,America/Chicago,LAC,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:09; arena=Frost Bank Center
+SAS,SAS_076,GDP,2025-01-31 19:00,2025-01-31 21:21,America/Chicago,America/Chicago,MIL,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:21; arena=Frost Bank Center
+SAS,SAS_077,GDP,2025-02-01 19:30,2025-02-01 21:39,America/Chicago,America/Chicago,MIA,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:09; arena=Frost Bank Center
+SAS,SAS_078,TDP,2025-02-02 22:30,2025-02-03 01:00,America/Chicago,America/Chicago,,,,San Antonio,Memphis,inferred travel from Basketball-Reference schedule before game vs MEM
+SAS,SAS_079,GDP,2025-02-03 19:00,2025-02-03 21:48,America/Chicago,America/Chicago,MEM,AWAY,Memphis,,,Basketball-Reference schedule; LOG=2:48; arena=FedEx Forum
+SAS,SAS_080,TDP,2025-02-04 20:30,2025-02-05 01:00,America/Chicago,America/New_York,,,,Memphis,Atlanta,inferred travel from Basketball-Reference schedule before game vs ATL
+SAS,SAS_081,GDP,2025-02-05 19:00,2025-02-05 21:19,America/New_York,America/New_York,ATL,AWAY,Atlanta,,,Basketball-Reference schedule; LOG=2:19; arena=State Farm Arena
+SAS,SAS_082,TDP,2025-02-06 22:30,2025-02-07 01:00,America/New_York,America/New_York,,,,Atlanta,Charlotte,inferred travel from Basketball-Reference schedule before game vs CHA
+SAS,SAS_083,GDP,2025-02-07 19:00,2025-02-07 21:20,America/New_York,America/New_York,CHA,AWAY,Charlotte,,,Basketball-Reference schedule; LOG=2:20; arena=Spectrum Center
+SAS,SAS_084,TDP,2025-02-07 23:20,2025-02-08 01:50,America/New_York,America/New_York,,,,Charlotte,Orlando,inferred travel from Basketball-Reference schedule before game vs ORL
+SAS,SAS_085,GDP,2025-02-08 19:00,2025-02-08 21:11,America/New_York,America/New_York,ORL,AWAY,Orlando,,,Basketball-Reference schedule; LOG=2:11; arena=Kia Center
+SAS,SAS_086,TDP,2025-02-09 22:30,2025-02-10 01:00,America/New_York,America/New_York,,,,Orlando,Washington,inferred travel from Basketball-Reference schedule before game vs WAS
+SAS,SAS_087,GDP,2025-02-10 19:00,2025-02-10 21:18,America/New_York,America/New_York,WAS,AWAY,Washington,,,Basketball-Reference schedule; LOG=2:18; arena=Capital One Arena
+SAS,SAS_088,TDP,2025-02-11 22:30,2025-02-12 01:00,America/New_York,America/New_York,,,,Washington,Boston,inferred travel from Basketball-Reference schedule before game vs BOS
+SAS,SAS_089,GDP,2025-02-12 19:00,2025-02-12 21:06,America/New_York,America/New_York,BOS,AWAY,Boston,,,Basketball-Reference schedule; LOG=2:06; arena=TD Garden
+SAS,SAS_090,TDP,2025-02-20 00:00,2025-02-20 02:30,America/New_York,America/Chicago,,,,Boston,San Antonio,inferred travel from Basketball-Reference schedule before game vs PHX
+SAS,SAS_091,GDP,2025-02-20 20:30,2025-02-20 22:55,America/Chicago,America/Chicago,PHX,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:25; arena=Moody Center
+SAS,SAS_092,GDP,2025-02-21 19:30,2025-02-21 21:41,America/Chicago,America/Chicago,DET,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:11; arena=Moody Center
+SAS,SAS_093,TDP,2025-02-22 21:30,2025-02-23 00:00,America/Chicago,America/Chicago,,,,San Antonio,New Orleans,inferred travel from Basketball-Reference schedule before game vs NOP
+SAS,SAS_094,GDP,2025-02-23 18:00,2025-02-23 20:16,America/Chicago,America/Chicago,NOP,AWAY,New Orleans,,,Basketball-Reference schedule; LOG=2:16; arena=Smoothie King Center
+SAS,SAS_095,GDP,2025-02-25 19:00,2025-02-25 21:20,America/Chicago,America/Chicago,NOP,AWAY,New Orleans,,,Basketball-Reference schedule; LOG=2:20; arena=Smoothie King Center
+SAS,SAS_096,TDP,2025-02-26 00:00,2025-02-26 02:30,America/Chicago,America/Chicago,,,,New Orleans,Houston,inferred travel from Basketball-Reference schedule before game vs HOU
+SAS,SAS_097,GDP,2025-02-26 20:30,2025-02-26 22:41,America/Chicago,America/Chicago,HOU,AWAY,Houston,,,Basketball-Reference schedule; LOG=2:11; arena=Toyota Center
+SAS,SAS_098,TDP,2025-02-28 22:30,2025-03-01 01:00,America/Chicago,America/Chicago,,,,Houston,Memphis,inferred travel from Basketball-Reference schedule before game vs MEM
+SAS,SAS_099,GDP,2025-03-01 19:00,2025-03-01 21:18,America/Chicago,America/Chicago,MEM,AWAY,Memphis,,,Basketball-Reference schedule; LOG=2:18; arena=FedEx Forum
+SAS,SAS_100,TDP,2025-03-01 23:18,2025-03-02 01:48,America/Chicago,America/Chicago,,,,Memphis,San Antonio,inferred travel from Basketball-Reference schedule before game vs OKC
+SAS,SAS_101,GDP,2025-03-02 18:00,2025-03-02 20:21,America/Chicago,America/Chicago,OKC,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:21; arena=Frost Bank Center
+SAS,SAS_102,GDP,2025-03-04 19:30,2025-03-04 21:35,America/Chicago,America/Chicago,BKN,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:05; arena=Frost Bank Center
+SAS,SAS_103,TDP,2025-03-06 22:30,2025-03-07 01:00,America/Chicago,America/Los_Angeles,,,,San Antonio,Sacramento,inferred travel from Basketball-Reference schedule before game vs SAC
+SAS,SAS_104,GDP,2025-03-07 19:00,2025-03-07 21:12,America/Los_Angeles,America/Los_Angeles,SAC,AWAY,Sacramento,,,Basketball-Reference schedule; LOG=2:12; arena=Golden 1 Center
+SAS,SAS_105,TDP,2025-03-08 17:30,2025-03-09 00:00,America/Los_Angeles,America/Chicago,,,,Sacramento,Minneapolis,inferred travel from Basketball-Reference schedule before game vs MIN
+SAS,SAS_106,GDP,2025-03-09 19:00,2025-03-09 21:07,America/Chicago,America/Chicago,MIN,AWAY,Minneapolis,,,Basketball-Reference schedule; LOG=2:07; arena=Target Center
+SAS,SAS_107,TDP,2025-03-09 23:07,2025-03-10 01:37,America/Chicago,America/Chicago,,,,Minneapolis,San Antonio,inferred travel from Basketball-Reference schedule before game vs DAL
+SAS,SAS_108,GDP,2025-03-10 19:30,2025-03-10 21:46,America/Chicago,America/Chicago,DAL,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:16; arena=Frost Bank Center
+SAS,SAS_109,GDP,2025-03-12 19:00,2025-03-12 21:07,America/Chicago,America/Chicago,DAL,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:07; arena=Frost Bank Center
+SAS,SAS_110,GDP,2025-03-14 19:00,2025-03-14 21:09,America/Chicago,America/Chicago,CHA,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:09; arena=Frost Bank Center
+SAS,SAS_111,GDP,2025-03-15 19:30,2025-03-15 21:50,America/Chicago,America/Chicago,NOP,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:20; arena=Frost Bank Center
+SAS,SAS_112,TDP,2025-03-16 23:00,2025-03-17 01:30,America/Chicago,America/Los_Angeles,,,,San Antonio,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAL
+SAS,SAS_113,GDP,2025-03-17 19:30,2025-03-17 21:38,America/Los_Angeles,America/Los_Angeles,LAL,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:08; arena=Crypto.com Arena
+SAS,SAS_114,TDP,2025-03-18 18:30,2025-03-19 01:00,America/Los_Angeles,America/Chicago,,,,Los Angeles,San Antonio,inferred travel from Basketball-Reference schedule before game vs NYK
+SAS,SAS_115,GDP,2025-03-19 19:00,2025-03-19 21:10,America/Chicago,America/Chicago,NYK,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:10; arena=Frost Bank Center
+SAS,SAS_116,GDP,2025-03-21 19:00,2025-03-21 21:12,America/Chicago,America/Chicago,PHI,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:12; arena=Frost Bank Center
+SAS,SAS_117,TDP,2025-03-22 19:30,2025-03-23 00:00,America/Chicago,America/Toronto,,,,San Antonio,Toronto,inferred travel from Basketball-Reference schedule before game vs TOR
+SAS,SAS_118,GDP,2025-03-23 18:00,2025-03-23 20:07,America/Toronto,America/Toronto,TOR,AWAY,Toronto,,,Basketball-Reference schedule; LOG=2:07; arena=Scotiabank Arena
+SAS,SAS_119,TDP,2025-03-24 22:30,2025-03-25 01:00,America/Toronto,America/New_York,,,,Toronto,Detroit,inferred travel from Basketball-Reference schedule before game vs DET
+SAS,SAS_120,GDP,2025-03-25 19:00,2025-03-25 21:06,America/New_York,America/New_York,DET,AWAY,Detroit,,,Basketball-Reference schedule; LOG=2:06; arena=Little Caesars Arena
+SAS,SAS_121,TDP,2025-03-26 22:30,2025-03-27 01:00,America/New_York,America/New_York,,,,Detroit,Cleveland,inferred travel from Basketball-Reference schedule before game vs CLE
+SAS,SAS_122,GDP,2025-03-27 19:00,2025-03-27 21:18,America/New_York,America/New_York,CLE,AWAY,Cleveland,,,Basketball-Reference schedule; LOG=2:18; arena=Rocket Arena
+SAS,SAS_123,TDP,2025-03-28 22:30,2025-03-29 01:00,America/New_York,America/Chicago,,,,Cleveland,San Antonio,inferred travel from Basketball-Reference schedule before game vs BOS
+SAS,SAS_124,GDP,2025-03-29 19:00,2025-03-29 21:09,America/Chicago,America/Chicago,BOS,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:09; arena=Frost Bank Center
+SAS,SAS_125,GDP,2025-03-30 18:00,2025-03-30 20:04,America/Chicago,America/Chicago,GSW,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:04; arena=Frost Bank Center
+SAS,SAS_126,GDP,2025-04-01 19:00,2025-04-01 21:07,America/Chicago,America/Chicago,ORL,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:07; arena=Frost Bank Center
+SAS,SAS_127,TDP,2025-04-01 23:07,2025-04-02 01:37,America/Chicago,America/Denver,,,,San Antonio,Denver,inferred travel from Basketball-Reference schedule before game vs DEN
+SAS,SAS_128,GDP,2025-04-02 19:00,2025-04-02 21:07,America/Denver,America/Denver,DEN,AWAY,Denver,,,Basketball-Reference schedule; LOG=2:07; arena=Ball Arena
+SAS,SAS_129,TDP,2025-04-03 20:30,2025-04-04 01:00,America/Denver,America/Chicago,,,,Denver,San Antonio,inferred travel from Basketball-Reference schedule before game vs CLE
+SAS,SAS_130,GDP,2025-04-04 19:00,2025-04-04 21:04,America/Chicago,America/Chicago,CLE,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:04; arena=Frost Bank Center
+SAS,SAS_131,TDP,2025-04-05 18:30,2025-04-05 21:00,America/Chicago,America/Los_Angeles,,,,San Antonio,Portland,inferred travel from Basketball-Reference schedule before game vs POR
+SAS,SAS_132,GDP,2025-04-06 15:00,2025-04-06 17:17,America/Los_Angeles,America/Los_Angeles,POR,AWAY,Portland,,,Basketball-Reference schedule; LOG=2:17; arena=Moda Center
+SAS,SAS_133,TDP,2025-04-07 23:00,2025-04-08 01:30,America/Los_Angeles,America/Los_Angeles,,,,Portland,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAC
+SAS,SAS_134,GDP,2025-04-08 19:30,2025-04-08 21:36,America/Los_Angeles,America/Los_Angeles,LAC,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:06; arena=Intuit Dome
+SAS,SAS_135,TDP,2025-04-08 23:36,2025-04-09 02:06,America/Los_Angeles,America/Los_Angeles,,,,Los Angeles,San Francisco,inferred travel from Basketball-Reference schedule before game vs GSW
+SAS,SAS_136,GDP,2025-04-09 19:00,2025-04-09 21:17,America/Los_Angeles,America/Los_Angeles,GSW,AWAY,San Francisco,,,Basketball-Reference schedule; LOG=2:17; arena=Chase Center
+SAS,SAS_137,TDP,2025-04-10 21:30,2025-04-11 01:00,America/Los_Angeles,America/Phoenix,,,,San Francisco,Phoenix,inferred travel from Basketball-Reference schedule before game vs PHX
+SAS,SAS_138,GDP,2025-04-11 19:00,2025-04-11 20:58,America/Phoenix,America/Phoenix,PHX,AWAY,Phoenix,,,Basketball-Reference schedule; LOG=1:58; arena=Footprint Center
+SAS,SAS_139,TDP,2025-04-12 15:00,2025-04-12 20:30,America/Phoenix,America/Chicago,,,,Phoenix,San Antonio,inferred travel from Basketball-Reference schedule before game vs TOR
+SAS,SAS_140,GDP,2025-04-13 14:30,2025-04-13 16:44,America/Chicago,America/Chicago,TOR,HOME,San Antonio,,,Basketball-Reference schedule; LOG=2:14; arena=Frost Bank Center

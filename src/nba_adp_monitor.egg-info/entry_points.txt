@@ -1,0 +1,3 @@
+[console_scripts]
+nba-adp-frontend = nba_adp_monitor.web:main
+nba-adp-monitor = nba_adp_monitor.cli:main

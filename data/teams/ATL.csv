@@ -1,0 +1,145 @@
+team,period_id,period_type,start_datetime,end_datetime,start_timezone,end_timezone,opponent,home_away,host_city,origin_city,destination_city,notes
+ATL,ATL_001,GDP,2024-10-23 19:30,2024-10-23 22:03,America/New_York,America/New_York,BKN,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:33; arena=State Farm Arena
+ATL,ATL_002,GDP,2024-10-25 19:30,2024-10-25 22:02,America/New_York,America/New_York,CHA,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:32; arena=State Farm Arena
+ATL,ATL_003,TDP,2024-10-26 21:30,2024-10-27 00:00,America/New_York,America/Chicago,,,,Atlanta,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs OKC
+ATL,ATL_004,GDP,2024-10-27 18:00,2024-10-27 20:23,America/Chicago,America/Chicago,OKC,AWAY,Oklahoma City,,,Basketball-Reference schedule; LOG=2:23; arena=Paycom Center
+ATL,ATL_005,TDP,2024-10-27 22:23,2024-10-28 02:53,America/Chicago,America/New_York,,,,Oklahoma City,Atlanta,inferred travel from Basketball-Reference schedule before game vs WAS
+ATL,ATL_006,GDP,2024-10-28 19:30,2024-10-28 21:56,America/New_York,America/New_York,WAS,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:26; arena=State Farm Arena
+ATL,ATL_007,TDP,2024-10-29 22:30,2024-10-30 01:00,America/New_York,America/New_York,,,,Atlanta,Washington,inferred travel from Basketball-Reference schedule before game vs WAS
+ATL,ATL_008,GDP,2024-10-30 19:00,2024-10-30 21:25,America/New_York,America/New_York,WAS,AWAY,Washington,,,Basketball-Reference schedule; LOG=2:25; arena=Capital One Arena
+ATL,ATL_009,TDP,2024-10-31 23:00,2024-11-01 01:30,America/New_York,America/New_York,,,,Washington,Atlanta,inferred travel from Basketball-Reference schedule before game vs SAC
+ATL,ATL_010,GDP,2024-11-01 19:30,2024-11-01 21:46,America/New_York,America/New_York,SAC,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:16; arena=State Farm Arena
+ATL,ATL_011,TDP,2024-11-02 22:30,2024-11-03 01:00,America/New_York,America/Chicago,,,,Atlanta,New Orleans,inferred travel from Basketball-Reference schedule before game vs NOP
+ATL,ATL_012,GDP,2024-11-03 18:00,2024-11-03 20:07,America/Chicago,America/Chicago,NOP,AWAY,New Orleans,,,Basketball-Reference schedule; LOG=2:07; arena=Smoothie King Center
+ATL,ATL_013,TDP,2024-11-03 22:07,2024-11-04 02:37,America/Chicago,America/New_York,,,,New Orleans,Atlanta,inferred travel from Basketball-Reference schedule before game vs BOS
+ATL,ATL_014,GDP,2024-11-04 19:45,2024-11-04 21:41,America/New_York,America/New_York,BOS,HOME,Atlanta,,,Basketball-Reference schedule; LOG=1:56; arena=State Farm Arena
+ATL,ATL_015,GDP,2024-11-06 19:30,2024-11-06 21:46,America/New_York,America/New_York,NYK,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:16; arena=State Farm Arena
+ATL,ATL_016,TDP,2024-11-07 22:30,2024-11-08 01:00,America/New_York,America/New_York,,,,Atlanta,Detroit,inferred travel from Basketball-Reference schedule before game vs DET
+ATL,ATL_017,GDP,2024-11-08 19:00,2024-11-08 21:19,America/New_York,America/New_York,DET,AWAY,Detroit,,,Basketball-Reference schedule; LOG=2:19; arena=Little Caesars Arena
+ATL,ATL_018,TDP,2024-11-08 23:19,2024-11-09 01:49,America/New_York,America/New_York,,,,Detroit,Atlanta,inferred travel from Basketball-Reference schedule before game vs CHI
+ATL,ATL_019,GDP,2024-11-09 19:30,2024-11-09 21:47,America/New_York,America/New_York,CHI,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:17; arena=State Farm Arena
+ATL,ATL_020,TDP,2024-11-11 22:30,2024-11-12 01:00,America/New_York,America/New_York,,,,Atlanta,Boston,inferred travel from Basketball-Reference schedule before game vs BOS
+ATL,ATL_021,GDP,2024-11-12 19:00,2024-11-12 21:13,America/New_York,America/New_York,BOS,AWAY,Boston,,,Basketball-Reference schedule; LOG=2:13; arena=TD Garden; notes=NBA Cup
+ATL,ATL_022,TDP,2024-11-14 23:00,2024-11-15 01:30,America/New_York,America/New_York,,,,Boston,Atlanta,inferred travel from Basketball-Reference schedule before game vs WAS
+ATL,ATL_023,GDP,2024-11-15 19:30,2024-11-15 21:45,America/New_York,America/New_York,WAS,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:15; arena=State Farm Arena; notes=NBA Cup
+ATL,ATL_024,TDP,2024-11-16 18:30,2024-11-16 21:00,America/New_York,America/Los_Angeles,,,,Atlanta,Portland,inferred travel from Basketball-Reference schedule before game vs POR
+ATL,ATL_025,GDP,2024-11-17 15:00,2024-11-17 17:25,America/Los_Angeles,America/Los_Angeles,POR,AWAY,Portland,,,Basketball-Reference schedule; LOG=2:25; arena=Moda Center
+ATL,ATL_026,TDP,2024-11-17 22:30,2024-11-18 01:00,America/Los_Angeles,America/Los_Angeles,,,,Portland,Sacramento,inferred travel from Basketball-Reference schedule before game vs SAC
+ATL,ATL_027,GDP,2024-11-18 19:00,2024-11-18 21:10,America/Los_Angeles,America/Los_Angeles,SAC,AWAY,Sacramento,,,Basketball-Reference schedule; LOG=2:10; arena=Golden 1 Center
+ATL,ATL_028,TDP,2024-11-19 22:30,2024-11-20 01:00,America/Los_Angeles,America/Los_Angeles,,,,Sacramento,San Francisco,inferred travel from Basketball-Reference schedule before game vs GSW
+ATL,ATL_029,GDP,2024-11-20 19:00,2024-11-20 21:08,America/Los_Angeles,America/Los_Angeles,GSW,AWAY,San Francisco,,,Basketball-Reference schedule; LOG=2:08; arena=Chase Center
+ATL,ATL_030,TDP,2024-11-21 18:30,2024-11-22 01:00,America/Los_Angeles,America/Chicago,,,,San Francisco,Chicago,inferred travel from Basketball-Reference schedule before game vs CHI
+ATL,ATL_031,GDP,2024-11-22 19:00,2024-11-22 21:08,America/Chicago,America/Chicago,CHI,AWAY,Chicago,,,Basketball-Reference schedule; LOG=2:08; arena=United Center; notes=NBA Cup
+ATL,ATL_032,TDP,2024-11-24 21:00,2024-11-25 01:30,America/Chicago,America/New_York,,,,Chicago,Atlanta,inferred travel from Basketball-Reference schedule before game vs DAL
+ATL,ATL_033,GDP,2024-11-25 19:30,2024-11-25 21:37,America/New_York,America/New_York,DAL,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:07; arena=State Farm Arena
+ATL,ATL_034,TDP,2024-11-26 22:30,2024-11-27 01:00,America/New_York,America/New_York,,,,Atlanta,Cleveland,inferred travel from Basketball-Reference schedule before game vs CLE
+ATL,ATL_035,GDP,2024-11-27 19:00,2024-11-27 21:18,America/New_York,America/New_York,CLE,AWAY,Cleveland,,,Basketball-Reference schedule; LOG=2:18; arena=Rocket Arena
+ATL,ATL_036,TDP,2024-11-28 18:00,2024-11-28 20:30,America/New_York,America/New_York,,,,Cleveland,Atlanta,inferred travel from Basketball-Reference schedule before game vs CLE
+ATL,ATL_037,GDP,2024-11-29 14:30,2024-11-29 16:42,America/New_York,America/New_York,CLE,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:12; arena=State Farm Arena; notes=NBA Cup
+ATL,ATL_038,TDP,2024-11-29 21:30,2024-11-30 00:00,America/New_York,America/New_York,,,,Atlanta,Charlotte,inferred travel from Basketball-Reference schedule before game vs CHA
+ATL,ATL_039,GDP,2024-11-30 18:00,2024-11-30 20:20,America/New_York,America/New_York,CHA,AWAY,Charlotte,,,Basketball-Reference schedule; LOG=2:20; arena=Spectrum Center
+ATL,ATL_040,TDP,2024-12-01 23:00,2024-12-02 01:30,America/New_York,America/New_York,,,,Charlotte,Atlanta,inferred travel from Basketball-Reference schedule before game vs NOP
+ATL,ATL_041,GDP,2024-12-02 19:30,2024-12-02 21:42,America/New_York,America/New_York,NOP,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:12; arena=State Farm Arena
+ATL,ATL_042,TDP,2024-12-03 22:30,2024-12-04 01:00,America/New_York,America/Chicago,,,,Atlanta,Milwaukee,inferred travel from Basketball-Reference schedule before game vs MIL
+ATL,ATL_043,GDP,2024-12-04 19:00,2024-12-04 21:21,America/Chicago,America/Chicago,MIL,AWAY,Milwaukee,,,Basketball-Reference schedule; LOG=2:21; arena=Fiserv Forum
+ATL,ATL_044,TDP,2024-12-05 21:00,2024-12-06 01:30,America/Chicago,America/New_York,,,,Milwaukee,Atlanta,inferred travel from Basketball-Reference schedule before game vs LAL
+ATL,ATL_045,GDP,2024-12-06 19:30,2024-12-06 22:12,America/New_York,America/New_York,LAL,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:42; arena=State Farm Arena; notes=OT
+ATL,ATL_046,GDP,2024-12-08 18:00,2024-12-08 20:14,America/New_York,America/New_York,DEN,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:14; arena=State Farm Arena
+ATL,ATL_047,TDP,2024-12-10 22:30,2024-12-11 01:00,America/New_York,America/New_York,,,,Atlanta,New York,inferred travel from Basketball-Reference schedule before game vs NYK
+ATL,ATL_048,GDP,2024-12-11 19:00,2024-12-11 21:13,America/New_York,America/New_York,NYK,AWAY,New York,,,Basketball-Reference schedule; LOG=2:13; arena=Madison Square Garden (IV); notes=NBA Cup
+ATL,ATL_049,TDP,2024-12-13 17:00,2024-12-13 19:30,America/New_York,America/Los_Angeles,,,,New York,Las Vegas,inferred travel from Basketball-Reference schedule before game vs MIL
+ATL,ATL_050,GDP,2024-12-14 13:30,2024-12-14 16:00,America/Los_Angeles,America/Los_Angeles,MIL,AWAY,Las Vegas,,,Basketball-Reference schedule; LOG=2:30; arena=T-Mobile Arena; notes=NBA Cup
+ATL,ATL_051,TDP,2024-12-18 18:30,2024-12-19 01:00,America/Los_Angeles,America/Chicago,,,,Las Vegas,San Antonio,inferred travel from Basketball-Reference schedule before game vs SAS
+ATL,ATL_052,GDP,2024-12-19 19:00,2024-12-19 21:36,America/Chicago,America/Chicago,SAS,AWAY,San Antonio,,,Basketball-Reference schedule; LOG=2:36; arena=Frost Bank Center; notes=OT
+ATL,ATL_053,TDP,2024-12-20 21:00,2024-12-21 01:30,America/Chicago,America/New_York,,,,San Antonio,Atlanta,inferred travel from Basketball-Reference schedule before game vs MEM
+ATL,ATL_054,GDP,2024-12-21 19:30,2024-12-21 21:34,America/New_York,America/New_York,MEM,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:04; arena=State Farm Arena
+ATL,ATL_055,GDP,2024-12-23 19:30,2024-12-23 21:42,America/New_York,America/New_York,MIN,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:12; arena=State Farm Arena
+ATL,ATL_056,GDP,2024-12-26 19:30,2024-12-26 21:44,America/New_York,America/New_York,CHI,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:14; arena=State Farm Arena
+ATL,ATL_057,GDP,2024-12-28 15:00,2024-12-28 17:09,America/New_York,America/New_York,MIA,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:09; arena=State Farm Arena
+ATL,ATL_058,TDP,2024-12-28 21:30,2024-12-29 00:00,America/New_York,America/Toronto,,,,Atlanta,Toronto,inferred travel from Basketball-Reference schedule before game vs TOR
+ATL,ATL_059,GDP,2024-12-29 18:00,2024-12-29 20:18,America/Toronto,America/Toronto,TOR,AWAY,Toronto,,,Basketball-Reference schedule; LOG=2:18; arena=Scotiabank Arena
+ATL,ATL_060,TDP,2024-12-31 22:30,2025-01-01 01:00,America/Toronto,America/Denver,,,,Toronto,Denver,inferred travel from Basketball-Reference schedule before game vs DEN
+ATL,ATL_061,GDP,2025-01-01 19:00,2025-01-01 21:08,America/Denver,America/Denver,DEN,AWAY,Denver,,,Basketball-Reference schedule; LOG=2:08; arena=Ball Arena
+ATL,ATL_062,TDP,2025-01-02 23:00,2025-01-03 01:30,America/Denver,America/Los_Angeles,,,,Denver,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAL
+ATL,ATL_063,GDP,2025-01-03 19:30,2025-01-03 21:40,America/Los_Angeles,America/Los_Angeles,LAL,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:10; arena=Crypto.com Arena
+ATL,ATL_064,GDP,2025-01-04 19:30,2025-01-04 21:32,America/Los_Angeles,America/Los_Angeles,LAC,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:02; arena=Intuit Dome
+ATL,ATL_065,TDP,2025-01-06 20:30,2025-01-07 01:00,America/Los_Angeles,America/Denver,,,,Los Angeles,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs UTA
+ATL,ATL_066,GDP,2025-01-07 19:00,2025-01-07 21:18,America/Denver,America/Denver,UTA,AWAY,Salt Lake City,,,Basketball-Reference schedule; LOG=2:18; arena=Delta Center
+ATL,ATL_067,TDP,2025-01-08 22:30,2025-01-09 01:00,America/Denver,America/Phoenix,,,,Salt Lake City,Phoenix,inferred travel from Basketball-Reference schedule before game vs PHX
+ATL,ATL_068,GDP,2025-01-09 19:00,2025-01-09 21:12,America/Phoenix,America/Phoenix,PHX,AWAY,Phoenix,,,Basketball-Reference schedule; LOG=2:12; arena=Footprint Center
+ATL,ATL_069,TDP,2025-01-13 19:00,2025-01-14 01:30,America/Phoenix,America/New_York,,,,Phoenix,Atlanta,inferred travel from Basketball-Reference schedule before game vs PHX
+ATL,ATL_070,GDP,2025-01-14 19:30,2025-01-14 21:41,America/New_York,America/New_York,PHX,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:11; arena=State Farm Arena
+ATL,ATL_071,TDP,2025-01-14 23:41,2025-01-15 02:11,America/New_York,America/Chicago,,,,Atlanta,Chicago,inferred travel from Basketball-Reference schedule before game vs CHI
+ATL,ATL_072,GDP,2025-01-15 19:00,2025-01-15 21:06,America/Chicago,America/Chicago,CHI,AWAY,Chicago,,,Basketball-Reference schedule; LOG=2:06; arena=United Center
+ATL,ATL_073,TDP,2025-01-17 20:30,2025-01-18 01:00,America/Chicago,America/New_York,,,,Chicago,Boston,inferred travel from Basketball-Reference schedule before game vs BOS
+ATL,ATL_074,GDP,2025-01-18 19:00,2025-01-18 21:40,America/New_York,America/New_York,BOS,AWAY,Boston,,,Basketball-Reference schedule; LOG=2:40; arena=TD Garden; notes=OT
+ATL,ATL_075,TDP,2025-01-19 18:30,2025-01-19 21:00,America/New_York,America/New_York,,,,Boston,New York,inferred travel from Basketball-Reference schedule before game vs NYK
+ATL,ATL_076,GDP,2025-01-20 15:00,2025-01-20 17:24,America/New_York,America/New_York,NYK,AWAY,New York,,,Basketball-Reference schedule; LOG=2:24; arena=Madison Square Garden (IV)
+ATL,ATL_077,TDP,2025-01-21 23:00,2025-01-22 01:30,America/New_York,America/New_York,,,,New York,Atlanta,inferred travel from Basketball-Reference schedule before game vs DET
+ATL,ATL_078,GDP,2025-01-22 19:30,2025-01-22 21:37,America/New_York,America/New_York,DET,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:07; arena=State Farm Arena
+ATL,ATL_079,GDP,2025-01-23 19:30,2025-01-23 21:45,America/New_York,America/New_York,TOR,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:15; arena=State Farm Arena
+ATL,ATL_080,GDP,2025-01-25 19:30,2025-01-25 21:51,America/New_York,America/New_York,TOR,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:21; arena=State Farm Arena
+ATL,ATL_081,TDP,2025-01-26 22:30,2025-01-27 01:00,America/New_York,America/Chicago,,,,Atlanta,Minneapolis,inferred travel from Basketball-Reference schedule before game vs MIN
+ATL,ATL_082,GDP,2025-01-27 19:00,2025-01-27 21:20,America/Chicago,America/Chicago,MIN,AWAY,Minneapolis,,,Basketball-Reference schedule; LOG=2:20; arena=Target Center
+ATL,ATL_083,TDP,2025-01-27 23:20,2025-01-28 03:50,America/Chicago,America/New_York,,,,Minneapolis,Atlanta,inferred travel from Basketball-Reference schedule before game vs HOU
+ATL,ATL_084,GDP,2025-01-28 19:30,2025-01-28 21:45,America/New_York,America/New_York,HOU,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:15; arena=State Farm Arena
+ATL,ATL_085,TDP,2025-01-29 22:30,2025-01-30 01:00,America/New_York,America/New_York,,,,Atlanta,Cleveland,inferred travel from Basketball-Reference schedule before game vs CLE
+ATL,ATL_086,GDP,2025-01-30 19:00,2025-01-30 21:11,America/New_York,America/New_York,CLE,AWAY,Cleveland,,,Basketball-Reference schedule; LOG=2:11; arena=Rocket Arena
+ATL,ATL_087,TDP,2025-01-31 20:30,2025-01-31 23:00,America/New_York,America/Indiana/Indianapolis,,,,Cleveland,Indianapolis,inferred travel from Basketball-Reference schedule before game vs IND
+ATL,ATL_088,GDP,2025-02-01 17:00,2025-02-01 19:28,America/Indiana/Indianapolis,America/Indiana/Indianapolis,IND,AWAY,Indianapolis,,,Basketball-Reference schedule; LOG=2:28; arena=Gainbridge Fieldhouse
+ATL,ATL_089,TDP,2025-02-02 22:30,2025-02-03 01:00,America/Indiana/Indianapolis,America/New_York,,,,Indianapolis,Detroit,inferred travel from Basketball-Reference schedule before game vs DET
+ATL,ATL_090,GDP,2025-02-03 19:00,2025-02-03 21:28,America/New_York,America/New_York,DET,AWAY,Detroit,,,Basketball-Reference schedule; LOG=2:28; arena=Little Caesars Arena
+ATL,ATL_091,TDP,2025-02-04 22:30,2025-02-05 01:00,America/New_York,America/New_York,,,,Detroit,Atlanta,inferred travel from Basketball-Reference schedule before game vs SAS
+ATL,ATL_092,GDP,2025-02-05 19:00,2025-02-05 21:19,America/New_York,America/New_York,SAS,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:19; arena=State Farm Arena
+ATL,ATL_093,GDP,2025-02-07 19:30,2025-02-07 21:41,America/New_York,America/New_York,MIL,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:11; arena=State Farm Arena
+ATL,ATL_094,TDP,2025-02-07 23:41,2025-02-08 02:11,America/New_York,America/New_York,,,,Atlanta,Washington,inferred travel from Basketball-Reference schedule before game vs WAS
+ATL,ATL_095,GDP,2025-02-08 19:00,2025-02-08 21:08,America/New_York,America/New_York,WAS,AWAY,Washington,,,Basketball-Reference schedule; LOG=2:08; arena=Capital One Arena
+ATL,ATL_096,TDP,2025-02-09 22:30,2025-02-10 01:00,America/New_York,America/New_York,,,,Washington,Orlando,inferred travel from Basketball-Reference schedule before game vs ORL
+ATL,ATL_097,GDP,2025-02-10 19:00,2025-02-10 21:21,America/New_York,America/New_York,ORL,AWAY,Orlando,,,Basketball-Reference schedule; LOG=2:21; arena=Kia Center
+ATL,ATL_098,TDP,2025-02-11 23:00,2025-02-12 01:30,America/New_York,America/New_York,,,,Orlando,New York,inferred travel from Basketball-Reference schedule before game vs NYK
+ATL,ATL_099,GDP,2025-02-12 19:30,2025-02-12 22:24,America/New_York,America/New_York,NYK,AWAY,New York,,,Basketball-Reference schedule; LOG=2:54; arena=Madison Square Garden (IV); notes=OT
+ATL,ATL_100,TDP,2025-02-19 23:00,2025-02-20 01:30,America/New_York,America/New_York,,,,New York,Atlanta,inferred travel from Basketball-Reference schedule before game vs ORL
+ATL,ATL_101,GDP,2025-02-20 19:30,2025-02-20 21:58,America/New_York,America/New_York,ORL,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:28; arena=State Farm Arena
+ATL,ATL_102,GDP,2025-02-23 18:00,2025-02-23 20:30,America/New_York,America/New_York,DET,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:30; arena=State Farm Arena
+ATL,ATL_103,GDP,2025-02-24 19:30,2025-02-24 21:44,America/New_York,America/New_York,MIA,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:14; arena=State Farm Arena
+ATL,ATL_104,TDP,2025-02-25 23:00,2025-02-26 01:30,America/New_York,America/New_York,,,,Atlanta,Miami,inferred travel from Basketball-Reference schedule before game vs MIA
+ATL,ATL_105,GDP,2025-02-26 19:30,2025-02-26 21:32,America/New_York,America/New_York,MIA,AWAY,Miami,,,Basketball-Reference schedule; LOG=2:02; arena=Kaseya Center
+ATL,ATL_106,TDP,2025-02-27 23:00,2025-02-28 01:30,America/New_York,America/New_York,,,,Miami,Atlanta,inferred travel from Basketball-Reference schedule before game vs OKC
+ATL,ATL_107,GDP,2025-02-28 19:30,2025-02-28 21:34,America/New_York,America/New_York,OKC,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:04; arena=State Farm Arena
+ATL,ATL_108,TDP,2025-03-02 22:30,2025-03-03 01:00,America/New_York,America/Chicago,,,,Atlanta,Memphis,inferred travel from Basketball-Reference schedule before game vs MEM
+ATL,ATL_109,GDP,2025-03-03 19:00,2025-03-03 21:13,America/Chicago,America/Chicago,MEM,AWAY,Memphis,,,Basketball-Reference schedule; LOG=2:13; arena=FedEx Forum
+ATL,ATL_110,TDP,2025-03-03 23:13,2025-03-04 03:43,America/Chicago,America/New_York,,,,Memphis,Atlanta,inferred travel from Basketball-Reference schedule before game vs MIL
+ATL,ATL_111,GDP,2025-03-04 19:30,2025-03-04 21:42,America/New_York,America/New_York,MIL,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:12; arena=State Farm Arena
+ATL,ATL_112,GDP,2025-03-06 19:30,2025-03-06 21:44,America/New_York,America/New_York,IND,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:14; arena=State Farm Arena
+ATL,ATL_113,GDP,2025-03-08 19:30,2025-03-08 22:02,America/New_York,America/New_York,IND,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:32; arena=State Farm Arena
+ATL,ATL_114,GDP,2025-03-10 19:30,2025-03-10 21:42,America/New_York,America/New_York,PHI,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:12; arena=State Farm Arena
+ATL,ATL_115,GDP,2025-03-12 19:30,2025-03-12 21:48,America/New_York,America/New_York,CHA,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:18; arena=State Farm Arena
+ATL,ATL_116,GDP,2025-03-14 19:30,2025-03-14 21:43,America/New_York,America/New_York,LAC,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:13; arena=State Farm Arena
+ATL,ATL_117,TDP,2025-03-15 21:30,2025-03-16 00:00,America/New_York,America/New_York,,,,Atlanta,Brooklyn,inferred travel from Basketball-Reference schedule before game vs BKN
+ATL,ATL_118,GDP,2025-03-16 18:00,2025-03-16 20:21,America/New_York,America/New_York,BKN,AWAY,Brooklyn,,,Basketball-Reference schedule; LOG=2:21; arena=Barclays Center
+ATL,ATL_119,TDP,2025-03-17 22:30,2025-03-18 01:00,America/New_York,America/New_York,,,,Brooklyn,Charlotte,inferred travel from Basketball-Reference schedule before game vs CHA
+ATL,ATL_120,GDP,2025-03-18 19:00,2025-03-18 21:05,America/New_York,America/New_York,CHA,AWAY,Charlotte,,,Basketball-Reference schedule; LOG=2:05; arena=Spectrum Center
+ATL,ATL_121,TDP,2025-03-21 22:30,2025-03-22 01:00,America/New_York,America/New_York,,,,Charlotte,Atlanta,inferred travel from Basketball-Reference schedule before game vs GSW
+ATL,ATL_122,GDP,2025-03-22 19:00,2025-03-22 21:10,America/New_York,America/New_York,GSW,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:10; arena=State Farm Arena
+ATL,ATL_123,GDP,2025-03-23 18:00,2025-03-23 20:11,America/New_York,America/New_York,PHI,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:11; arena=State Farm Arena
+ATL,ATL_124,TDP,2025-03-24 22:30,2025-03-25 01:00,America/New_York,America/Chicago,,,,Atlanta,Houston,inferred travel from Basketball-Reference schedule before game vs HOU
+ATL,ATL_125,GDP,2025-03-25 19:00,2025-03-25 21:21,America/Chicago,America/Chicago,HOU,AWAY,Houston,,,Basketball-Reference schedule; LOG=2:21; arena=Toyota Center
+ATL,ATL_126,TDP,2025-03-26 21:00,2025-03-27 01:30,America/Chicago,America/New_York,,,,Houston,Miami,inferred travel from Basketball-Reference schedule before game vs MIA
+ATL,ATL_127,GDP,2025-03-27 19:30,2025-03-27 21:34,America/New_York,America/New_York,MIA,AWAY,Miami,,,Basketball-Reference schedule; LOG=2:04; arena=Kaseya Center
+ATL,ATL_128,TDP,2025-03-29 21:30,2025-03-30 00:00,America/New_York,America/Chicago,,,,Miami,Milwaukee,inferred travel from Basketball-Reference schedule before game vs MIL
+ATL,ATL_129,GDP,2025-03-30 18:00,2025-03-30 20:26,America/Chicago,America/Chicago,MIL,AWAY,Milwaukee,,,Basketball-Reference schedule; LOG=2:26; arena=Fiserv Forum
+ATL,ATL_130,TDP,2025-03-31 21:00,2025-04-01 01:30,America/Chicago,America/New_York,,,,Milwaukee,Atlanta,inferred travel from Basketball-Reference schedule before game vs POR
+ATL,ATL_131,GDP,2025-04-01 19:30,2025-04-01 21:53,America/New_York,America/New_York,POR,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:23; arena=State Farm Arena
+ATL,ATL_132,TDP,2025-04-01 23:53,2025-04-02 02:23,America/New_York,America/Chicago,,,,Atlanta,Dallas,inferred travel from Basketball-Reference schedule before game vs DAL
+ATL,ATL_133,GDP,2025-04-02 19:30,2025-04-02 21:44,America/Chicago,America/Chicago,DAL,AWAY,Dallas,,,Basketball-Reference schedule; LOG=2:14; arena=American Airlines Center
+ATL,ATL_134,TDP,2025-04-04 16:30,2025-04-04 21:00,America/Chicago,America/New_York,,,,Dallas,Atlanta,inferred travel from Basketball-Reference schedule before game vs NYK
+ATL,ATL_135,GDP,2025-04-05 15:00,2025-04-05 17:04,America/New_York,America/New_York,NYK,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:04; arena=State Farm Arena
+ATL,ATL_136,GDP,2025-04-06 18:00,2025-04-06 20:13,America/New_York,America/New_York,UTA,HOME,Atlanta,,,Basketball-Reference schedule; LOG=2:13; arena=State Farm Arena
+ATL,ATL_137,TDP,2025-04-07 22:30,2025-04-08 01:00,America/New_York,America/New_York,,,,Atlanta,Orlando,inferred travel from Basketball-Reference schedule before game vs ORL
+ATL,ATL_138,GDP,2025-04-08 19:00,2025-04-08 21:21,America/New_York,America/New_York,ORL,AWAY,Orlando,,,Basketball-Reference schedule; LOG=2:21; arena=Kia Center
+ATL,ATL_139,TDP,2025-04-09 23:00,2025-04-10 01:30,America/New_York,America/New_York,,,,Orlando,Brooklyn,inferred travel from Basketball-Reference schedule before game vs BKN
+ATL,ATL_140,GDP,2025-04-10 19:30,2025-04-10 21:45,America/New_York,America/New_York,BKN,AWAY,Brooklyn,,,Basketball-Reference schedule; LOG=2:15; arena=Barclays Center
+ATL,ATL_141,TDP,2025-04-10 23:45,2025-04-11 02:15,America/New_York,America/New_York,,,,Brooklyn,Philadelphia,inferred travel from Basketball-Reference schedule before game vs PHI
+ATL,ATL_142,GDP,2025-04-11 19:00,2025-04-11 21:09,America/New_York,America/New_York,PHI,AWAY,Philadelphia,,,Basketball-Reference schedule; LOG=2:09; arena=Wells Fargo Center
+ATL,ATL_143,TDP,2025-04-12 16:30,2025-04-12 19:00,America/New_York,America/New_York,,,,Philadelphia,Atlanta,inferred travel from Basketball-Reference schedule before game vs ORL
+ATL,ATL_144,GDP,2025-04-13 13:00,2025-04-13 14:53,America/New_York,America/New_York,ORL,HOME,Atlanta,,,Basketball-Reference schedule; LOG=1:53; arena=State Farm Arena

@@ -1,0 +1,142 @@
+team,period_id,period_type,start_datetime,end_datetime,start_timezone,end_timezone,opponent,home_away,host_city,origin_city,destination_city,notes
+OKC,OKC_001,TDP,2024-10-23 23:30,2024-10-24 02:00,America/Chicago,America/Denver,,,,Oklahoma City,Denver,inferred travel from Basketball-Reference schedule before game vs DEN
+OKC,OKC_002,GDP,2024-10-24 20:00,2024-10-24 22:10,America/Denver,America/Denver,DEN,AWAY,Denver,,,Basketball-Reference schedule; LOG=2:10; arena=Ball Arena
+OKC,OKC_003,TDP,2024-10-25 20:30,2024-10-26 01:00,America/Denver,America/Chicago,,,,Denver,Chicago,inferred travel from Basketball-Reference schedule before game vs CHI
+OKC,OKC_004,GDP,2024-10-26 19:00,2024-10-26 21:09,America/Chicago,America/Chicago,CHI,AWAY,Chicago,,,Basketball-Reference schedule; LOG=2:09; arena=United Center
+OKC,OKC_005,TDP,2024-10-26 23:09,2024-10-27 01:39,America/Chicago,America/Chicago,,,,Chicago,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs ATL
+OKC,OKC_006,GDP,2024-10-27 18:00,2024-10-27 20:23,America/Chicago,America/Chicago,ATL,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:23; arena=Paycom Center
+OKC,OKC_007,GDP,2024-10-30 20:30,2024-10-30 22:31,America/Chicago,America/Chicago,SAS,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:01; arena=Paycom Center
+OKC,OKC_008,TDP,2024-10-31 22:30,2024-11-01 01:00,America/Chicago,America/Los_Angeles,,,,Oklahoma City,Portland,inferred travel from Basketball-Reference schedule before game vs POR
+OKC,OKC_009,GDP,2024-11-01 19:00,2024-11-01 21:11,America/Los_Angeles,America/Los_Angeles,POR,AWAY,Portland,,,Basketball-Reference schedule; LOG=2:11; arena=Moda Center
+OKC,OKC_010,TDP,2024-11-01 23:11,2024-11-02 01:41,America/Los_Angeles,America/Los_Angeles,,,,Portland,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAC
+OKC,OKC_011,GDP,2024-11-02 19:30,2024-11-02 21:41,America/Los_Angeles,America/Los_Angeles,LAC,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:11; arena=Intuit Dome
+OKC,OKC_012,TDP,2024-11-03 19:45,2024-11-04 02:15,America/Los_Angeles,America/Chicago,,,,Los Angeles,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs ORL
+OKC,OKC_013,GDP,2024-11-04 20:15,2024-11-04 22:30,America/Chicago,America/Chicago,ORL,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:15; arena=Paycom Center
+OKC,OKC_014,TDP,2024-11-05 22:30,2024-11-06 01:00,America/Chicago,America/Denver,,,,Oklahoma City,Denver,inferred travel from Basketball-Reference schedule before game vs DEN
+OKC,OKC_015,GDP,2024-11-06 19:00,2024-11-06 21:19,America/Denver,America/Denver,DEN,AWAY,Denver,,,Basketball-Reference schedule; LOG=2:19; arena=Ball Arena
+OKC,OKC_016,TDP,2024-11-07 20:30,2024-11-08 01:00,America/Denver,America/Chicago,,,,Denver,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs HOU
+OKC,OKC_017,GDP,2024-11-08 19:00,2024-11-08 21:14,America/Chicago,America/Chicago,HOU,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:14; arena=Paycom Center
+OKC,OKC_018,GDP,2024-11-10 18:00,2024-11-10 20:20,America/Chicago,America/Chicago,GSW,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:20; arena=Paycom Center
+OKC,OKC_019,GDP,2024-11-11 19:00,2024-11-11 21:25,America/Chicago,America/Chicago,LAC,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:25; arena=Paycom Center
+OKC,OKC_020,GDP,2024-11-13 18:30,2024-11-13 20:42,America/Chicago,America/Chicago,NOP,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:12; arena=Paycom Center
+OKC,OKC_021,GDP,2024-11-15 19:00,2024-11-15 21:17,America/Chicago,America/Chicago,PHX,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:17; arena=Paycom Center; notes=NBA Cup
+OKC,OKC_022,GDP,2024-11-17 18:00,2024-11-17 20:33,America/Chicago,America/Chicago,DAL,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:33; arena=Paycom Center
+OKC,OKC_023,TDP,2024-11-19 00:00,2024-11-19 02:30,America/Chicago,America/Chicago,,,,Oklahoma City,San Antonio,inferred travel from Basketball-Reference schedule before game vs SAS
+OKC,OKC_024,GDP,2024-11-19 20:30,2024-11-19 22:46,America/Chicago,America/Chicago,SAS,AWAY,San Antonio,,,Basketball-Reference schedule; LOG=2:16; arena=Frost Bank Center; notes=NBA Cup
+OKC,OKC_025,TDP,2024-11-20 00:46,2024-11-20 03:16,America/Chicago,America/Chicago,,,,San Antonio,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs POR
+OKC,OKC_026,GDP,2024-11-20 19:00,2024-11-20 21:17,America/Chicago,America/Chicago,POR,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:17; arena=Paycom Center
+OKC,OKC_027,TDP,2024-11-24 22:30,2024-11-25 01:00,America/Chicago,America/Los_Angeles,,,,Oklahoma City,Sacramento,inferred travel from Basketball-Reference schedule before game vs SAC
+OKC,OKC_028,GDP,2024-11-25 19:00,2024-11-25 21:11,America/Los_Angeles,America/Los_Angeles,SAC,AWAY,Sacramento,,,Basketball-Reference schedule; LOG=2:11; arena=Golden 1 Center
+OKC,OKC_029,TDP,2024-11-26 22:30,2024-11-27 01:00,America/Los_Angeles,America/Los_Angeles,,,,Sacramento,San Francisco,inferred travel from Basketball-Reference schedule before game vs GSW
+OKC,OKC_030,GDP,2024-11-27 19:00,2024-11-27 21:24,America/Los_Angeles,America/Los_Angeles,GSW,AWAY,San Francisco,,,Basketball-Reference schedule; LOG=2:24; arena=Chase Center
+OKC,OKC_031,TDP,2024-11-28 22:30,2024-11-29 01:00,America/Los_Angeles,America/Los_Angeles,,,,San Francisco,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAL
+OKC,OKC_032,GDP,2024-11-29 19:00,2024-11-29 21:16,America/Los_Angeles,America/Los_Angeles,LAL,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:16; arena=Crypto.com Arena; notes=NBA Cup
+OKC,OKC_033,TDP,2024-11-30 17:30,2024-12-01 00:00,America/Los_Angeles,America/Chicago,,,,Los Angeles,Houston,inferred travel from Basketball-Reference schedule before game vs HOU
+OKC,OKC_034,GDP,2024-12-01 18:00,2024-12-01 20:35,America/Chicago,America/Chicago,HOU,AWAY,Houston,,,Basketball-Reference schedule; LOG=2:35; arena=Toyota Center
+OKC,OKC_035,TDP,2024-12-02 22:30,2024-12-03 01:00,America/Chicago,America/Chicago,,,,Houston,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs UTA
+OKC,OKC_036,GDP,2024-12-03 19:00,2024-12-03 21:13,America/Chicago,America/Chicago,UTA,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:13; arena=Paycom Center; notes=NBA Cup
+OKC,OKC_037,TDP,2024-12-04 21:00,2024-12-05 01:30,America/Chicago,America/Toronto,,,,Oklahoma City,Toronto,inferred travel from Basketball-Reference schedule before game vs TOR
+OKC,OKC_038,GDP,2024-12-05 19:30,2024-12-05 21:32,America/Toronto,America/Toronto,TOR,AWAY,Toronto,,,Basketball-Reference schedule; LOG=2:02; arena=Scotiabank Arena
+OKC,OKC_039,TDP,2024-12-06 21:30,2024-12-07 00:00,America/Toronto,America/Chicago,,,,Toronto,New Orleans,inferred travel from Basketball-Reference schedule before game vs NOP
+OKC,OKC_040,GDP,2024-12-07 18:00,2024-12-07 20:17,America/Chicago,America/Chicago,NOP,AWAY,New Orleans,,,Basketball-Reference schedule; LOG=2:17; arena=Smoothie King Center
+OKC,OKC_041,TDP,2024-12-10 00:00,2024-12-10 02:30,America/Chicago,America/Chicago,,,,New Orleans,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs DAL
+OKC,OKC_042,GDP,2024-12-10 20:30,2024-12-10 22:38,America/Chicago,America/Chicago,DAL,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:08; arena=Paycom Center; notes=NBA Cup
+OKC,OKC_043,TDP,2024-12-13 21:00,2024-12-13 23:30,America/Chicago,America/Los_Angeles,,,,Oklahoma City,Las Vegas,inferred travel from Basketball-Reference schedule before game vs HOU
+OKC,OKC_044,GDP,2024-12-14 17:30,2024-12-14 19:54,America/Los_Angeles,America/Los_Angeles,HOU,HOME,Las Vegas,,,Basketball-Reference schedule; LOG=2:24; arena=T-Mobile Arena; notes=NBA Cup
+OKC,OKC_045,TDP,2024-12-18 16:30,2024-12-19 01:00,America/Los_Angeles,America/New_York,,,,Las Vegas,Orlando,inferred travel from Basketball-Reference schedule before game vs ORL
+OKC,OKC_046,GDP,2024-12-19 19:00,2024-12-19 21:26,America/New_York,America/New_York,ORL,AWAY,Orlando,,,Basketball-Reference schedule; LOG=2:26; arena=Kia Center
+OKC,OKC_047,TDP,2024-12-19 23:30,2024-12-20 02:00,America/New_York,America/New_York,,,,Orlando,Miami,inferred travel from Basketball-Reference schedule before game vs MIA
+OKC,OKC_048,GDP,2024-12-20 20:00,2024-12-20 22:17,America/New_York,America/New_York,MIA,AWAY,Miami,,,Basketball-Reference schedule; LOG=2:17; arena=Kaseya Center
+OKC,OKC_049,TDP,2024-12-22 22:30,2024-12-23 01:00,America/New_York,America/Chicago,,,,Miami,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs WAS
+OKC,OKC_050,GDP,2024-12-23 19:00,2024-12-23 21:17,America/Chicago,America/Chicago,WAS,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:17; arena=Paycom Center
+OKC,OKC_051,TDP,2024-12-25 20:30,2024-12-26 01:00,America/Chicago,America/Indiana/Indianapolis,,,,Oklahoma City,Indianapolis,inferred travel from Basketball-Reference schedule before game vs IND
+OKC,OKC_052,GDP,2024-12-26 19:00,2024-12-26 21:11,America/Indiana/Indianapolis,America/Indiana/Indianapolis,IND,AWAY,Indianapolis,,,Basketball-Reference schedule; LOG=2:11; arena=Gainbridge Fieldhouse
+OKC,OKC_053,TDP,2024-12-27 21:30,2024-12-28 00:00,America/Indiana/Indianapolis,America/New_York,,,,Indianapolis,Charlotte,inferred travel from Basketball-Reference schedule before game vs CHA
+OKC,OKC_054,GDP,2024-12-28 18:00,2024-12-28 20:09,America/New_York,America/New_York,CHA,AWAY,Charlotte,,,Basketball-Reference schedule; LOG=2:09; arena=Spectrum Center
+OKC,OKC_055,TDP,2024-12-28 22:09,2024-12-29 00:39,America/New_York,America/Chicago,,,,Charlotte,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs MEM
+OKC,OKC_056,GDP,2024-12-29 18:00,2024-12-29 20:08,America/Chicago,America/Chicago,MEM,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:08; arena=Paycom Center
+OKC,OKC_057,GDP,2024-12-31 19:00,2024-12-31 21:09,America/Chicago,America/Chicago,MIN,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:09; arena=Paycom Center
+OKC,OKC_058,GDP,2025-01-02 19:00,2025-01-02 21:04,America/Chicago,America/Chicago,LAC,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:04; arena=Paycom Center
+OKC,OKC_059,GDP,2025-01-03 19:00,2025-01-03 21:13,America/Chicago,America/Chicago,NYK,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:13; arena=Paycom Center
+OKC,OKC_060,GDP,2025-01-05 14:30,2025-01-05 16:38,America/Chicago,America/Chicago,BOS,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:08; arena=Paycom Center
+OKC,OKC_061,TDP,2025-01-07 20:30,2025-01-08 01:00,America/Chicago,America/New_York,,,,Oklahoma City,Cleveland,inferred travel from Basketball-Reference schedule before game vs CLE
+OKC,OKC_062,GDP,2025-01-08 19:00,2025-01-08 21:19,America/New_York,America/New_York,CLE,AWAY,Cleveland,,,Basketball-Reference schedule; LOG=2:19; arena=Rocket Arena
+OKC,OKC_063,TDP,2025-01-09 23:00,2025-01-10 01:30,America/New_York,America/New_York,,,,Cleveland,New York,inferred travel from Basketball-Reference schedule before game vs NYK
+OKC,OKC_064,GDP,2025-01-10 19:30,2025-01-10 21:36,America/New_York,America/New_York,NYK,AWAY,New York,,,Basketball-Reference schedule; LOG=2:06; arena=Madison Square Garden (IV)
+OKC,OKC_065,TDP,2025-01-11 21:30,2025-01-12 00:00,America/New_York,America/New_York,,,,New York,Washington,inferred travel from Basketball-Reference schedule before game vs WAS
+OKC,OKC_066,GDP,2025-01-12 18:00,2025-01-12 20:18,America/New_York,America/New_York,WAS,AWAY,Washington,,,Basketball-Reference schedule; LOG=2:18; arena=Capital One Arena
+OKC,OKC_067,TDP,2025-01-13 22:30,2025-01-14 01:00,America/New_York,America/New_York,,,,Washington,Philadelphia,inferred travel from Basketball-Reference schedule before game vs PHI
+OKC,OKC_068,GDP,2025-01-14 19:00,2025-01-14 21:05,America/New_York,America/New_York,PHI,AWAY,Philadelphia,,,Basketball-Reference schedule; LOG=2:05; arena=Wells Fargo Center
+OKC,OKC_069,TDP,2025-01-15 22:00,2025-01-16 00:30,America/New_York,America/Chicago,,,,Philadelphia,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs CLE
+OKC,OKC_070,GDP,2025-01-16 18:30,2025-01-16 20:42,America/Chicago,America/Chicago,CLE,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:12; arena=Paycom Center
+OKC,OKC_071,TDP,2025-01-16 23:00,2025-01-17 01:30,America/Chicago,America/Chicago,,,,Oklahoma City,Dallas,inferred travel from Basketball-Reference schedule before game vs DAL
+OKC,OKC_072,GDP,2025-01-17 19:30,2025-01-17 22:01,America/Chicago,America/Chicago,DAL,AWAY,Dallas,,,Basketball-Reference schedule; LOG=2:31; arena=American Airlines Center
+OKC,OKC_073,TDP,2025-01-18 21:30,2025-01-19 00:00,America/Chicago,America/Chicago,,,,Dallas,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs BKN
+OKC,OKC_074,GDP,2025-01-19 18:00,2025-01-19 20:03,America/Chicago,America/Chicago,BKN,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:03; arena=Paycom Center
+OKC,OKC_075,GDP,2025-01-22 19:00,2025-01-22 21:18,America/Chicago,America/Chicago,UTA,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:18; arena=Paycom Center
+OKC,OKC_076,GDP,2025-01-23 19:00,2025-01-23 21:31,America/Chicago,America/Chicago,DAL,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:31; arena=Paycom Center
+OKC,OKC_077,TDP,2025-01-25 18:30,2025-01-25 21:00,America/Chicago,America/Los_Angeles,,,,Oklahoma City,Portland,inferred travel from Basketball-Reference schedule before game vs POR
+OKC,OKC_078,GDP,2025-01-26 15:00,2025-01-26 17:19,America/Los_Angeles,America/Los_Angeles,POR,AWAY,Portland,,,Basketball-Reference schedule; LOG=2:19; arena=Moda Center
+OKC,OKC_079,TDP,2025-01-28 22:30,2025-01-29 01:00,America/Los_Angeles,America/Los_Angeles,,,,Portland,San Francisco,inferred travel from Basketball-Reference schedule before game vs GSW
+OKC,OKC_080,GDP,2025-01-29 19:00,2025-01-29 21:30,America/Los_Angeles,America/Los_Angeles,GSW,AWAY,San Francisco,,,Basketball-Reference schedule; LOG=2:30; arena=Chase Center
+OKC,OKC_081,TDP,2025-01-31 18:30,2025-02-01 01:00,America/Los_Angeles,America/Chicago,,,,San Francisco,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs SAC
+OKC,OKC_082,GDP,2025-02-01 19:00,2025-02-01 21:02,America/Chicago,America/Chicago,SAC,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:02; arena=Paycom Center
+OKC,OKC_083,GDP,2025-02-03 19:00,2025-02-03 21:00,America/Chicago,America/Chicago,MIL,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:00; arena=Paycom Center
+OKC,OKC_084,GDP,2025-02-05 20:30,2025-02-05 22:49,America/Chicago,America/Chicago,PHX,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:19; arena=Paycom Center
+OKC,OKC_085,GDP,2025-02-07 19:00,2025-02-07 21:18,America/Chicago,America/Chicago,TOR,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:18; arena=Paycom Center
+OKC,OKC_086,TDP,2025-02-07 23:18,2025-02-08 01:48,America/Chicago,America/Chicago,,,,Oklahoma City,Memphis,inferred travel from Basketball-Reference schedule before game vs MEM
+OKC,OKC_087,GDP,2025-02-08 19:00,2025-02-08 21:20,America/Chicago,America/Chicago,MEM,AWAY,Memphis,,,Basketball-Reference schedule; LOG=2:20; arena=FedEx Forum
+OKC,OKC_088,TDP,2025-02-09 22:30,2025-02-10 01:00,America/Chicago,America/Chicago,,,,Memphis,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs NOP
+OKC,OKC_089,GDP,2025-02-10 19:00,2025-02-10 21:09,America/Chicago,America/Chicago,NOP,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:09; arena=Paycom Center
+OKC,OKC_090,GDP,2025-02-12 19:00,2025-02-12 21:10,America/Chicago,America/Chicago,MIA,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:10; arena=Paycom Center
+OKC,OKC_091,TDP,2025-02-12 23:10,2025-02-13 01:40,America/Chicago,America/Chicago,,,,Oklahoma City,Minneapolis,inferred travel from Basketball-Reference schedule before game vs MIN
+OKC,OKC_092,GDP,2025-02-13 19:30,2025-02-13 21:50,America/Chicago,America/Chicago,MIN,AWAY,Minneapolis,,,Basketball-Reference schedule; LOG=2:20; arena=Target Center
+OKC,OKC_093,TDP,2025-02-20 23:00,2025-02-21 01:30,America/Chicago,America/Denver,,,,Minneapolis,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs UTA
+OKC,OKC_094,GDP,2025-02-21 19:30,2025-02-21 21:33,America/Denver,America/Denver,UTA,AWAY,Salt Lake City,,,Basketball-Reference schedule; LOG=2:03; arena=Delta Center
+OKC,OKC_095,TDP,2025-02-22 22:00,2025-02-23 02:30,America/Denver,America/Chicago,,,,Salt Lake City,Minneapolis,inferred travel from Basketball-Reference schedule before game vs MIN
+OKC,OKC_096,GDP,2025-02-23 20:30,2025-02-23 22:55,America/Chicago,America/Chicago,MIN,AWAY,Minneapolis,,,Basketball-Reference schedule; LOG=2:25; arena=Target Center
+OKC,OKC_097,TDP,2025-02-24 00:55,2025-02-24 03:25,America/Chicago,America/Chicago,,,,Minneapolis,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs MIN
+OKC,OKC_098,GDP,2025-02-24 19:00,2025-02-24 21:35,America/Chicago,America/Chicago,MIN,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:35; arena=Paycom Center; notes=OT
+OKC,OKC_099,TDP,2025-02-25 21:00,2025-02-26 01:30,America/Chicago,America/New_York,,,,Oklahoma City,Brooklyn,inferred travel from Basketball-Reference schedule before game vs BKN
+OKC,OKC_100,GDP,2025-02-26 19:30,2025-02-26 22:00,America/New_York,America/New_York,BKN,AWAY,Brooklyn,,,Basketball-Reference schedule; LOG=2:30; arena=Barclays Center
+OKC,OKC_101,TDP,2025-02-27 23:00,2025-02-28 01:30,America/New_York,America/New_York,,,,Brooklyn,Atlanta,inferred travel from Basketball-Reference schedule before game vs ATL
+OKC,OKC_102,GDP,2025-02-28 19:30,2025-02-28 21:34,America/New_York,America/New_York,ATL,AWAY,Atlanta,,,Basketball-Reference schedule; LOG=2:04; arena=State Farm Arena
+OKC,OKC_103,TDP,2025-03-01 21:30,2025-03-02 00:00,America/New_York,America/Chicago,,,,Atlanta,San Antonio,inferred travel from Basketball-Reference schedule before game vs SAS
+OKC,OKC_104,GDP,2025-03-02 18:00,2025-03-02 20:21,America/Chicago,America/Chicago,SAS,AWAY,San Antonio,,,Basketball-Reference schedule; LOG=2:21; arena=Frost Bank Center
+OKC,OKC_105,TDP,2025-03-02 22:30,2025-03-03 01:00,America/Chicago,America/Chicago,,,,San Antonio,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs HOU
+OKC,OKC_106,GDP,2025-03-03 19:00,2025-03-03 21:06,America/Chicago,America/Chicago,HOU,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:06; arena=Paycom Center
+OKC,OKC_107,TDP,2025-03-05 00:00,2025-03-05 02:30,America/Chicago,America/Chicago,,,,Oklahoma City,Memphis,inferred travel from Basketball-Reference schedule before game vs MEM
+OKC,OKC_108,GDP,2025-03-05 20:30,2025-03-05 22:56,America/Chicago,America/Chicago,MEM,AWAY,Memphis,,,Basketball-Reference schedule; LOG=2:26; arena=FedEx Forum
+OKC,OKC_109,TDP,2025-03-06 22:30,2025-03-07 01:00,America/Chicago,America/Chicago,,,,Memphis,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs POR
+OKC,OKC_110,GDP,2025-03-07 19:00,2025-03-07 21:07,America/Chicago,America/Chicago,POR,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:07; arena=Paycom Center
+OKC,OKC_111,GDP,2025-03-09 12:00,2025-03-09 14:17,America/Chicago,America/Chicago,DEN,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:17; arena=Paycom Center
+OKC,OKC_112,GDP,2025-03-10 19:00,2025-03-10 21:09,America/Chicago,America/Chicago,DEN,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:09; arena=Paycom Center
+OKC,OKC_113,TDP,2025-03-11 21:00,2025-03-12 01:30,America/Chicago,America/New_York,,,,Oklahoma City,Boston,inferred travel from Basketball-Reference schedule before game vs BOS
+OKC,OKC_114,GDP,2025-03-12 19:30,2025-03-12 21:47,America/New_York,America/New_York,BOS,AWAY,Boston,,,Basketball-Reference schedule; LOG=2:17; arena=TD Garden
+OKC,OKC_115,TDP,2025-03-14 22:30,2025-03-15 01:00,America/New_York,America/New_York,,,,Boston,Detroit,inferred travel from Basketball-Reference schedule before game vs DET
+OKC,OKC_116,GDP,2025-03-15 19:00,2025-03-15 21:34,America/New_York,America/New_York,DET,AWAY,Detroit,,,Basketball-Reference schedule; LOG=2:34; arena=Little Caesars Arena
+OKC,OKC_117,TDP,2025-03-15 23:34,2025-03-16 02:04,America/New_York,America/Chicago,,,,Detroit,Milwaukee,inferred travel from Basketball-Reference schedule before game vs MIL
+OKC,OKC_118,GDP,2025-03-16 20:00,2025-03-16 22:30,America/Chicago,America/Chicago,MIL,AWAY,Milwaukee,,,Basketball-Reference schedule; LOG=2:30; arena=Fiserv Forum
+OKC,OKC_119,TDP,2025-03-18 22:30,2025-03-19 01:00,America/Chicago,America/Chicago,,,,Milwaukee,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs PHI
+OKC,OKC_120,GDP,2025-03-19 19:00,2025-03-19 21:00,America/Chicago,America/Chicago,PHI,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:00; arena=Paycom Center
+OKC,OKC_121,GDP,2025-03-21 19:00,2025-03-21 21:00,America/Chicago,America/Chicago,CHA,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:00; arena=Paycom Center
+OKC,OKC_122,TDP,2025-03-22 21:30,2025-03-23 00:00,America/Chicago,America/Los_Angeles,,,,Oklahoma City,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAC
+OKC,OKC_123,GDP,2025-03-23 18:00,2025-03-23 20:25,America/Los_Angeles,America/Los_Angeles,LAC,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:25; arena=Intuit Dome
+OKC,OKC_124,TDP,2025-03-24 22:30,2025-03-25 01:00,America/Los_Angeles,America/Los_Angeles,,,,Los Angeles,Sacramento,inferred travel from Basketball-Reference schedule before game vs SAC
+OKC,OKC_125,GDP,2025-03-25 19:00,2025-03-25 21:17,America/Los_Angeles,America/Los_Angeles,SAC,AWAY,Sacramento,,,Basketball-Reference schedule; LOG=2:17; arena=Golden 1 Center
+OKC,OKC_126,TDP,2025-03-26 18:30,2025-03-27 01:00,America/Los_Angeles,America/Chicago,,,,Sacramento,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs MEM
+OKC,OKC_127,GDP,2025-03-27 19:00,2025-03-27 21:15,America/Chicago,America/Chicago,MEM,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:15; arena=Paycom Center
+OKC,OKC_128,GDP,2025-03-29 19:00,2025-03-29 21:08,America/Chicago,America/Chicago,IND,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:08; arena=Paycom Center
+OKC,OKC_129,GDP,2025-03-31 19:00,2025-03-31 21:07,America/Chicago,America/Chicago,CHI,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:07; arena=Paycom Center
+OKC,OKC_130,GDP,2025-04-02 20:30,2025-04-02 22:53,America/Chicago,America/Chicago,DET,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:23; arena=Paycom Center
+OKC,OKC_131,TDP,2025-04-03 22:30,2025-04-04 01:00,America/Chicago,America/Chicago,,,,Oklahoma City,Houston,inferred travel from Basketball-Reference schedule before game vs HOU
+OKC,OKC_132,GDP,2025-04-04 19:00,2025-04-04 21:13,America/Chicago,America/Chicago,HOU,AWAY,Houston,,,Basketball-Reference schedule; LOG=2:13; arena=Toyota Center
+OKC,OKC_133,TDP,2025-04-05 18:00,2025-04-05 20:30,America/Chicago,America/Chicago,,,,Houston,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs LAL
+OKC,OKC_134,GDP,2025-04-06 14:30,2025-04-06 16:38,America/Chicago,America/Chicago,LAL,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:08; arena=Paycom Center
+OKC,OKC_135,GDP,2025-04-08 19:00,2025-04-08 21:20,America/Chicago,America/Chicago,LAL,HOME,Oklahoma City,,,Basketball-Reference schedule; LOG=2:20; arena=Paycom Center
+OKC,OKC_136,TDP,2025-04-08 23:30,2025-04-09 01:00,America/Chicago,America/Phoenix,,,,Oklahoma City,Phoenix,inferred travel from Basketball-Reference schedule before game vs PHX
+OKC,OKC_137,GDP,2025-04-09 19:00,2025-04-09 21:12,America/Phoenix,America/Phoenix,PHX,AWAY,Phoenix,,,Basketball-Reference schedule; LOG=2:12; arena=Footprint Center
+OKC,OKC_138,TDP,2025-04-10 22:00,2025-04-11 01:30,America/Phoenix,America/Denver,,,,Phoenix,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs UTA
+OKC,OKC_139,GDP,2025-04-11 19:30,2025-04-11 21:27,America/Denver,America/Denver,UTA,AWAY,Salt Lake City,,,Basketball-Reference schedule; LOG=1:57; arena=Delta Center
+OKC,OKC_140,TDP,2025-04-12 16:00,2025-04-12 20:30,America/Denver,America/Chicago,,,,Salt Lake City,New Orleans,inferred travel from Basketball-Reference schedule before game vs NOP
+OKC,OKC_141,GDP,2025-04-13 14:30,2025-04-13 16:39,America/Chicago,America/Chicago,NOP,AWAY,New Orleans,,,Basketball-Reference schedule; LOG=2:09; arena=Smoothie King Center

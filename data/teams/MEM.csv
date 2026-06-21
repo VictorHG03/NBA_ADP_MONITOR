@@ -1,0 +1,141 @@
+team,period_id,period_type,start_datetime,end_datetime,start_timezone,end_timezone,opponent,home_away,host_city,origin_city,destination_city,notes
+MEM,MEM_001,TDP,2024-10-22 22:30,2024-10-23 01:00,America/Chicago,America/Denver,,,,Memphis,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs UTA
+MEM,MEM_002,GDP,2024-10-23 19:00,2024-10-23 21:33,America/Denver,America/Denver,UTA,AWAY,Salt Lake City,,,Basketball-Reference schedule; LOG=2:33; arena=Delta Center
+MEM,MEM_003,TDP,2024-10-24 20:30,2024-10-25 01:00,America/Denver,America/Chicago,,,,Salt Lake City,Houston,inferred travel from Basketball-Reference schedule before game vs HOU
+MEM,MEM_004,GDP,2024-10-25 19:00,2024-10-25 21:31,America/Chicago,America/Chicago,HOU,AWAY,Houston,,,Basketball-Reference schedule; LOG=2:31; arena=Toyota Center
+MEM,MEM_005,TDP,2024-10-25 23:31,2024-10-26 02:01,America/Chicago,America/Chicago,,,,Houston,Memphis,inferred travel from Basketball-Reference schedule before game vs ORL
+MEM,MEM_006,GDP,2024-10-26 19:00,2024-10-26 21:16,America/Chicago,America/Chicago,ORL,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:16; arena=FedEx Forum
+MEM,MEM_007,GDP,2024-10-28 19:00,2024-10-28 21:09,America/Chicago,America/Chicago,CHI,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:09; arena=FedEx Forum
+MEM,MEM_008,GDP,2024-10-30 19:00,2024-10-30 21:26,America/Chicago,America/Chicago,BKN,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:26; arena=FedEx Forum
+MEM,MEM_009,GDP,2024-10-31 19:00,2024-10-31 21:12,America/Chicago,America/Chicago,MIL,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:12; arena=FedEx Forum
+MEM,MEM_010,TDP,2024-11-01 21:00,2024-11-02 01:30,America/Chicago,America/New_York,,,,Memphis,Philadelphia,inferred travel from Basketball-Reference schedule before game vs PHI
+MEM,MEM_011,GDP,2024-11-02 19:30,2024-11-02 21:42,America/New_York,America/New_York,PHI,AWAY,Philadelphia,,,Basketball-Reference schedule; LOG=2:12; arena=Wells Fargo Center
+MEM,MEM_012,TDP,2024-11-03 23:30,2024-11-04 02:00,America/New_York,America/New_York,,,,Philadelphia,Brooklyn,inferred travel from Basketball-Reference schedule before game vs BKN
+MEM,MEM_013,GDP,2024-11-04 20:00,2024-11-04 22:14,America/New_York,America/New_York,BKN,AWAY,Brooklyn,,,Basketball-Reference schedule; LOG=2:14; arena=Barclays Center
+MEM,MEM_014,TDP,2024-11-05 22:30,2024-11-06 01:00,America/New_York,America/Chicago,,,,Brooklyn,Memphis,inferred travel from Basketball-Reference schedule before game vs LAL
+MEM,MEM_015,GDP,2024-11-06 19:00,2024-11-06 21:11,America/Chicago,America/Chicago,LAL,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:11; arena=FedEx Forum
+MEM,MEM_016,GDP,2024-11-08 19:00,2024-11-08 21:23,America/Chicago,America/Chicago,WAS,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:23; arena=FedEx Forum
+MEM,MEM_017,TDP,2024-11-09 21:30,2024-11-10 00:00,America/Chicago,America/Los_Angeles,,,,Memphis,Portland,inferred travel from Basketball-Reference schedule before game vs POR
+MEM,MEM_018,GDP,2024-11-10 18:00,2024-11-10 20:05,America/Los_Angeles,America/Los_Angeles,POR,AWAY,Portland,,,Basketball-Reference schedule; LOG=2:05; arena=Moda Center
+MEM,MEM_019,TDP,2024-11-12 22:30,2024-11-13 01:00,America/Los_Angeles,America/Los_Angeles,,,,Portland,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAL
+MEM,MEM_020,GDP,2024-11-13 19:00,2024-11-13 21:31,America/Los_Angeles,America/Los_Angeles,LAL,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:31; arena=Crypto.com Arena
+MEM,MEM_021,TDP,2024-11-14 22:30,2024-11-15 01:00,America/Los_Angeles,America/Los_Angeles,,,,Los Angeles,San Francisco,inferred travel from Basketball-Reference schedule before game vs GSW
+MEM,MEM_022,GDP,2024-11-15 19:00,2024-11-15 21:35,America/Los_Angeles,America/Los_Angeles,GSW,AWAY,San Francisco,,,Basketball-Reference schedule; LOG=2:35; arena=Chase Center; notes=NBA Cup
+MEM,MEM_023,TDP,2024-11-16 16:30,2024-11-16 23:00,America/Los_Angeles,America/Chicago,,,,San Francisco,Memphis,inferred travel from Basketball-Reference schedule before game vs DEN
+MEM,MEM_024,GDP,2024-11-17 17:00,2024-11-17 19:12,America/Chicago,America/Chicago,DEN,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:12; arena=FedEx Forum
+MEM,MEM_025,GDP,2024-11-19 19:00,2024-11-19 21:25,America/Chicago,America/Chicago,DEN,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:25; arena=FedEx Forum; notes=NBA Cup
+MEM,MEM_026,GDP,2024-11-20 19:00,2024-11-20 21:19,America/Chicago,America/Chicago,PHI,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:19; arena=FedEx Forum
+MEM,MEM_027,TDP,2024-11-22 22:30,2024-11-23 01:00,America/Chicago,America/Chicago,,,,Memphis,Chicago,inferred travel from Basketball-Reference schedule before game vs CHI
+MEM,MEM_028,GDP,2024-11-23 19:00,2024-11-23 21:07,America/Chicago,America/Chicago,CHI,AWAY,Chicago,,,Basketball-Reference schedule; LOG=2:07; arena=United Center
+MEM,MEM_029,TDP,2024-11-24 22:30,2024-11-25 01:00,America/Chicago,America/Chicago,,,,Chicago,Memphis,inferred travel from Basketball-Reference schedule before game vs POR
+MEM,MEM_030,GDP,2024-11-25 19:00,2024-11-25 21:16,America/Chicago,America/Chicago,POR,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:16; arena=FedEx Forum
+MEM,MEM_031,GDP,2024-11-27 19:00,2024-11-27 21:11,America/Chicago,America/Chicago,DET,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:11; arena=FedEx Forum
+MEM,MEM_032,GDP,2024-11-29 16:00,2024-11-29 18:09,America/Chicago,America/Chicago,NOP,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:09; arena=FedEx Forum; notes=NBA Cup
+MEM,MEM_033,GDP,2024-12-01 14:30,2024-12-01 16:48,America/Chicago,America/Chicago,IND,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:18; arena=FedEx Forum
+MEM,MEM_034,TDP,2024-12-02 23:00,2024-12-03 01:30,America/Chicago,America/Chicago,,,,Memphis,Dallas,inferred travel from Basketball-Reference schedule before game vs DAL
+MEM,MEM_035,GDP,2024-12-03 19:30,2024-12-03 22:05,America/Chicago,America/Chicago,DAL,AWAY,Dallas,,,Basketball-Reference schedule; LOG=2:35; arena=American Airlines Center; notes=NBA Cup
+MEM,MEM_036,TDP,2024-12-04 22:30,2024-12-05 01:00,America/Chicago,America/Chicago,,,,Dallas,Memphis,inferred travel from Basketball-Reference schedule before game vs SAC
+MEM,MEM_037,GDP,2024-12-05 19:00,2024-12-05 21:28,America/Chicago,America/Chicago,SAC,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:28; arena=FedEx Forum
+MEM,MEM_038,TDP,2024-12-06 21:30,2024-12-07 02:00,America/Chicago,America/New_York,,,,Memphis,Boston,inferred travel from Basketball-Reference schedule before game vs BOS
+MEM,MEM_039,GDP,2024-12-07 20:00,2024-12-07 22:20,America/New_York,America/New_York,BOS,AWAY,Boston,,,Basketball-Reference schedule; LOG=2:20; arena=TD Garden
+MEM,MEM_040,TDP,2024-12-08 00:20,2024-12-08 02:50,America/New_York,America/New_York,,,,Boston,Washington,inferred travel from Basketball-Reference schedule before game vs WAS
+MEM,MEM_041,GDP,2024-12-08 19:00,2024-12-08 21:18,America/New_York,America/New_York,WAS,AWAY,Washington,,,Basketball-Reference schedule; LOG=2:18; arena=Capital One Arena
+MEM,MEM_042,TDP,2024-12-12 22:30,2024-12-13 01:00,America/New_York,America/Chicago,,,,Washington,Memphis,inferred travel from Basketball-Reference schedule before game vs BKN
+MEM,MEM_043,GDP,2024-12-13 19:00,2024-12-13 21:26,America/Chicago,America/Chicago,BKN,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:26; arena=FedEx Forum
+MEM,MEM_044,TDP,2024-12-14 22:00,2024-12-15 00:30,America/Chicago,America/Los_Angeles,,,,Memphis,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAL
+MEM,MEM_045,GDP,2024-12-15 18:30,2024-12-15 21:04,America/Los_Angeles,America/Los_Angeles,LAL,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:34; arena=Crypto.com Arena
+MEM,MEM_046,TDP,2024-12-18 18:30,2024-12-19 01:00,America/Los_Angeles,America/Chicago,,,,Los Angeles,Memphis,inferred travel from Basketball-Reference schedule before game vs GSW
+MEM,MEM_047,GDP,2024-12-19 19:00,2024-12-19 21:06,America/Chicago,America/Chicago,GSW,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:06; arena=FedEx Forum
+MEM,MEM_048,TDP,2024-12-20 21:00,2024-12-21 01:30,America/Chicago,America/New_York,,,,Memphis,Atlanta,inferred travel from Basketball-Reference schedule before game vs ATL
+MEM,MEM_049,GDP,2024-12-21 19:30,2024-12-21 21:34,America/New_York,America/New_York,ATL,AWAY,Atlanta,,,Basketball-Reference schedule; LOG=2:04; arena=State Farm Arena
+MEM,MEM_050,TDP,2024-12-22 22:30,2024-12-23 01:00,America/New_York,America/Chicago,,,,Atlanta,Memphis,inferred travel from Basketball-Reference schedule before game vs LAC
+MEM,MEM_051,GDP,2024-12-23 19:00,2024-12-23 21:26,America/Chicago,America/Chicago,LAC,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:26; arena=FedEx Forum
+MEM,MEM_052,GDP,2024-12-26 19:00,2024-12-26 21:12,America/Chicago,America/Chicago,TOR,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:12; arena=FedEx Forum
+MEM,MEM_053,TDP,2024-12-26 23:12,2024-12-27 01:42,America/Chicago,America/Chicago,,,,Memphis,New Orleans,inferred travel from Basketball-Reference schedule before game vs NOP
+MEM,MEM_054,GDP,2024-12-27 19:00,2024-12-27 21:24,America/Chicago,America/Chicago,NOP,AWAY,New Orleans,,,Basketball-Reference schedule; LOG=2:24; arena=Smoothie King Center
+MEM,MEM_055,TDP,2024-12-28 21:30,2024-12-29 00:00,America/Chicago,America/Chicago,,,,New Orleans,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs OKC
+MEM,MEM_056,GDP,2024-12-29 18:00,2024-12-29 20:08,America/Chicago,America/Chicago,OKC,AWAY,Oklahoma City,,,Basketball-Reference schedule; LOG=2:08; arena=Paycom Center
+MEM,MEM_057,TDP,2024-12-30 22:30,2024-12-31 01:00,America/Chicago,America/Phoenix,,,,Oklahoma City,Phoenix,inferred travel from Basketball-Reference schedule before game vs PHX
+MEM,MEM_058,GDP,2024-12-31 19:00,2024-12-31 21:27,America/Phoenix,America/Phoenix,PHX,AWAY,Phoenix,,,Basketball-Reference schedule; LOG=2:27; arena=Footprint Center
+MEM,MEM_059,TDP,2025-01-02 22:30,2025-01-03 01:00,America/Phoenix,America/Los_Angeles,,,,Phoenix,Sacramento,inferred travel from Basketball-Reference schedule before game vs SAC
+MEM,MEM_060,GDP,2025-01-03 19:00,2025-01-03 21:25,America/Los_Angeles,America/Los_Angeles,SAC,AWAY,Sacramento,,,Basketball-Reference schedule; LOG=2:25; arena=Golden 1 Center
+MEM,MEM_061,TDP,2025-01-03 23:25,2025-01-04 01:55,America/Los_Angeles,America/Los_Angeles,,,,Sacramento,San Francisco,inferred travel from Basketball-Reference schedule before game vs GSW
+MEM,MEM_062,GDP,2025-01-04 17:30,2025-01-04 19:48,America/Los_Angeles,America/Los_Angeles,GSW,AWAY,San Francisco,,,Basketball-Reference schedule; LOG=2:18; arena=Chase Center
+MEM,MEM_063,TDP,2025-01-05 18:30,2025-01-06 01:00,America/Los_Angeles,America/Chicago,,,,San Francisco,Memphis,inferred travel from Basketball-Reference schedule before game vs DAL
+MEM,MEM_064,GDP,2025-01-06 19:00,2025-01-06 21:12,America/Chicago,America/Chicago,DAL,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:12; arena=FedEx Forum
+MEM,MEM_065,GDP,2025-01-09 19:00,2025-01-09 21:33,America/Chicago,America/Chicago,HOU,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:33; arena=FedEx Forum
+MEM,MEM_066,TDP,2025-01-10 22:30,2025-01-11 01:00,America/Chicago,America/Chicago,,,,Memphis,Minneapolis,inferred travel from Basketball-Reference schedule before game vs MIN
+MEM,MEM_067,GDP,2025-01-11 19:00,2025-01-11 21:17,America/Chicago,America/Chicago,MIN,AWAY,Minneapolis,,,Basketball-Reference schedule; LOG=2:17; arena=Target Center
+MEM,MEM_068,TDP,2025-01-12 22:30,2025-01-13 01:00,America/Chicago,America/Chicago,,,,Minneapolis,Houston,inferred travel from Basketball-Reference schedule before game vs HOU
+MEM,MEM_069,GDP,2025-01-13 19:00,2025-01-13 21:20,America/Chicago,America/Chicago,HOU,AWAY,Houston,,,Basketball-Reference schedule; LOG=2:20; arena=Toyota Center
+MEM,MEM_070,TDP,2025-01-14 22:30,2025-01-15 01:00,America/Chicago,America/Chicago,,,,Houston,San Antonio,inferred travel from Basketball-Reference schedule before game vs SAS
+MEM,MEM_071,GDP,2025-01-15 19:00,2025-01-15 21:08,America/Chicago,America/Chicago,SAS,AWAY,San Antonio,,,Basketball-Reference schedule; LOG=2:08; arena=Frost Bank Center
+MEM,MEM_072,GDP,2025-01-17 20:30,2025-01-17 22:49,America/Chicago,America/Chicago,SAS,AWAY,San Antonio,,,Basketball-Reference schedule; LOG=2:19; arena=Frost Bank Center
+MEM,MEM_073,TDP,2025-01-19 17:00,2025-01-19 19:30,America/Chicago,America/Chicago,,,,San Antonio,Memphis,inferred travel from Basketball-Reference schedule before game vs MIN
+MEM,MEM_074,GDP,2025-01-20 13:30,2025-01-20 16:00,America/Chicago,America/Chicago,MIN,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:30; arena=FedEx Forum
+MEM,MEM_075,GDP,2025-01-22 19:00,2025-01-22 21:14,America/Chicago,America/Chicago,CHA,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:14; arena=FedEx Forum
+MEM,MEM_076,GDP,2025-01-24 19:00,2025-01-24 21:06,America/Chicago,America/Chicago,NOP,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:06; arena=FedEx Forum
+MEM,MEM_077,GDP,2025-01-25 19:00,2025-01-25 21:20,America/Chicago,America/Chicago,UTA,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:20; arena=FedEx Forum
+MEM,MEM_078,TDP,2025-01-26 21:00,2025-01-27 01:30,America/Chicago,America/New_York,,,,Memphis,New York,inferred travel from Basketball-Reference schedule before game vs NYK
+MEM,MEM_079,GDP,2025-01-27 19:30,2025-01-27 21:34,America/New_York,America/New_York,NYK,AWAY,New York,,,Basketball-Reference schedule; LOG=2:04; arena=Madison Square Garden (IV)
+MEM,MEM_080,TDP,2025-01-30 00:00,2025-01-30 02:30,America/New_York,America/Chicago,,,,New York,Memphis,inferred travel from Basketball-Reference schedule before game vs HOU
+MEM,MEM_081,GDP,2025-01-30 20:30,2025-01-30 22:59,America/Chicago,America/Chicago,HOU,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:29; arena=FedEx Forum
+MEM,MEM_082,TDP,2025-02-01 23:00,2025-02-02 01:30,America/Chicago,America/Chicago,,,,Memphis,Milwaukee,inferred travel from Basketball-Reference schedule before game vs MIL
+MEM,MEM_083,GDP,2025-02-02 19:30,2025-02-02 21:48,America/Chicago,America/Chicago,MIL,AWAY,Milwaukee,,,Basketball-Reference schedule; LOG=2:18; arena=Fiserv Forum
+MEM,MEM_084,TDP,2025-02-02 23:48,2025-02-03 02:18,America/Chicago,America/Chicago,,,,Milwaukee,Memphis,inferred travel from Basketball-Reference schedule before game vs SAS
+MEM,MEM_085,GDP,2025-02-03 19:00,2025-02-03 21:48,America/Chicago,America/Chicago,SAS,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:48; arena=FedEx Forum
+MEM,MEM_086,TDP,2025-02-04 21:00,2025-02-05 01:30,America/Chicago,America/Toronto,,,,Memphis,Toronto,inferred travel from Basketball-Reference schedule before game vs TOR
+MEM,MEM_087,GDP,2025-02-05 19:30,2025-02-05 21:43,America/Toronto,America/Toronto,TOR,AWAY,Toronto,,,Basketball-Reference schedule; LOG=2:13; arena=Scotiabank Arena
+MEM,MEM_088,TDP,2025-02-07 22:30,2025-02-08 01:00,America/Toronto,America/Chicago,,,,Toronto,Memphis,inferred travel from Basketball-Reference schedule before game vs OKC
+MEM,MEM_089,GDP,2025-02-08 19:00,2025-02-08 21:20,America/Chicago,America/Chicago,OKC,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:20; arena=FedEx Forum
+MEM,MEM_090,TDP,2025-02-10 23:30,2025-02-11 02:00,America/Chicago,America/Phoenix,,,,Memphis,Phoenix,inferred travel from Basketball-Reference schedule before game vs PHX
+MEM,MEM_091,GDP,2025-02-11 20:00,2025-02-11 22:30,America/Phoenix,America/Phoenix,PHX,AWAY,Phoenix,,,Basketball-Reference schedule; LOG=2:30; arena=Footprint Center
+MEM,MEM_092,TDP,2025-02-12 00:30,2025-02-12 03:00,America/Phoenix,America/Los_Angeles,,,,Phoenix,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAC
+MEM,MEM_093,GDP,2025-02-12 19:30,2025-02-12 21:43,America/Los_Angeles,America/Los_Angeles,LAC,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:13; arena=Intuit Dome
+MEM,MEM_094,TDP,2025-02-19 16:30,2025-02-20 01:00,America/Los_Angeles,America/Indiana/Indianapolis,,,,Los Angeles,Indianapolis,inferred travel from Basketball-Reference schedule before game vs IND
+MEM,MEM_095,GDP,2025-02-20 19:00,2025-02-20 21:13,America/Indiana/Indianapolis,America/Indiana/Indianapolis,IND,AWAY,Indianapolis,,,Basketball-Reference schedule; LOG=2:13; arena=Gainbridge Fieldhouse
+MEM,MEM_096,TDP,2025-02-20 23:13,2025-02-21 01:43,America/Indiana/Indianapolis,America/New_York,,,,Indianapolis,Orlando,inferred travel from Basketball-Reference schedule before game vs ORL
+MEM,MEM_097,GDP,2025-02-21 19:00,2025-02-21 21:26,America/New_York,America/New_York,ORL,AWAY,Orlando,,,Basketball-Reference schedule; LOG=2:26; arena=Kia Center
+MEM,MEM_098,TDP,2025-02-22 22:30,2025-02-23 01:00,America/New_York,America/New_York,,,,Orlando,Cleveland,inferred travel from Basketball-Reference schedule before game vs CLE
+MEM,MEM_099,GDP,2025-02-23 19:00,2025-02-23 21:41,America/New_York,America/New_York,CLE,AWAY,Cleveland,,,Basketball-Reference schedule; LOG=2:41; arena=Rocket Arena
+MEM,MEM_100,TDP,2025-02-24 22:30,2025-02-25 01:00,America/New_York,America/Chicago,,,,Cleveland,Memphis,inferred travel from Basketball-Reference schedule before game vs PHX
+MEM,MEM_101,GDP,2025-02-25 19:00,2025-02-25 21:38,America/Chicago,America/Chicago,PHX,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:38; arena=FedEx Forum; notes=OT
+MEM,MEM_102,GDP,2025-02-28 19:00,2025-02-28 21:18,America/Chicago,America/Chicago,NYK,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:18; arena=FedEx Forum
+MEM,MEM_103,GDP,2025-03-01 19:00,2025-03-01 21:18,America/Chicago,America/Chicago,SAS,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:18; arena=FedEx Forum
+MEM,MEM_104,GDP,2025-03-03 19:00,2025-03-03 21:13,America/Chicago,America/Chicago,ATL,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:13; arena=FedEx Forum
+MEM,MEM_105,GDP,2025-03-05 20:30,2025-03-05 22:56,America/Chicago,America/Chicago,OKC,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:26; arena=FedEx Forum
+MEM,MEM_106,TDP,2025-03-06 22:00,2025-03-07 00:30,America/Chicago,America/Chicago,,,,Memphis,Dallas,inferred travel from Basketball-Reference schedule before game vs DAL
+MEM,MEM_107,GDP,2025-03-07 18:30,2025-03-07 20:42,America/Chicago,America/Chicago,DAL,AWAY,Dallas,,,Basketball-Reference schedule; LOG=2:12; arena=American Airlines Center
+MEM,MEM_108,TDP,2025-03-08 20:30,2025-03-08 23:00,America/Chicago,America/Chicago,,,,Dallas,New Orleans,inferred travel from Basketball-Reference schedule before game vs NOP
+MEM,MEM_109,GDP,2025-03-09 18:00,2025-03-09 20:20,America/Chicago,America/Chicago,NOP,AWAY,New Orleans,,,Basketball-Reference schedule; LOG=2:20; arena=Smoothie King Center
+MEM,MEM_110,TDP,2025-03-09 22:30,2025-03-10 01:00,America/Chicago,America/Chicago,,,,New Orleans,Memphis,inferred travel from Basketball-Reference schedule before game vs PHX
+MEM,MEM_111,GDP,2025-03-10 19:00,2025-03-10 21:33,America/Chicago,America/Chicago,PHX,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:33; arena=FedEx Forum
+MEM,MEM_112,GDP,2025-03-12 19:00,2025-03-12 21:13,America/Chicago,America/Chicago,UTA,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:13; arena=FedEx Forum
+MEM,MEM_113,GDP,2025-03-14 19:00,2025-03-14 21:19,America/Chicago,America/Chicago,CLE,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:19; arena=FedEx Forum
+MEM,MEM_114,GDP,2025-03-15 19:00,2025-03-15 21:03,America/Chicago,America/Chicago,MIA,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:03; arena=FedEx Forum
+MEM,MEM_115,TDP,2025-03-16 22:30,2025-03-17 01:00,America/Chicago,America/Los_Angeles,,,,Memphis,Sacramento,inferred travel from Basketball-Reference schedule before game vs SAC
+MEM,MEM_116,GDP,2025-03-17 19:00,2025-03-17 21:16,America/Los_Angeles,America/Los_Angeles,SAC,AWAY,Sacramento,,,Basketball-Reference schedule; LOG=2:16; arena=Golden 1 Center
+MEM,MEM_117,TDP,2025-03-18 22:30,2025-03-19 01:00,America/Los_Angeles,America/Los_Angeles,,,,Sacramento,Portland,inferred travel from Basketball-Reference schedule before game vs POR
+MEM,MEM_118,GDP,2025-03-19 19:00,2025-03-19 21:11,America/Los_Angeles,America/Los_Angeles,POR,AWAY,Portland,,,Basketball-Reference schedule; LOG=2:11; arena=Moda Center
+MEM,MEM_119,TDP,2025-03-20 23:00,2025-03-21 01:30,America/Los_Angeles,America/Los_Angeles,,,,Portland,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAC
+MEM,MEM_120,GDP,2025-03-21 19:30,2025-03-21 21:39,America/Los_Angeles,America/Los_Angeles,LAC,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:09; arena=Intuit Dome
+MEM,MEM_121,TDP,2025-03-24 20:30,2025-03-25 01:00,America/Los_Angeles,America/Denver,,,,Los Angeles,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs UTA
+MEM,MEM_122,GDP,2025-03-25 19:00,2025-03-25 21:07,America/Denver,America/Denver,UTA,AWAY,Salt Lake City,,,Basketball-Reference schedule; LOG=2:07; arena=Delta Center
+MEM,MEM_123,TDP,2025-03-26 20:30,2025-03-27 01:00,America/Denver,America/Chicago,,,,Salt Lake City,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs OKC
+MEM,MEM_124,GDP,2025-03-27 19:00,2025-03-27 21:15,America/Chicago,America/Chicago,OKC,AWAY,Oklahoma City,,,Basketball-Reference schedule; LOG=2:15; arena=Paycom Center
+MEM,MEM_125,TDP,2025-03-28 22:30,2025-03-29 01:00,America/Chicago,America/Chicago,,,,Oklahoma City,Memphis,inferred travel from Basketball-Reference schedule before game vs LAL
+MEM,MEM_126,GDP,2025-03-29 19:00,2025-03-29 21:22,America/Chicago,America/Chicago,LAL,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:22; arena=FedEx Forum
+MEM,MEM_127,GDP,2025-03-31 18:30,2025-03-31 20:43,America/Chicago,America/Chicago,BOS,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:13; arena=FedEx Forum
+MEM,MEM_128,GDP,2025-04-01 19:00,2025-04-01 21:21,America/Chicago,America/Chicago,GSW,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:21; arena=FedEx Forum
+MEM,MEM_129,TDP,2025-04-02 21:00,2025-04-03 01:30,America/Chicago,America/New_York,,,,Memphis,Miami,inferred travel from Basketball-Reference schedule before game vs MIA
+MEM,MEM_130,GDP,2025-04-03 19:30,2025-04-03 21:51,America/New_York,America/New_York,MIA,AWAY,Miami,,,Basketball-Reference schedule; LOG=2:21; arena=Kaseya Center
+MEM,MEM_131,TDP,2025-04-04 22:30,2025-04-05 01:00,America/New_York,America/New_York,,,,Miami,Detroit,inferred travel from Basketball-Reference schedule before game vs DET
+MEM,MEM_132,GDP,2025-04-05 19:00,2025-04-05 21:23,America/New_York,America/New_York,DET,AWAY,Detroit,,,Basketball-Reference schedule; LOG=2:23; arena=Little Caesars Arena
+MEM,MEM_133,TDP,2025-04-07 22:30,2025-04-08 01:00,America/New_York,America/New_York,,,,Detroit,Charlotte,inferred travel from Basketball-Reference schedule before game vs CHA
+MEM,MEM_134,GDP,2025-04-08 19:00,2025-04-08 21:27,America/New_York,America/New_York,CHA,AWAY,Charlotte,,,Basketball-Reference schedule; LOG=2:27; arena=Spectrum Center
+MEM,MEM_135,TDP,2025-04-10 00:00,2025-04-10 02:30,America/New_York,America/Chicago,,,,Charlotte,Memphis,inferred travel from Basketball-Reference schedule before game vs MIN
+MEM,MEM_136,GDP,2025-04-10 20:30,2025-04-10 22:57,America/Chicago,America/Chicago,MIN,HOME,Memphis,,,Basketball-Reference schedule; LOG=2:27; arena=FedEx Forum
+MEM,MEM_137,TDP,2025-04-11 00:57,2025-04-11 03:27,America/Chicago,America/Denver,,,,Memphis,Denver,inferred travel from Basketball-Reference schedule before game vs DEN
+MEM,MEM_138,GDP,2025-04-11 19:00,2025-04-11 21:11,America/Denver,America/Denver,DEN,AWAY,Denver,,,Basketball-Reference schedule; LOG=2:11; arena=Ball Arena
+MEM,MEM_139,TDP,2025-04-12 16:00,2025-04-12 20:30,America/Denver,America/Chicago,,,,Denver,Memphis,inferred travel from Basketball-Reference schedule before game vs DAL
+MEM,MEM_140,GDP,2025-04-13 14:30,2025-04-13 16:29,America/Chicago,America/Chicago,DAL,HOME,Memphis,,,Basketball-Reference schedule; LOG=1:59; arena=FedEx Forum

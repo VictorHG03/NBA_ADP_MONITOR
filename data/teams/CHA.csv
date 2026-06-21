@@ -1,0 +1,140 @@
+team,period_id,period_type,start_datetime,end_datetime,start_timezone,end_timezone,opponent,home_away,host_city,origin_city,destination_city,notes
+CHA,CHA_001,TDP,2024-10-22 22:30,2024-10-23 01:00,America/New_York,America/Chicago,,,,Charlotte,Houston,inferred travel from Basketball-Reference schedule before game vs HOU
+CHA,CHA_002,GDP,2024-10-23 19:00,2024-10-23 21:20,America/Chicago,America/Chicago,HOU,AWAY,Houston,,,Basketball-Reference schedule; LOG=2:20; arena=Toyota Center
+CHA,CHA_003,TDP,2024-10-24 21:00,2024-10-25 01:30,America/Chicago,America/New_York,,,,Houston,Atlanta,inferred travel from Basketball-Reference schedule before game vs ATL
+CHA,CHA_004,GDP,2024-10-25 19:30,2024-10-25 22:02,America/New_York,America/New_York,ATL,AWAY,Atlanta,,,Basketball-Reference schedule; LOG=2:32; arena=State Farm Arena
+CHA,CHA_005,TDP,2024-10-26 00:02,2024-10-26 02:32,America/New_York,America/New_York,,,,Atlanta,Charlotte,inferred travel from Basketball-Reference schedule before game vs MIA
+CHA,CHA_006,GDP,2024-10-26 19:00,2024-10-26 21:23,America/New_York,America/New_York,MIA,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:23; arena=Spectrum Center
+CHA,CHA_007,GDP,2024-10-30 19:00,2024-10-30 21:18,America/New_York,America/New_York,TOR,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:18; arena=Spectrum Center
+CHA,CHA_008,GDP,2024-11-01 19:00,2024-11-01 21:17,America/New_York,America/New_York,BOS,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:17; arena=Spectrum Center
+CHA,CHA_009,GDP,2024-11-02 18:00,2024-11-02 20:09,America/New_York,America/New_York,BOS,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:09; arena=Spectrum Center
+CHA,CHA_010,TDP,2024-11-03 23:30,2024-11-04 02:00,America/New_York,America/Chicago,,,,Charlotte,Minneapolis,inferred travel from Basketball-Reference schedule before game vs MIN
+CHA,CHA_011,GDP,2024-11-04 20:00,2024-11-04 22:15,America/Chicago,America/Chicago,MIN,AWAY,Minneapolis,,,Basketball-Reference schedule; LOG=2:15; arena=Target Center
+CHA,CHA_012,TDP,2024-11-05 20:30,2024-11-06 01:00,America/Chicago,America/New_York,,,,Minneapolis,Charlotte,inferred travel from Basketball-Reference schedule before game vs DET
+CHA,CHA_013,GDP,2024-11-06 19:00,2024-11-06 21:11,America/New_York,America/New_York,DET,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:11; arena=Spectrum Center
+CHA,CHA_014,GDP,2024-11-08 19:00,2024-11-08 21:13,America/New_York,America/New_York,IND,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:13; arena=Spectrum Center
+CHA,CHA_015,TDP,2024-11-09 22:30,2024-11-10 01:00,America/New_York,America/New_York,,,,Charlotte,Philadelphia,inferred travel from Basketball-Reference schedule before game vs PHI
+CHA,CHA_016,GDP,2024-11-10 19:00,2024-11-10 21:47,America/New_York,America/New_York,PHI,AWAY,Philadelphia,,,Basketball-Reference schedule; LOG=2:47; arena=Wells Fargo Center; notes=OT
+CHA,CHA_017,TDP,2024-11-11 22:30,2024-11-12 01:00,America/New_York,America/New_York,,,,Philadelphia,Orlando,inferred travel from Basketball-Reference schedule before game vs ORL
+CHA,CHA_018,GDP,2024-11-12 19:00,2024-11-12 21:12,America/New_York,America/New_York,ORL,AWAY,Orlando,,,Basketball-Reference schedule; LOG=2:12; arena=Kia Center; notes=NBA Cup
+CHA,CHA_019,TDP,2024-11-15 18:30,2024-11-15 21:00,America/New_York,America/New_York,,,,Orlando,Charlotte,inferred travel from Basketball-Reference schedule before game vs MIL
+CHA,CHA_020,GDP,2024-11-16 15:00,2024-11-16 17:15,America/New_York,America/New_York,MIL,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:15; arena=Spectrum Center
+CHA,CHA_021,TDP,2024-11-16 21:30,2024-11-17 00:00,America/New_York,America/New_York,,,,Charlotte,Cleveland,inferred travel from Basketball-Reference schedule before game vs CLE
+CHA,CHA_022,GDP,2024-11-17 18:00,2024-11-17 20:16,America/New_York,America/New_York,CLE,AWAY,Cleveland,,,Basketball-Reference schedule; LOG=2:16; arena=Rocket Arena
+CHA,CHA_023,TDP,2024-11-18 23:00,2024-11-19 01:30,America/New_York,America/New_York,,,,Cleveland,Brooklyn,inferred travel from Basketball-Reference schedule before game vs BKN
+CHA,CHA_024,GDP,2024-11-19 19:30,2024-11-19 22:02,America/New_York,America/New_York,BKN,AWAY,Brooklyn,,,Basketball-Reference schedule; LOG=2:32; arena=Barclays Center; notes=NBA Cup
+CHA,CHA_025,TDP,2024-11-20 22:30,2024-11-21 01:00,America/New_York,America/New_York,,,,Brooklyn,Charlotte,inferred travel from Basketball-Reference schedule before game vs DET
+CHA,CHA_026,GDP,2024-11-21 19:00,2024-11-21 21:39,America/New_York,America/New_York,DET,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:39; arena=Spectrum Center; notes=OT
+CHA,CHA_027,TDP,2024-11-22 22:30,2024-11-23 01:00,America/New_York,America/Chicago,,,,Charlotte,Milwaukee,inferred travel from Basketball-Reference schedule before game vs MIL
+CHA,CHA_028,GDP,2024-11-23 19:00,2024-11-23 21:21,America/Chicago,America/Chicago,MIL,AWAY,Milwaukee,,,Basketball-Reference schedule; LOG=2:21; arena=Fiserv Forum
+CHA,CHA_029,TDP,2024-11-24 20:30,2024-11-25 01:00,America/Chicago,America/New_York,,,,Milwaukee,Charlotte,inferred travel from Basketball-Reference schedule before game vs ORL
+CHA,CHA_030,GDP,2024-11-25 19:00,2024-11-25 21:20,America/New_York,America/New_York,ORL,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:20; arena=Spectrum Center
+CHA,CHA_031,GDP,2024-11-27 19:00,2024-11-27 21:14,America/New_York,America/New_York,MIA,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:14; arena=Spectrum Center
+CHA,CHA_032,GDP,2024-11-29 12:00,2024-11-29 14:17,America/New_York,America/New_York,NYK,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:17; arena=Spectrum Center; notes=NBA Cup
+CHA,CHA_033,GDP,2024-11-30 18:00,2024-11-30 20:20,America/New_York,America/New_York,ATL,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:20; arena=Spectrum Center
+CHA,CHA_034,GDP,2024-12-03 19:00,2024-12-03 21:18,America/New_York,America/New_York,PHI,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:18; arena=Spectrum Center; notes=NBA Cup
+CHA,CHA_035,TDP,2024-12-04 23:00,2024-12-05 01:30,America/New_York,America/New_York,,,,Charlotte,New York,inferred travel from Basketball-Reference schedule before game vs NYK
+CHA,CHA_036,GDP,2024-12-05 19:30,2024-12-05 21:38,America/New_York,America/New_York,NYK,AWAY,New York,,,Basketball-Reference schedule; LOG=2:08; arena=Madison Square Garden (IV)
+CHA,CHA_037,TDP,2024-12-06 16:30,2024-12-06 19:00,America/New_York,America/New_York,,,,New York,Charlotte,inferred travel from Basketball-Reference schedule before game vs CLE
+CHA,CHA_038,GDP,2024-12-07 13:00,2024-12-07 15:14,America/New_York,America/New_York,CLE,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:14; arena=Spectrum Center
+CHA,CHA_039,TDP,2024-12-07 20:30,2024-12-07 23:00,America/New_York,America/Indiana/Indianapolis,,,,Charlotte,Indianapolis,inferred travel from Basketball-Reference schedule before game vs IND
+CHA,CHA_040,GDP,2024-12-08 17:00,2024-12-08 19:22,America/Indiana/Indianapolis,America/Indiana/Indianapolis,IND,AWAY,Indianapolis,,,Basketball-Reference schedule; LOG=2:22; arena=Gainbridge Fieldhouse
+CHA,CHA_041,TDP,2024-12-12 22:30,2024-12-13 01:00,America/Indiana/Indianapolis,America/Chicago,,,,Indianapolis,Chicago,inferred travel from Basketball-Reference schedule before game vs CHI
+CHA,CHA_042,GDP,2024-12-13 19:00,2024-12-13 21:08,America/Chicago,America/Chicago,CHI,AWAY,Chicago,,,Basketball-Reference schedule; LOG=2:08; arena=United Center
+CHA,CHA_043,TDP,2024-12-15 20:30,2024-12-16 01:00,America/Chicago,America/New_York,,,,Chicago,Charlotte,inferred travel from Basketball-Reference schedule before game vs PHI
+CHA,CHA_044,GDP,2024-12-16 19:00,2024-12-16 21:22,America/New_York,America/New_York,PHI,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:22; arena=Spectrum Center
+CHA,CHA_045,TDP,2024-12-18 22:30,2024-12-19 01:00,America/New_York,America/New_York,,,,Charlotte,Washington,inferred travel from Basketball-Reference schedule before game vs WAS
+CHA,CHA_046,GDP,2024-12-19 19:00,2024-12-19 21:24,America/New_York,America/New_York,WAS,AWAY,Washington,,,Basketball-Reference schedule; LOG=2:24; arena=Capital One Arena
+CHA,CHA_047,TDP,2024-12-19 23:24,2024-12-20 01:54,America/New_York,America/New_York,,,,Washington,Philadelphia,inferred travel from Basketball-Reference schedule before game vs PHI
+CHA,CHA_048,GDP,2024-12-20 19:00,2024-12-20 21:16,America/New_York,America/New_York,PHI,AWAY,Philadelphia,,,Basketball-Reference schedule; LOG=2:16; arena=Wells Fargo Center
+CHA,CHA_049,TDP,2024-12-22 22:30,2024-12-23 01:00,America/New_York,America/New_York,,,,Philadelphia,Charlotte,inferred travel from Basketball-Reference schedule before game vs HOU
+CHA,CHA_050,GDP,2024-12-23 19:00,2024-12-23 21:03,America/New_York,America/New_York,HOU,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:03; arena=Spectrum Center
+CHA,CHA_051,TDP,2024-12-25 22:30,2024-12-26 01:00,America/New_York,America/New_York,,,,Charlotte,Washington,inferred travel from Basketball-Reference schedule before game vs WAS
+CHA,CHA_052,GDP,2024-12-26 19:00,2024-12-26 21:25,America/New_York,America/New_York,WAS,AWAY,Washington,,,Basketball-Reference schedule; LOG=2:25; arena=Capital One Arena
+CHA,CHA_053,TDP,2024-12-27 21:30,2024-12-28 00:00,America/New_York,America/New_York,,,,Washington,Charlotte,inferred travel from Basketball-Reference schedule before game vs OKC
+CHA,CHA_054,GDP,2024-12-28 18:00,2024-12-28 20:09,America/New_York,America/New_York,OKC,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:09; arena=Spectrum Center
+CHA,CHA_055,GDP,2024-12-30 19:00,2024-12-30 21:24,America/New_York,America/New_York,CHI,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:24; arena=Spectrum Center; notes=OT
+CHA,CHA_056,TDP,2025-01-02 22:30,2025-01-03 01:00,America/New_York,America/New_York,,,,Charlotte,Detroit,inferred travel from Basketball-Reference schedule before game vs DET
+CHA,CHA_057,GDP,2025-01-03 19:00,2025-01-03 21:22,America/New_York,America/New_York,DET,AWAY,Detroit,,,Basketball-Reference schedule; LOG=2:22; arena=Little Caesars Arena
+CHA,CHA_058,TDP,2025-01-04 21:30,2025-01-05 00:00,America/New_York,America/New_York,,,,Detroit,Cleveland,inferred travel from Basketball-Reference schedule before game vs CLE
+CHA,CHA_059,GDP,2025-01-05 18:00,2025-01-05 20:06,America/New_York,America/New_York,CLE,AWAY,Cleveland,,,Basketball-Reference schedule; LOG=2:06; arena=Rocket Arena
+CHA,CHA_060,TDP,2025-01-06 22:30,2025-01-07 01:00,America/New_York,America/New_York,,,,Cleveland,Charlotte,inferred travel from Basketball-Reference schedule before game vs PHX
+CHA,CHA_061,GDP,2025-01-07 19:00,2025-01-07 21:16,America/New_York,America/New_York,PHX,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:16; arena=Spectrum Center
+CHA,CHA_062,TDP,2025-01-11 22:30,2025-01-12 01:00,America/New_York,America/Phoenix,,,,Charlotte,Phoenix,inferred travel from Basketball-Reference schedule before game vs PHX
+CHA,CHA_063,GDP,2025-01-12 19:00,2025-01-12 21:16,America/Phoenix,America/Phoenix,PHX,AWAY,Phoenix,,,Basketball-Reference schedule; LOG=2:16; arena=Footprint Center
+CHA,CHA_064,TDP,2025-01-14 22:30,2025-01-15 01:00,America/Phoenix,America/Denver,,,,Phoenix,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs UTA
+CHA,CHA_065,GDP,2025-01-15 19:00,2025-01-15 21:09,America/Denver,America/Denver,UTA,AWAY,Salt Lake City,,,Basketball-Reference schedule; LOG=2:09; arena=Delta Center
+CHA,CHA_066,TDP,2025-01-16 20:30,2025-01-17 01:00,America/Denver,America/Chicago,,,,Salt Lake City,Chicago,inferred travel from Basketball-Reference schedule before game vs CHI
+CHA,CHA_067,GDP,2025-01-17 19:00,2025-01-17 21:11,America/Chicago,America/Chicago,CHI,AWAY,Chicago,,,Basketball-Reference schedule; LOG=2:11; arena=United Center
+CHA,CHA_068,TDP,2025-01-19 13:30,2025-01-19 18:00,America/Chicago,America/New_York,,,,Chicago,Charlotte,inferred travel from Basketball-Reference schedule before game vs DAL
+CHA,CHA_069,GDP,2025-01-20 12:00,2025-01-20 14:21,America/New_York,America/New_York,DAL,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:21; arena=Spectrum Center
+CHA,CHA_070,TDP,2025-01-21 22:30,2025-01-22 01:00,America/New_York,America/Chicago,,,,Charlotte,Memphis,inferred travel from Basketball-Reference schedule before game vs MEM
+CHA,CHA_071,GDP,2025-01-22 19:00,2025-01-22 21:14,America/Chicago,America/Chicago,MEM,AWAY,Memphis,,,Basketball-Reference schedule; LOG=2:14; arena=FedEx Forum
+CHA,CHA_072,TDP,2025-01-23 20:30,2025-01-24 01:00,America/Chicago,America/New_York,,,,Memphis,Charlotte,inferred travel from Basketball-Reference schedule before game vs POR
+CHA,CHA_073,GDP,2025-01-24 19:00,2025-01-24 21:20,America/New_York,America/New_York,POR,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:20; arena=Spectrum Center
+CHA,CHA_074,GDP,2025-01-25 19:00,2025-01-25 21:07,America/New_York,America/New_York,NOP,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:07; arena=Spectrum Center
+CHA,CHA_075,GDP,2025-01-27 19:00,2025-01-27 21:16,America/New_York,America/New_York,LAL,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:16; arena=Spectrum Center
+CHA,CHA_076,GDP,2025-01-29 19:00,2025-01-29 21:09,America/New_York,America/New_York,BKN,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:09; arena=Spectrum Center
+CHA,CHA_077,GDP,2025-01-31 19:00,2025-01-31 21:14,America/New_York,America/New_York,LAC,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:14; arena=Spectrum Center
+CHA,CHA_078,GDP,2025-02-01 19:00,2025-02-01 21:10,America/New_York,America/New_York,DEN,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:10; arena=Spectrum Center
+CHA,CHA_079,GDP,2025-02-03 19:00,2025-02-03 21:13,America/New_York,America/New_York,WAS,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:13; arena=Spectrum Center
+CHA,CHA_080,GDP,2025-02-05 19:00,2025-02-05 21:00,America/New_York,America/New_York,MIL,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:00; arena=Spectrum Center
+CHA,CHA_081,GDP,2025-02-07 19:00,2025-02-07 21:20,America/New_York,America/New_York,SAS,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:20; arena=Spectrum Center
+CHA,CHA_082,TDP,2025-02-08 16:30,2025-02-08 19:00,America/New_York,America/New_York,,,,Charlotte,Detroit,inferred travel from Basketball-Reference schedule before game vs DET
+CHA,CHA_083,GDP,2025-02-09 13:00,2025-02-09 15:15,America/New_York,America/New_York,DET,AWAY,Detroit,,,Basketball-Reference schedule; LOG=2:15; arena=Little Caesars Arena
+CHA,CHA_084,TDP,2025-02-09 23:00,2025-02-10 01:30,America/New_York,America/New_York,,,,Detroit,Brooklyn,inferred travel from Basketball-Reference schedule before game vs BKN
+CHA,CHA_085,GDP,2025-02-10 19:30,2025-02-10 21:44,America/New_York,America/New_York,BKN,AWAY,Brooklyn,,,Basketball-Reference schedule; LOG=2:14; arena=Barclays Center
+CHA,CHA_086,TDP,2025-02-11 22:30,2025-02-12 01:00,America/New_York,America/New_York,,,,Brooklyn,Orlando,inferred travel from Basketball-Reference schedule before game vs ORL
+CHA,CHA_087,GDP,2025-02-12 19:00,2025-02-12 21:04,America/New_York,America/New_York,ORL,AWAY,Orlando,,,Basketball-Reference schedule; LOG=2:04; arena=Kia Center
+CHA,CHA_088,TDP,2025-02-18 22:30,2025-02-19 01:00,America/New_York,America/Los_Angeles,,,,Orlando,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAL
+CHA,CHA_089,GDP,2025-02-19 19:00,2025-02-19 21:15,America/Los_Angeles,America/Los_Angeles,LAL,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:15; arena=Crypto.com Arena
+CHA,CHA_090,TDP,2025-02-19 23:15,2025-02-20 03:45,America/Los_Angeles,America/Denver,,,,Los Angeles,Denver,inferred travel from Basketball-Reference schedule before game vs DEN
+CHA,CHA_091,GDP,2025-02-20 19:00,2025-02-20 20:58,America/Denver,America/Denver,DEN,AWAY,Denver,,,Basketball-Reference schedule; LOG=1:58; arena=Ball Arena
+CHA,CHA_092,TDP,2025-02-21 22:30,2025-02-22 01:00,America/Denver,America/Los_Angeles,,,,Denver,Portland,inferred travel from Basketball-Reference schedule before game vs POR
+CHA,CHA_093,GDP,2025-02-22 19:00,2025-02-22 21:04,America/Los_Angeles,America/Los_Angeles,POR,AWAY,Portland,,,Basketball-Reference schedule; LOG=2:04; arena=Moda Center
+CHA,CHA_094,TDP,2025-02-23 22:30,2025-02-24 01:00,America/Los_Angeles,America/Los_Angeles,,,,Portland,Sacramento,inferred travel from Basketball-Reference schedule before game vs SAC
+CHA,CHA_095,GDP,2025-02-24 19:00,2025-02-24 21:13,America/Los_Angeles,America/Los_Angeles,SAC,AWAY,Sacramento,,,Basketball-Reference schedule; LOG=2:13; arena=Golden 1 Center
+CHA,CHA_096,TDP,2025-02-24 23:13,2025-02-25 01:43,America/Los_Angeles,America/Los_Angeles,,,,Sacramento,San Francisco,inferred travel from Basketball-Reference schedule before game vs GSW
+CHA,CHA_097,GDP,2025-02-25 19:00,2025-02-25 21:05,America/Los_Angeles,America/Los_Angeles,GSW,AWAY,San Francisco,,,Basketball-Reference schedule; LOG=2:05; arena=Chase Center
+CHA,CHA_098,TDP,2025-02-26 19:00,2025-02-27 01:30,America/Los_Angeles,America/Chicago,,,,San Francisco,Dallas,inferred travel from Basketball-Reference schedule before game vs DAL
+CHA,CHA_099,GDP,2025-02-27 19:30,2025-02-27 21:38,America/Chicago,America/Chicago,DAL,AWAY,Dallas,,,Basketball-Reference schedule; LOG=2:08; arena=American Airlines Center
+CHA,CHA_100,TDP,2025-02-28 19:30,2025-03-01 00:00,America/Chicago,America/New_York,,,,Dallas,Charlotte,inferred travel from Basketball-Reference schedule before game vs WAS
+CHA,CHA_101,GDP,2025-03-01 18:00,2025-03-01 19:59,America/New_York,America/New_York,WAS,HOME,Charlotte,,,Basketball-Reference schedule; LOG=1:59; arena=Spectrum Center
+CHA,CHA_102,GDP,2025-03-03 19:00,2025-03-03 21:24,America/New_York,America/New_York,GSW,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:24; arena=Spectrum Center
+CHA,CHA_103,GDP,2025-03-05 19:00,2025-03-05 21:10,America/New_York,America/New_York,MIN,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:10; arena=Spectrum Center
+CHA,CHA_104,GDP,2025-03-07 19:00,2025-03-07 21:34,America/New_York,America/New_York,CLE,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:34; arena=Spectrum Center
+CHA,CHA_105,GDP,2025-03-08 18:00,2025-03-08 20:11,America/New_York,America/New_York,BKN,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:11; arena=Spectrum Center
+CHA,CHA_106,TDP,2025-03-09 23:00,2025-03-10 01:30,America/New_York,America/New_York,,,,Charlotte,Miami,inferred travel from Basketball-Reference schedule before game vs MIA
+CHA,CHA_107,GDP,2025-03-10 19:30,2025-03-10 21:45,America/New_York,America/New_York,MIA,AWAY,Miami,,,Basketball-Reference schedule; LOG=2:15; arena=Kaseya Center
+CHA,CHA_108,TDP,2025-03-11 23:00,2025-03-12 01:30,America/New_York,America/New_York,,,,Miami,Atlanta,inferred travel from Basketball-Reference schedule before game vs ATL
+CHA,CHA_109,GDP,2025-03-12 19:30,2025-03-12 21:48,America/New_York,America/New_York,ATL,AWAY,Atlanta,,,Basketball-Reference schedule; LOG=2:18; arena=State Farm Arena
+CHA,CHA_110,TDP,2025-03-13 22:30,2025-03-14 01:00,America/New_York,America/Chicago,,,,Atlanta,San Antonio,inferred travel from Basketball-Reference schedule before game vs SAS
+CHA,CHA_111,GDP,2025-03-14 19:00,2025-03-14 21:09,America/Chicago,America/Chicago,SAS,AWAY,San Antonio,,,Basketball-Reference schedule; LOG=2:09; arena=Frost Bank Center
+CHA,CHA_112,TDP,2025-03-15 19:30,2025-03-15 22:00,America/Chicago,America/Los_Angeles,,,,San Antonio,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAC
+CHA,CHA_113,GDP,2025-03-16 16:00,2025-03-16 17:57,America/Los_Angeles,America/Los_Angeles,LAC,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=1:57; arena=Intuit Dome
+CHA,CHA_114,TDP,2025-03-17 16:30,2025-03-18 01:00,America/Los_Angeles,America/New_York,,,,Los Angeles,Charlotte,inferred travel from Basketball-Reference schedule before game vs ATL
+CHA,CHA_115,GDP,2025-03-18 19:00,2025-03-18 21:05,America/New_York,America/New_York,ATL,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:05; arena=Spectrum Center
+CHA,CHA_116,GDP,2025-03-20 19:00,2025-03-20 21:04,America/New_York,America/New_York,NYK,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:04; arena=Spectrum Center
+CHA,CHA_117,TDP,2025-03-20 23:04,2025-03-21 01:34,America/New_York,America/Chicago,,,,Charlotte,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs OKC
+CHA,CHA_118,GDP,2025-03-21 19:00,2025-03-21 21:00,America/Chicago,America/Chicago,OKC,AWAY,Oklahoma City,,,Basketball-Reference schedule; LOG=2:00; arena=Paycom Center
+CHA,CHA_119,TDP,2025-03-22 19:30,2025-03-23 00:00,America/Chicago,America/New_York,,,,Oklahoma City,Miami,inferred travel from Basketball-Reference schedule before game vs MIA
+CHA,CHA_120,GDP,2025-03-23 18:00,2025-03-23 20:09,America/New_York,America/New_York,MIA,AWAY,Miami,,,Basketball-Reference schedule; LOG=2:09; arena=Kaseya Center
+CHA,CHA_121,TDP,2025-03-24 22:30,2025-03-25 01:00,America/New_York,America/New_York,,,,Miami,Charlotte,inferred travel from Basketball-Reference schedule before game vs ORL
+CHA,CHA_122,GDP,2025-03-25 19:00,2025-03-25 21:16,America/New_York,America/New_York,ORL,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:16; arena=Spectrum Center
+CHA,CHA_123,TDP,2025-03-27 23:00,2025-03-28 01:30,America/New_York,America/Toronto,,,,Charlotte,Toronto,inferred travel from Basketball-Reference schedule before game vs TOR
+CHA,CHA_124,GDP,2025-03-28 19:30,2025-03-28 21:33,America/Toronto,America/Toronto,TOR,AWAY,Toronto,,,Basketball-Reference schedule; LOG=2:03; arena=Scotiabank Arena
+CHA,CHA_125,TDP,2025-03-29 21:30,2025-03-30 00:00,America/Toronto,America/Chicago,,,,Toronto,New Orleans,inferred travel from Basketball-Reference schedule before game vs NOP
+CHA,CHA_126,GDP,2025-03-30 18:00,2025-03-30 20:10,America/Chicago,America/Chicago,NOP,AWAY,New Orleans,,,Basketball-Reference schedule; LOG=2:10; arena=Smoothie King Center
+CHA,CHA_127,TDP,2025-03-30 22:10,2025-03-31 02:40,America/Chicago,America/New_York,,,,New Orleans,Charlotte,inferred travel from Basketball-Reference schedule before game vs UTA
+CHA,CHA_128,GDP,2025-03-31 19:00,2025-03-31 21:02,America/New_York,America/New_York,UTA,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:02; arena=Spectrum Center
+CHA,CHA_129,TDP,2025-04-01 22:30,2025-04-02 01:00,America/New_York,America/Indiana/Indianapolis,,,,Charlotte,Indianapolis,inferred travel from Basketball-Reference schedule before game vs IND
+CHA,CHA_130,GDP,2025-04-02 19:00,2025-04-02 21:04,America/Indiana/Indianapolis,America/Indiana/Indianapolis,IND,AWAY,Indianapolis,,,Basketball-Reference schedule; LOG=2:04; arena=Gainbridge Fieldhouse
+CHA,CHA_131,TDP,2025-04-03 22:30,2025-04-04 01:00,America/Indiana/Indianapolis,America/New_York,,,,Indianapolis,Charlotte,inferred travel from Basketball-Reference schedule before game vs SAC
+CHA,CHA_132,GDP,2025-04-04 19:00,2025-04-04 21:10,America/New_York,America/New_York,SAC,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:10; arena=Spectrum Center
+CHA,CHA_133,GDP,2025-04-06 13:00,2025-04-06 15:10,America/New_York,America/New_York,CHI,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:10; arena=Spectrum Center
+CHA,CHA_134,GDP,2025-04-08 19:00,2025-04-08 21:27,America/New_York,America/New_York,MEM,HOME,Charlotte,,,Basketball-Reference schedule; LOG=2:27; arena=Spectrum Center
+CHA,CHA_135,TDP,2025-04-08 23:27,2025-04-09 01:57,America/New_York,America/Toronto,,,,Charlotte,Toronto,inferred travel from Basketball-Reference schedule before game vs TOR
+CHA,CHA_136,GDP,2025-04-09 19:30,2025-04-09 21:27,America/Toronto,America/Toronto,TOR,AWAY,Toronto,,,Basketball-Reference schedule; LOG=1:57; arena=Scotiabank Arena
+CHA,CHA_137,TDP,2025-04-10 23:00,2025-04-11 01:30,America/Toronto,America/New_York,,,,Toronto,Boston,inferred travel from Basketball-Reference schedule before game vs BOS
+CHA,CHA_138,GDP,2025-04-11 19:30,2025-04-11 21:22,America/New_York,America/New_York,BOS,AWAY,Boston,,,Basketball-Reference schedule; LOG=1:52; arena=TD Garden
+CHA,CHA_139,GDP,2025-04-13 13:00,2025-04-13 15:00,America/New_York,America/New_York,BOS,AWAY,Boston,,,Basketball-Reference schedule; LOG=2:00; arena=TD Garden

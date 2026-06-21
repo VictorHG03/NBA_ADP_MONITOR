@@ -1,0 +1,136 @@
+team,period_id,period_type,start_datetime,end_datetime,start_timezone,end_timezone,opponent,home_away,host_city,origin_city,destination_city,notes
+POR,POR_001,GDP,2024-10-23 19:00,2024-10-23 21:17,America/Los_Angeles,America/Los_Angeles,GSW,HOME,Portland,,,Basketball-Reference schedule; LOG=2:17; arena=Moda Center
+POR,POR_002,GDP,2024-10-25 19:00,2024-10-25 21:23,America/Los_Angeles,America/Los_Angeles,NOP,HOME,Portland,,,Basketball-Reference schedule; LOG=2:23; arena=Moda Center
+POR,POR_003,GDP,2024-10-27 15:00,2024-10-27 17:09,America/Los_Angeles,America/Los_Angeles,NOP,HOME,Portland,,,Basketball-Reference schedule; LOG=2:09; arena=Moda Center
+POR,POR_004,TDP,2024-10-27 22:30,2024-10-28 01:00,America/Los_Angeles,America/Los_Angeles,,,,Portland,Sacramento,inferred travel from Basketball-Reference schedule before game vs SAC
+POR,POR_005,GDP,2024-10-28 19:00,2024-10-28 21:26,America/Los_Angeles,America/Los_Angeles,SAC,AWAY,Sacramento,,,Basketball-Reference schedule; LOG=2:26; arena=Golden 1 Center
+POR,POR_006,TDP,2024-10-29 23:00,2024-10-30 01:30,America/Los_Angeles,America/Los_Angeles,,,,Sacramento,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAC
+POR,POR_007,GDP,2024-10-30 19:30,2024-10-30 21:41,America/Los_Angeles,America/Los_Angeles,LAC,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:11; arena=Intuit Dome
+POR,POR_008,TDP,2024-10-31 22:30,2024-11-01 01:00,America/Los_Angeles,America/Los_Angeles,,,,Los Angeles,Portland,inferred travel from Basketball-Reference schedule before game vs OKC
+POR,POR_009,GDP,2024-11-01 19:00,2024-11-01 21:11,America/Los_Angeles,America/Los_Angeles,OKC,HOME,Portland,,,Basketball-Reference schedule; LOG=2:11; arena=Moda Center
+POR,POR_010,TDP,2024-11-01 23:11,2024-11-02 02:41,America/Los_Angeles,America/Phoenix,,,,Portland,Phoenix,inferred travel from Basketball-Reference schedule before game vs PHX
+POR,POR_011,GDP,2024-11-02 19:00,2024-11-02 21:08,America/Phoenix,America/Phoenix,PHX,AWAY,Phoenix,,,Basketball-Reference schedule; LOG=2:08; arena=Footprint Center
+POR,POR_012,TDP,2024-11-03 22:00,2024-11-04 02:30,America/Phoenix,America/Chicago,,,,Phoenix,New Orleans,inferred travel from Basketball-Reference schedule before game vs NOP
+POR,POR_013,GDP,2024-11-04 20:30,2024-11-04 22:37,America/Chicago,America/Chicago,NOP,AWAY,New Orleans,,,Basketball-Reference schedule; LOG=2:07; arena=Smoothie King Center
+POR,POR_014,TDP,2024-11-06 22:30,2024-11-07 01:00,America/Chicago,America/Chicago,,,,New Orleans,San Antonio,inferred travel from Basketball-Reference schedule before game vs SAS
+POR,POR_015,GDP,2024-11-07 19:00,2024-11-07 21:09,America/Chicago,America/Chicago,SAS,AWAY,San Antonio,,,Basketball-Reference schedule; LOG=2:09; arena=Frost Bank Center
+POR,POR_016,TDP,2024-11-07 23:30,2024-11-08 02:00,America/Chicago,America/Chicago,,,,San Antonio,Minneapolis,inferred travel from Basketball-Reference schedule before game vs MIN
+POR,POR_017,GDP,2024-11-08 20:00,2024-11-08 22:08,America/Chicago,America/Chicago,MIN,AWAY,Minneapolis,,,Basketball-Reference schedule; LOG=2:08; arena=Target Center
+POR,POR_018,TDP,2024-11-09 21:30,2024-11-10 00:00,America/Chicago,America/Los_Angeles,,,,Minneapolis,Portland,inferred travel from Basketball-Reference schedule before game vs MEM
+POR,POR_019,GDP,2024-11-10 18:00,2024-11-10 20:05,America/Los_Angeles,America/Los_Angeles,MEM,HOME,Portland,,,Basketball-Reference schedule; LOG=2:05; arena=Moda Center
+POR,POR_020,GDP,2024-11-12 19:00,2024-11-12 21:14,America/Los_Angeles,America/Los_Angeles,MIN,HOME,Portland,,,Basketball-Reference schedule; LOG=2:14; arena=Moda Center; notes=NBA Cup
+POR,POR_021,GDP,2024-11-13 19:00,2024-11-13 21:13,America/Los_Angeles,America/Los_Angeles,MIN,HOME,Portland,,,Basketball-Reference schedule; LOG=2:13; arena=Moda Center
+POR,POR_022,GDP,2024-11-17 15:00,2024-11-17 17:25,America/Los_Angeles,America/Los_Angeles,ATL,HOME,Portland,,,Basketball-Reference schedule; LOG=2:25; arena=Moda Center
+POR,POR_023,TDP,2024-11-19 18:30,2024-11-20 01:00,America/Los_Angeles,America/Chicago,,,,Portland,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs OKC
+POR,POR_024,GDP,2024-11-20 19:00,2024-11-20 21:17,America/Chicago,America/Chicago,OKC,AWAY,Oklahoma City,,,Basketball-Reference schedule; LOG=2:17; arena=Paycom Center
+POR,POR_025,TDP,2024-11-21 22:30,2024-11-22 01:00,America/Chicago,America/Chicago,,,,Oklahoma City,Houston,inferred travel from Basketball-Reference schedule before game vs HOU
+POR,POR_026,GDP,2024-11-22 19:00,2024-11-22 21:10,America/Chicago,America/Chicago,HOU,AWAY,Houston,,,Basketball-Reference schedule; LOG=2:10; arena=Toyota Center; notes=NBA Cup
+POR,POR_027,GDP,2024-11-23 19:00,2024-11-23 21:28,America/Chicago,America/Chicago,HOU,AWAY,Houston,,,Basketball-Reference schedule; LOG=2:28; arena=Toyota Center
+POR,POR_028,TDP,2024-11-24 22:30,2024-11-25 01:00,America/Chicago,America/Chicago,,,,Houston,Memphis,inferred travel from Basketball-Reference schedule before game vs MEM
+POR,POR_029,GDP,2024-11-25 19:00,2024-11-25 21:16,America/Chicago,America/Chicago,MEM,AWAY,Memphis,,,Basketball-Reference schedule; LOG=2:16; arena=FedEx Forum
+POR,POR_030,TDP,2024-11-26 20:30,2024-11-27 01:00,America/Chicago,America/Indiana/Indianapolis,,,,Memphis,Indianapolis,inferred travel from Basketball-Reference schedule before game vs IND
+POR,POR_031,GDP,2024-11-27 19:00,2024-11-27 21:15,America/Indiana/Indianapolis,America/Indiana/Indianapolis,IND,AWAY,Indianapolis,,,Basketball-Reference schedule; LOG=2:15; arena=Gainbridge Fieldhouse
+POR,POR_032,TDP,2024-11-28 22:30,2024-11-29 01:00,America/Indiana/Indianapolis,America/Los_Angeles,,,,Indianapolis,Portland,inferred travel from Basketball-Reference schedule before game vs SAC
+POR,POR_033,GDP,2024-11-29 19:00,2024-11-29 21:12,America/Los_Angeles,America/Los_Angeles,SAC,HOME,Portland,,,Basketball-Reference schedule; LOG=2:12; arena=Moda Center; notes=NBA Cup
+POR,POR_034,GDP,2024-12-01 18:00,2024-12-01 20:11,America/Los_Angeles,America/Los_Angeles,DAL,HOME,Portland,,,Basketball-Reference schedule; LOG=2:11; arena=Moda Center
+POR,POR_035,TDP,2024-12-02 23:00,2024-12-03 01:30,America/Los_Angeles,America/Los_Angeles,,,,Portland,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAC
+POR,POR_036,GDP,2024-12-03 19:30,2024-12-03 21:36,America/Los_Angeles,America/Los_Angeles,LAC,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:06; arena=Intuit Dome; notes=NBA Cup
+POR,POR_037,TDP,2024-12-05 22:30,2024-12-06 01:00,America/Los_Angeles,America/Los_Angeles,,,,Los Angeles,Portland,inferred travel from Basketball-Reference schedule before game vs UTA
+POR,POR_038,GDP,2024-12-06 19:00,2024-12-06 21:07,America/Los_Angeles,America/Los_Angeles,UTA,HOME,Portland,,,Basketball-Reference schedule; LOG=2:07; arena=Moda Center
+POR,POR_039,TDP,2024-12-07 22:00,2024-12-08 00:30,America/Los_Angeles,America/Los_Angeles,,,,Portland,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAL
+POR,POR_040,GDP,2024-12-08 18:30,2024-12-08 20:37,America/Los_Angeles,America/Los_Angeles,LAL,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:07; arena=Crypto.com Arena
+POR,POR_041,TDP,2024-12-12 22:30,2024-12-13 01:00,America/Los_Angeles,America/Los_Angeles,,,,Los Angeles,Portland,inferred travel from Basketball-Reference schedule before game vs SAS
+POR,POR_042,GDP,2024-12-13 19:00,2024-12-13 21:16,America/Los_Angeles,America/Los_Angeles,SAS,HOME,Portland,,,Basketball-Reference schedule; LOG=2:16; arena=Moda Center
+POR,POR_043,TDP,2024-12-14 19:30,2024-12-15 00:00,America/Los_Angeles,America/Phoenix,,,,Portland,Phoenix,inferred travel from Basketball-Reference schedule before game vs PHX
+POR,POR_044,GDP,2024-12-15 18:00,2024-12-15 20:06,America/Phoenix,America/Phoenix,PHX,AWAY,Phoenix,,,Basketball-Reference schedule; LOG=2:06; arena=Footprint Center
+POR,POR_045,TDP,2024-12-18 22:30,2024-12-19 01:00,America/Phoenix,America/Los_Angeles,,,,Phoenix,Portland,inferred travel from Basketball-Reference schedule before game vs DEN
+POR,POR_046,GDP,2024-12-19 19:00,2024-12-19 21:14,America/Los_Angeles,America/Los_Angeles,DEN,HOME,Portland,,,Basketball-Reference schedule; LOG=2:14; arena=Moda Center
+POR,POR_047,TDP,2024-12-20 19:00,2024-12-21 01:30,America/Los_Angeles,America/Chicago,,,,Portland,San Antonio,inferred travel from Basketball-Reference schedule before game vs SAS
+POR,POR_048,GDP,2024-12-21 19:30,2024-12-21 21:36,America/Chicago,America/Chicago,SAS,AWAY,San Antonio,,,Basketball-Reference schedule; LOG=2:06; arena=Frost Bank Center
+POR,POR_049,TDP,2024-12-22 23:00,2024-12-23 01:30,America/Chicago,America/Chicago,,,,San Antonio,Dallas,inferred travel from Basketball-Reference schedule before game vs DAL
+POR,POR_050,GDP,2024-12-23 19:30,2024-12-23 21:45,America/Chicago,America/Chicago,DAL,AWAY,Dallas,,,Basketball-Reference schedule; LOG=2:15; arena=American Airlines Center
+POR,POR_051,TDP,2024-12-25 22:30,2024-12-26 01:00,America/Chicago,America/Los_Angeles,,,,Dallas,Portland,inferred travel from Basketball-Reference schedule before game vs UTA
+POR,POR_052,GDP,2024-12-26 19:00,2024-12-26 21:07,America/Los_Angeles,America/Los_Angeles,UTA,HOME,Portland,,,Basketball-Reference schedule; LOG=2:07; arena=Moda Center
+POR,POR_053,GDP,2024-12-28 19:00,2024-12-28 21:17,America/Los_Angeles,America/Los_Angeles,DAL,HOME,Portland,,,Basketball-Reference schedule; LOG=2:17; arena=Moda Center
+POR,POR_054,GDP,2024-12-30 19:00,2024-12-30 21:27,America/Los_Angeles,America/Los_Angeles,PHI,HOME,Portland,,,Basketball-Reference schedule; LOG=2:27; arena=Moda Center
+POR,POR_055,TDP,2025-01-01 23:00,2025-01-02 01:30,America/Los_Angeles,America/Los_Angeles,,,,Portland,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAL
+POR,POR_056,GDP,2025-01-02 19:30,2025-01-02 21:39,America/Los_Angeles,America/Los_Angeles,LAL,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:09; arena=Crypto.com Arena
+POR,POR_057,TDP,2025-01-03 18:30,2025-01-04 01:00,America/Los_Angeles,America/Chicago,,,,Los Angeles,Milwaukee,inferred travel from Basketball-Reference schedule before game vs MIL
+POR,POR_058,GDP,2025-01-04 19:00,2025-01-04 21:01,America/Chicago,America/Chicago,MIL,AWAY,Milwaukee,,,Basketball-Reference schedule; LOG=2:01; arena=Fiserv Forum
+POR,POR_059,TDP,2025-01-05 20:30,2025-01-06 01:00,America/Chicago,America/New_York,,,,Milwaukee,Detroit,inferred travel from Basketball-Reference schedule before game vs DET
+POR,POR_060,GDP,2025-01-06 19:00,2025-01-06 21:09,America/New_York,America/New_York,DET,AWAY,Detroit,,,Basketball-Reference schedule; LOG=2:09; arena=Little Caesars Arena
+POR,POR_061,TDP,2025-01-07 22:30,2025-01-08 01:00,America/New_York,America/Chicago,,,,Detroit,New Orleans,inferred travel from Basketball-Reference schedule before game vs NOP
+POR,POR_062,GDP,2025-01-08 19:00,2025-01-08 20:58,America/Chicago,America/Chicago,NOP,AWAY,New Orleans,,,Basketball-Reference schedule; LOG=1:58; arena=Smoothie King Center
+POR,POR_063,TDP,2025-01-08 22:58,2025-01-09 01:28,America/Chicago,America/Chicago,,,,New Orleans,Dallas,inferred travel from Basketball-Reference schedule before game vs DAL
+POR,POR_064,GDP,2025-01-09 18:30,2025-01-09 20:45,America/Chicago,America/Chicago,DAL,AWAY,Dallas,,,Basketball-Reference schedule; LOG=2:15; arena=American Airlines Center
+POR,POR_065,TDP,2025-01-10 22:30,2025-01-11 01:00,America/Chicago,America/Los_Angeles,,,,Dallas,Portland,inferred travel from Basketball-Reference schedule before game vs MIA
+POR,POR_066,GDP,2025-01-11 19:00,2025-01-11 21:08,America/Los_Angeles,America/Los_Angeles,MIA,HOME,Portland,,,Basketball-Reference schedule; LOG=2:08; arena=Moda Center
+POR,POR_067,GDP,2025-01-14 19:00,2025-01-14 21:13,America/Los_Angeles,America/Los_Angeles,BKN,HOME,Portland,,,Basketball-Reference schedule; LOG=2:13; arena=Moda Center
+POR,POR_068,GDP,2025-01-16 19:00,2025-01-16 21:09,America/Los_Angeles,America/Los_Angeles,LAC,HOME,Portland,,,Basketball-Reference schedule; LOG=2:09; arena=Moda Center
+POR,POR_069,GDP,2025-01-18 19:00,2025-01-18 21:05,America/Los_Angeles,America/Los_Angeles,HOU,HOME,Portland,,,Basketball-Reference schedule; LOG=2:05; arena=Moda Center
+POR,POR_070,GDP,2025-01-19 18:00,2025-01-19 20:18,America/Los_Angeles,America/Los_Angeles,CHI,HOME,Portland,,,Basketball-Reference schedule; LOG=2:18; arena=Moda Center
+POR,POR_071,TDP,2025-01-20 17:00,2025-01-21 01:30,America/Los_Angeles,America/New_York,,,,Portland,Miami,inferred travel from Basketball-Reference schedule before game vs MIA
+POR,POR_072,GDP,2025-01-21 19:30,2025-01-21 21:38,America/New_York,America/New_York,MIA,AWAY,Miami,,,Basketball-Reference schedule; LOG=2:08; arena=Kaseya Center
+POR,POR_073,TDP,2025-01-22 22:30,2025-01-23 01:00,America/New_York,America/New_York,,,,Miami,Orlando,inferred travel from Basketball-Reference schedule before game vs ORL
+POR,POR_074,GDP,2025-01-23 19:00,2025-01-23 21:13,America/New_York,America/New_York,ORL,AWAY,Orlando,,,Basketball-Reference schedule; LOG=2:13; arena=Kia Center
+POR,POR_075,TDP,2025-01-23 23:13,2025-01-24 01:43,America/New_York,America/New_York,,,,Orlando,Charlotte,inferred travel from Basketball-Reference schedule before game vs CHA
+POR,POR_076,GDP,2025-01-24 19:00,2025-01-24 21:20,America/New_York,America/New_York,CHA,AWAY,Charlotte,,,Basketball-Reference schedule; LOG=2:20; arena=Spectrum Center
+POR,POR_077,TDP,2025-01-25 18:30,2025-01-25 21:00,America/New_York,America/Los_Angeles,,,,Charlotte,Portland,inferred travel from Basketball-Reference schedule before game vs OKC
+POR,POR_078,GDP,2025-01-26 15:00,2025-01-26 17:19,America/Los_Angeles,America/Los_Angeles,OKC,HOME,Portland,,,Basketball-Reference schedule; LOG=2:19; arena=Moda Center
+POR,POR_079,GDP,2025-01-28 19:00,2025-01-28 21:20,America/Los_Angeles,America/Los_Angeles,MIL,HOME,Portland,,,Basketball-Reference schedule; LOG=2:20; arena=Moda Center
+POR,POR_080,GDP,2025-01-30 19:00,2025-01-30 21:19,America/Los_Angeles,America/Los_Angeles,ORL,HOME,Portland,,,Basketball-Reference schedule; LOG=2:19; arena=Moda Center
+POR,POR_081,GDP,2025-02-01 19:00,2025-02-01 21:11,America/Los_Angeles,America/Los_Angeles,PHX,HOME,Portland,,,Basketball-Reference schedule; LOG=2:11; arena=Moda Center
+POR,POR_082,GDP,2025-02-03 19:00,2025-02-03 21:34,America/Los_Angeles,America/Los_Angeles,PHX,HOME,Portland,,,Basketball-Reference schedule; LOG=2:34; arena=Moda Center; notes=OT
+POR,POR_083,GDP,2025-02-04 19:00,2025-02-04 21:10,America/Los_Angeles,America/Los_Angeles,IND,HOME,Portland,,,Basketball-Reference schedule; LOG=2:10; arena=Moda Center
+POR,POR_084,GDP,2025-02-06 19:00,2025-02-06 21:08,America/Los_Angeles,America/Los_Angeles,SAC,HOME,Portland,,,Basketball-Reference schedule; LOG=2:08; arena=Moda Center
+POR,POR_085,TDP,2025-02-07 18:30,2025-02-08 01:00,America/Los_Angeles,America/Chicago,,,,Portland,Minneapolis,inferred travel from Basketball-Reference schedule before game vs MIN
+POR,POR_086,GDP,2025-02-08 19:00,2025-02-08 21:16,America/Chicago,America/Chicago,MIN,AWAY,Minneapolis,,,Basketball-Reference schedule; LOG=2:16; arena=Target Center
+POR,POR_087,TDP,2025-02-09 22:30,2025-02-10 01:00,America/Chicago,America/Denver,,,,Minneapolis,Denver,inferred travel from Basketball-Reference schedule before game vs DEN
+POR,POR_088,GDP,2025-02-10 19:00,2025-02-10 21:10,America/Denver,America/Denver,DEN,AWAY,Denver,,,Basketball-Reference schedule; LOG=2:10; arena=Ball Arena
+POR,POR_089,GDP,2025-02-12 19:00,2025-02-12 21:13,America/Denver,America/Denver,DEN,AWAY,Denver,,,Basketball-Reference schedule; LOG=2:13; arena=Ball Arena
+POR,POR_090,TDP,2025-02-19 22:30,2025-02-20 01:00,America/Denver,America/Los_Angeles,,,,Denver,Portland,inferred travel from Basketball-Reference schedule before game vs LAL
+POR,POR_091,GDP,2025-02-20 19:00,2025-02-20 21:21,America/Los_Angeles,America/Los_Angeles,LAL,HOME,Portland,,,Basketball-Reference schedule; LOG=2:21; arena=Moda Center
+POR,POR_092,GDP,2025-02-22 19:00,2025-02-22 21:04,America/Los_Angeles,America/Los_Angeles,CHA,HOME,Portland,,,Basketball-Reference schedule; LOG=2:04; arena=Moda Center
+POR,POR_093,TDP,2025-02-23 20:30,2025-02-24 01:00,America/Los_Angeles,America/Denver,,,,Portland,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs UTA
+POR,POR_094,GDP,2025-02-24 19:00,2025-02-24 21:25,America/Denver,America/Denver,UTA,AWAY,Salt Lake City,,,Basketball-Reference schedule; LOG=2:25; arena=Delta Center
+POR,POR_095,TDP,2025-02-25 18:30,2025-02-26 01:00,America/Denver,America/New_York,,,,Salt Lake City,Washington,inferred travel from Basketball-Reference schedule before game vs WAS
+POR,POR_096,GDP,2025-02-26 19:00,2025-02-26 21:29,America/New_York,America/New_York,WAS,AWAY,Washington,,,Basketball-Reference schedule; LOG=2:29; arena=Capital One Arena
+POR,POR_097,TDP,2025-02-27 23:00,2025-02-28 01:30,America/New_York,America/New_York,,,,Washington,Brooklyn,inferred travel from Basketball-Reference schedule before game vs BKN
+POR,POR_098,GDP,2025-02-28 19:30,2025-02-28 21:50,America/New_York,America/New_York,BKN,AWAY,Brooklyn,,,Basketball-Reference schedule; LOG=2:20; arena=Barclays Center
+POR,POR_099,TDP,2025-03-01 19:00,2025-03-01 21:30,America/New_York,America/New_York,,,,Brooklyn,Cleveland,inferred travel from Basketball-Reference schedule before game vs CLE
+POR,POR_100,GDP,2025-03-02 15:30,2025-03-02 18:21,America/New_York,America/New_York,CLE,AWAY,Cleveland,,,Basketball-Reference schedule; LOG=2:51; arena=Rocket Arena; notes=OT
+POR,POR_101,TDP,2025-03-02 22:30,2025-03-03 01:00,America/New_York,America/New_York,,,,Cleveland,Philadelphia,inferred travel from Basketball-Reference schedule before game vs PHI
+POR,POR_102,GDP,2025-03-03 19:00,2025-03-03 21:01,America/New_York,America/New_York,PHI,AWAY,Philadelphia,,,Basketball-Reference schedule; LOG=2:01; arena=Wells Fargo Center
+POR,POR_103,TDP,2025-03-04 22:30,2025-03-05 01:00,America/New_York,America/New_York,,,,Philadelphia,Boston,inferred travel from Basketball-Reference schedule before game vs BOS
+POR,POR_104,GDP,2025-03-05 19:00,2025-03-05 21:05,America/New_York,America/New_York,BOS,AWAY,Boston,,,Basketball-Reference schedule; LOG=2:05; arena=TD Garden
+POR,POR_105,TDP,2025-03-06 22:30,2025-03-07 01:00,America/New_York,America/Chicago,,,,Boston,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs OKC
+POR,POR_106,GDP,2025-03-07 19:00,2025-03-07 21:07,America/Chicago,America/Chicago,OKC,AWAY,Oklahoma City,,,Basketball-Reference schedule; LOG=2:07; arena=Paycom Center
+POR,POR_107,TDP,2025-03-08 20:30,2025-03-08 23:00,America/Chicago,America/Los_Angeles,,,,Oklahoma City,Portland,inferred travel from Basketball-Reference schedule before game vs DET
+POR,POR_108,GDP,2025-03-09 18:00,2025-03-09 20:22,America/Los_Angeles,America/Los_Angeles,DET,HOME,Portland,,,Basketball-Reference schedule; LOG=2:22; arena=Moda Center
+POR,POR_109,TDP,2025-03-09 22:30,2025-03-10 01:00,America/Los_Angeles,America/Los_Angeles,,,,Portland,San Francisco,inferred travel from Basketball-Reference schedule before game vs GSW
+POR,POR_110,GDP,2025-03-10 19:00,2025-03-10 21:12,America/Los_Angeles,America/Los_Angeles,GSW,AWAY,San Francisco,,,Basketball-Reference schedule; LOG=2:12; arena=Chase Center
+POR,POR_111,TDP,2025-03-11 22:30,2025-03-12 01:00,America/Los_Angeles,America/Los_Angeles,,,,San Francisco,Portland,inferred travel from Basketball-Reference schedule before game vs NYK
+POR,POR_112,GDP,2025-03-12 19:00,2025-03-12 21:41,America/Los_Angeles,America/Los_Angeles,NYK,HOME,Portland,,,Basketball-Reference schedule; LOG=2:41; arena=Moda Center; notes=OT
+POR,POR_113,GDP,2025-03-16 15:00,2025-03-16 17:15,America/Los_Angeles,America/Los_Angeles,TOR,HOME,Portland,,,Basketball-Reference schedule; LOG=2:15; arena=Moda Center
+POR,POR_114,GDP,2025-03-17 19:00,2025-03-17 21:02,America/Los_Angeles,America/Los_Angeles,WAS,HOME,Portland,,,Basketball-Reference schedule; LOG=2:02; arena=Moda Center
+POR,POR_115,GDP,2025-03-19 19:00,2025-03-19 21:11,America/Los_Angeles,America/Los_Angeles,MEM,HOME,Portland,,,Basketball-Reference schedule; LOG=2:11; arena=Moda Center
+POR,POR_116,GDP,2025-03-21 19:00,2025-03-21 21:16,America/Los_Angeles,America/Los_Angeles,DEN,HOME,Portland,,,Basketball-Reference schedule; LOG=2:16; arena=Moda Center
+POR,POR_117,GDP,2025-03-23 15:00,2025-03-23 16:58,America/Los_Angeles,America/Los_Angeles,BOS,HOME,Portland,,,Basketball-Reference schedule; LOG=1:58; arena=Moda Center
+POR,POR_118,GDP,2025-03-25 19:00,2025-03-25 21:05,America/Los_Angeles,America/Los_Angeles,CLE,HOME,Portland,,,Basketball-Reference schedule; LOG=2:05; arena=Moda Center
+POR,POR_119,TDP,2025-03-26 22:30,2025-03-27 01:00,America/Los_Angeles,America/Los_Angeles,,,,Portland,Sacramento,inferred travel from Basketball-Reference schedule before game vs SAC
+POR,POR_120,GDP,2025-03-27 19:00,2025-03-27 21:11,America/Los_Angeles,America/Los_Angeles,SAC,AWAY,Sacramento,,,Basketball-Reference schedule; LOG=2:11; arena=Golden 1 Center
+POR,POR_121,TDP,2025-03-29 15:30,2025-03-30 00:00,America/Los_Angeles,America/New_York,,,,Sacramento,New York,inferred travel from Basketball-Reference schedule before game vs NYK
+POR,POR_122,GDP,2025-03-30 18:00,2025-03-30 20:07,America/New_York,America/New_York,NYK,AWAY,New York,,,Basketball-Reference schedule; LOG=2:07; arena=Madison Square Garden (IV)
+POR,POR_123,TDP,2025-03-31 23:00,2025-04-01 01:30,America/New_York,America/New_York,,,,New York,Atlanta,inferred travel from Basketball-Reference schedule before game vs ATL
+POR,POR_124,GDP,2025-04-01 19:30,2025-04-01 21:53,America/New_York,America/New_York,ATL,AWAY,Atlanta,,,Basketball-Reference schedule; LOG=2:23; arena=State Farm Arena
+POR,POR_125,TDP,2025-04-02 23:00,2025-04-03 01:30,America/New_York,America/Toronto,,,,Atlanta,Toronto,inferred travel from Basketball-Reference schedule before game vs TOR
+POR,POR_126,GDP,2025-04-03 19:30,2025-04-03 21:32,America/Toronto,America/Toronto,TOR,AWAY,Toronto,,,Basketball-Reference schedule; LOG=2:02; arena=Scotiabank Arena
+POR,POR_127,TDP,2025-04-03 23:32,2025-04-04 02:02,America/Toronto,America/Chicago,,,,Toronto,Chicago,inferred travel from Basketball-Reference schedule before game vs CHI
+POR,POR_128,GDP,2025-04-04 19:00,2025-04-04 21:09,America/Chicago,America/Chicago,CHI,AWAY,Chicago,,,Basketball-Reference schedule; LOG=2:09; arena=United Center
+POR,POR_129,TDP,2025-04-05 18:30,2025-04-05 21:00,America/Chicago,America/Los_Angeles,,,,Chicago,Portland,inferred travel from Basketball-Reference schedule before game vs SAS
+POR,POR_130,GDP,2025-04-06 15:00,2025-04-06 17:17,America/Los_Angeles,America/Los_Angeles,SAS,HOME,Portland,,,Basketball-Reference schedule; LOG=2:17; arena=Moda Center
+POR,POR_131,TDP,2025-04-08 20:30,2025-04-09 01:00,America/Los_Angeles,America/Denver,,,,Portland,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs UTA
+POR,POR_132,GDP,2025-04-09 19:00,2025-04-09 21:28,America/Denver,America/Denver,UTA,AWAY,Salt Lake City,,,Basketball-Reference schedule; LOG=2:28; arena=Delta Center; notes=OT
+POR,POR_133,TDP,2025-04-10 22:30,2025-04-11 01:00,America/Denver,America/Los_Angeles,,,,Salt Lake City,Portland,inferred travel from Basketball-Reference schedule before game vs GSW
+POR,POR_134,GDP,2025-04-11 19:00,2025-04-11 21:08,America/Los_Angeles,America/Los_Angeles,GSW,HOME,Portland,,,Basketball-Reference schedule; LOG=2:08; arena=Moda Center
+POR,POR_135,GDP,2025-04-13 12:30,2025-04-13 14:33,America/Los_Angeles,America/Los_Angeles,LAL,HOME,Portland,,,Basketball-Reference schedule; LOG=2:03; arena=Moda Center

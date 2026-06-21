@@ -1,0 +1,134 @@
+team,period_id,period_type,start_datetime,end_datetime,start_timezone,end_timezone,opponent,home_away,host_city,origin_city,destination_city,notes
+LAL,LAL_001,GDP,2024-10-22 19:00,2024-10-22 21:26,America/Los_Angeles,America/Los_Angeles,MIN,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:26; arena=Crypto.com Arena
+LAL,LAL_002,GDP,2024-10-25 19:00,2024-10-25 21:17,America/Los_Angeles,America/Los_Angeles,PHX,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:17; arena=Crypto.com Arena
+LAL,LAL_003,GDP,2024-10-26 19:30,2024-10-26 21:48,America/Los_Angeles,America/Los_Angeles,SAC,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:18; arena=Crypto.com Arena
+LAL,LAL_004,TDP,2024-10-27 21:30,2024-10-28 01:00,America/Los_Angeles,America/Phoenix,,,,Los Angeles,Phoenix,inferred travel from Basketball-Reference schedule before game vs PHX
+LAL,LAL_005,GDP,2024-10-28 19:00,2024-10-28 21:17,America/Phoenix,America/Phoenix,PHX,AWAY,Phoenix,,,Basketball-Reference schedule; LOG=2:17; arena=Footprint Center
+LAL,LAL_006,TDP,2024-10-29 17:30,2024-10-30 01:00,America/Phoenix,America/New_York,,,,Phoenix,Cleveland,inferred travel from Basketball-Reference schedule before game vs CLE
+LAL,LAL_007,GDP,2024-10-30 19:00,2024-10-30 21:07,America/New_York,America/New_York,CLE,AWAY,Cleveland,,,Basketball-Reference schedule; LOG=2:07; arena=Rocket Arena
+LAL,LAL_008,TDP,2024-10-31 23:00,2024-11-01 01:30,America/New_York,America/Toronto,,,,Cleveland,Toronto,inferred travel from Basketball-Reference schedule before game vs TOR
+LAL,LAL_009,GDP,2024-11-01 19:30,2024-11-01 21:55,America/Toronto,America/Toronto,TOR,AWAY,Toronto,,,Basketball-Reference schedule; LOG=2:25; arena=Scotiabank Arena
+LAL,LAL_010,TDP,2024-11-03 23:00,2024-11-04 01:30,America/Toronto,America/New_York,,,,Toronto,Detroit,inferred travel from Basketball-Reference schedule before game vs DET
+LAL,LAL_011,GDP,2024-11-04 19:30,2024-11-04 21:45,America/New_York,America/New_York,DET,AWAY,Detroit,,,Basketball-Reference schedule; LOG=2:15; arena=Little Caesars Arena
+LAL,LAL_012,TDP,2024-11-05 22:30,2024-11-06 01:00,America/New_York,America/Chicago,,,,Detroit,Memphis,inferred travel from Basketball-Reference schedule before game vs MEM
+LAL,LAL_013,GDP,2024-11-06 19:00,2024-11-06 21:11,America/Chicago,America/Chicago,MEM,AWAY,Memphis,,,Basketball-Reference schedule; LOG=2:11; arena=FedEx Forum
+LAL,LAL_014,TDP,2024-11-07 22:30,2024-11-08 01:00,America/Chicago,America/Los_Angeles,,,,Memphis,Los Angeles,inferred travel from Basketball-Reference schedule before game vs PHI
+LAL,LAL_015,GDP,2024-11-08 19:00,2024-11-08 21:15,America/Los_Angeles,America/Los_Angeles,PHI,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:15; arena=Crypto.com Arena
+LAL,LAL_016,GDP,2024-11-10 18:30,2024-11-10 20:55,America/Los_Angeles,America/Los_Angeles,TOR,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:25; arena=Crypto.com Arena
+LAL,LAL_017,GDP,2024-11-13 19:00,2024-11-13 21:31,America/Los_Angeles,America/Los_Angeles,MEM,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:31; arena=Crypto.com Arena
+LAL,LAL_018,TDP,2024-11-14 18:00,2024-11-15 00:30,America/Los_Angeles,America/Chicago,,,,Los Angeles,San Antonio,inferred travel from Basketball-Reference schedule before game vs SAS
+LAL,LAL_019,GDP,2024-11-15 18:30,2024-11-15 20:48,America/Chicago,America/Chicago,SAS,AWAY,San Antonio,,,Basketball-Reference schedule; LOG=2:18; arena=Frost Bank Center; notes=NBA Cup
+LAL,LAL_020,TDP,2024-11-15 22:48,2024-11-16 01:18,America/Chicago,America/Chicago,,,,San Antonio,New Orleans,inferred travel from Basketball-Reference schedule before game vs NOP
+LAL,LAL_021,GDP,2024-11-16 19:00,2024-11-16 21:12,America/Chicago,America/Chicago,NOP,AWAY,New Orleans,,,Basketball-Reference schedule; LOG=2:12; arena=Smoothie King Center
+LAL,LAL_022,TDP,2024-11-18 23:00,2024-11-19 01:30,America/Chicago,America/Los_Angeles,,,,New Orleans,Los Angeles,inferred travel from Basketball-Reference schedule before game vs UTA
+LAL,LAL_023,GDP,2024-11-19 19:30,2024-11-19 21:46,America/Los_Angeles,America/Los_Angeles,UTA,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:16; arena=Crypto.com Arena; notes=NBA Cup
+LAL,LAL_024,GDP,2024-11-21 19:30,2024-11-21 21:51,America/Los_Angeles,America/Los_Angeles,ORL,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:21; arena=Crypto.com Arena
+LAL,LAL_025,GDP,2024-11-23 19:30,2024-11-23 21:35,America/Los_Angeles,America/Los_Angeles,DEN,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:05; arena=Crypto.com Arena
+LAL,LAL_026,TDP,2024-11-25 21:30,2024-11-26 02:00,America/Los_Angeles,America/Phoenix,,,,Los Angeles,Phoenix,inferred travel from Basketball-Reference schedule before game vs PHX
+LAL,LAL_027,GDP,2024-11-26 20:00,2024-11-26 22:18,America/Phoenix,America/Phoenix,PHX,AWAY,Phoenix,,,Basketball-Reference schedule; LOG=2:18; arena=Footprint Center; notes=NBA Cup
+LAL,LAL_028,TDP,2024-11-27 00:18,2024-11-27 04:48,America/Phoenix,America/Chicago,,,,Phoenix,San Antonio,inferred travel from Basketball-Reference schedule before game vs SAS
+LAL,LAL_029,GDP,2024-11-27 19:30,2024-11-27 21:35,America/Chicago,America/Chicago,SAS,AWAY,San Antonio,,,Basketball-Reference schedule; LOG=2:05; arena=Frost Bank Center
+LAL,LAL_030,TDP,2024-11-28 22:30,2024-11-29 01:00,America/Chicago,America/Los_Angeles,,,,San Antonio,Los Angeles,inferred travel from Basketball-Reference schedule before game vs OKC
+LAL,LAL_031,GDP,2024-11-29 19:00,2024-11-29 21:16,America/Los_Angeles,America/Los_Angeles,OKC,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:16; arena=Crypto.com Arena; notes=NBA Cup
+LAL,LAL_032,TDP,2024-11-30 19:30,2024-12-01 00:00,America/Los_Angeles,America/Denver,,,,Los Angeles,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs UTA
+LAL,LAL_033,GDP,2024-12-01 18:00,2024-12-01 20:09,America/Denver,America/Denver,UTA,AWAY,Salt Lake City,,,Basketball-Reference schedule; LOG=2:09; arena=Delta Center
+LAL,LAL_034,TDP,2024-12-01 22:09,2024-12-02 02:39,America/Denver,America/Chicago,,,,Salt Lake City,Minneapolis,inferred travel from Basketball-Reference schedule before game vs MIN
+LAL,LAL_035,GDP,2024-12-02 19:00,2024-12-02 21:03,America/Chicago,America/Chicago,MIN,AWAY,Minneapolis,,,Basketball-Reference schedule; LOG=2:03; arena=Target Center
+LAL,LAL_036,TDP,2024-12-03 21:00,2024-12-04 01:30,America/Chicago,America/New_York,,,,Minneapolis,Miami,inferred travel from Basketball-Reference schedule before game vs MIA
+LAL,LAL_037,GDP,2024-12-04 19:30,2024-12-04 21:29,America/New_York,America/New_York,MIA,AWAY,Miami,,,Basketball-Reference schedule; LOG=1:59; arena=Kaseya Center
+LAL,LAL_038,TDP,2024-12-05 23:00,2024-12-06 01:30,America/New_York,America/New_York,,,,Miami,Atlanta,inferred travel from Basketball-Reference schedule before game vs ATL
+LAL,LAL_039,GDP,2024-12-06 19:30,2024-12-06 22:12,America/New_York,America/New_York,ATL,AWAY,Atlanta,,,Basketball-Reference schedule; LOG=2:42; arena=State Farm Arena; notes=OT
+LAL,LAL_040,TDP,2024-12-07 22:00,2024-12-08 00:30,America/New_York,America/Los_Angeles,,,,Atlanta,Los Angeles,inferred travel from Basketball-Reference schedule before game vs POR
+LAL,LAL_041,GDP,2024-12-08 18:30,2024-12-08 20:37,America/Los_Angeles,America/Los_Angeles,POR,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:07; arena=Crypto.com Arena
+LAL,LAL_042,TDP,2024-12-12 18:30,2024-12-13 01:00,America/Los_Angeles,America/Chicago,,,,Los Angeles,Minneapolis,inferred travel from Basketball-Reference schedule before game vs MIN
+LAL,LAL_043,GDP,2024-12-13 19:00,2024-12-13 21:08,America/Chicago,America/Chicago,MIN,AWAY,Minneapolis,,,Basketball-Reference schedule; LOG=2:08; arena=Target Center
+LAL,LAL_044,TDP,2024-12-14 22:00,2024-12-15 00:30,America/Chicago,America/Los_Angeles,,,,Minneapolis,Los Angeles,inferred travel from Basketball-Reference schedule before game vs MEM
+LAL,LAL_045,GDP,2024-12-15 18:30,2024-12-15 21:04,America/Los_Angeles,America/Los_Angeles,MEM,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:34; arena=Crypto.com Arena
+LAL,LAL_046,TDP,2024-12-18 22:30,2024-12-19 01:00,America/Los_Angeles,America/Los_Angeles,,,,Los Angeles,Sacramento,inferred travel from Basketball-Reference schedule before game vs SAC
+LAL,LAL_047,GDP,2024-12-19 19:00,2024-12-19 21:18,America/Los_Angeles,America/Los_Angeles,SAC,AWAY,Sacramento,,,Basketball-Reference schedule; LOG=2:18; arena=Golden 1 Center
+LAL,LAL_048,GDP,2024-12-21 15:00,2024-12-21 17:13,America/Los_Angeles,America/Los_Angeles,SAC,AWAY,Sacramento,,,Basketball-Reference schedule; LOG=2:13; arena=Golden 1 Center
+LAL,LAL_049,TDP,2024-12-22 23:00,2024-12-23 01:30,America/Los_Angeles,America/Los_Angeles,,,,Sacramento,Los Angeles,inferred travel from Basketball-Reference schedule before game vs DET
+LAL,LAL_050,GDP,2024-12-23 19:30,2024-12-23 21:41,America/Los_Angeles,America/Los_Angeles,DET,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:11; arena=Crypto.com Arena
+LAL,LAL_051,TDP,2024-12-24 20:30,2024-12-24 23:00,America/Los_Angeles,America/Los_Angeles,,,,Los Angeles,San Francisco,inferred travel from Basketball-Reference schedule before game vs GSW
+LAL,LAL_052,GDP,2024-12-25 17:00,2024-12-25 19:25,America/Los_Angeles,America/Los_Angeles,GSW,AWAY,San Francisco,,,Basketball-Reference schedule; LOG=2:25; arena=Chase Center
+LAL,LAL_053,TDP,2024-12-27 23:00,2024-12-28 01:30,America/Los_Angeles,America/Los_Angeles,,,,San Francisco,Los Angeles,inferred travel from Basketball-Reference schedule before game vs SAC
+LAL,LAL_054,GDP,2024-12-28 19:30,2024-12-28 21:45,America/Los_Angeles,America/Los_Angeles,SAC,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:15; arena=Crypto.com Arena
+LAL,LAL_055,GDP,2024-12-31 18:00,2024-12-31 20:03,America/Los_Angeles,America/Los_Angeles,CLE,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:03; arena=Crypto.com Arena
+LAL,LAL_056,GDP,2025-01-02 19:30,2025-01-02 21:39,America/Los_Angeles,America/Los_Angeles,POR,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:09; arena=Crypto.com Arena
+LAL,LAL_057,GDP,2025-01-03 19:30,2025-01-03 21:40,America/Los_Angeles,America/Los_Angeles,ATL,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:10; arena=Crypto.com Arena
+LAL,LAL_058,TDP,2025-01-04 17:30,2025-01-05 00:00,America/Los_Angeles,America/Chicago,,,,Los Angeles,Houston,inferred travel from Basketball-Reference schedule before game vs HOU
+LAL,LAL_059,GDP,2025-01-05 18:00,2025-01-05 20:16,America/Chicago,America/Chicago,HOU,AWAY,Houston,,,Basketball-Reference schedule; LOG=2:16; arena=Toyota Center
+LAL,LAL_060,TDP,2025-01-06 22:00,2025-01-07 00:30,America/Chicago,America/Chicago,,,,Houston,Dallas,inferred travel from Basketball-Reference schedule before game vs DAL
+LAL,LAL_061,GDP,2025-01-07 18:30,2025-01-07 20:39,America/Chicago,America/Chicago,DAL,AWAY,Dallas,,,Basketball-Reference schedule; LOG=2:09; arena=American Airlines Center
+LAL,LAL_062,TDP,2025-01-12 23:00,2025-01-13 01:30,America/Chicago,America/Los_Angeles,,,,Dallas,Los Angeles,inferred travel from Basketball-Reference schedule before game vs SAS
+LAL,LAL_063,GDP,2025-01-13 19:30,2025-01-13 21:44,America/Los_Angeles,America/Los_Angeles,SAS,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:14; arena=Crypto.com Arena
+LAL,LAL_064,GDP,2025-01-15 19:00,2025-01-15 21:03,America/Los_Angeles,America/Los_Angeles,MIA,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:03; arena=Crypto.com Arena
+LAL,LAL_065,GDP,2025-01-17 19:30,2025-01-17 21:33,America/Los_Angeles,America/Los_Angeles,BKN,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:03; arena=Crypto.com Arena
+LAL,LAL_066,GDP,2025-01-19 18:00,2025-01-19 20:07,America/Los_Angeles,America/Los_Angeles,LAC,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:07; arena=Intuit Dome
+LAL,LAL_067,GDP,2025-01-21 19:30,2025-01-21 21:38,America/Los_Angeles,America/Los_Angeles,WAS,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:08; arena=Crypto.com Arena
+LAL,LAL_068,GDP,2025-01-23 19:00,2025-01-23 21:08,America/Los_Angeles,America/Los_Angeles,BOS,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:08; arena=Crypto.com Arena
+LAL,LAL_069,TDP,2025-01-24 21:00,2025-01-24 23:30,America/Los_Angeles,America/Los_Angeles,,,,Los Angeles,San Francisco,inferred travel from Basketball-Reference schedule before game vs GSW
+LAL,LAL_070,GDP,2025-01-25 17:30,2025-01-25 19:46,America/Los_Angeles,America/Los_Angeles,GSW,AWAY,San Francisco,,,Basketball-Reference schedule; LOG=2:16; arena=Chase Center
+LAL,LAL_071,TDP,2025-01-26 16:30,2025-01-27 01:00,America/Los_Angeles,America/New_York,,,,San Francisco,Charlotte,inferred travel from Basketball-Reference schedule before game vs CHA
+LAL,LAL_072,GDP,2025-01-27 19:00,2025-01-27 21:16,America/New_York,America/New_York,CHA,AWAY,Charlotte,,,Basketball-Reference schedule; LOG=2:16; arena=Spectrum Center
+LAL,LAL_073,TDP,2025-01-27 23:16,2025-01-28 01:46,America/New_York,America/New_York,,,,Charlotte,Philadelphia,inferred travel from Basketball-Reference schedule before game vs PHI
+LAL,LAL_074,GDP,2025-01-28 19:30,2025-01-28 21:48,America/New_York,America/New_York,PHI,AWAY,Philadelphia,,,Basketball-Reference schedule; LOG=2:18; arena=Wells Fargo Center
+LAL,LAL_075,TDP,2025-01-29 22:30,2025-01-30 01:00,America/New_York,America/New_York,,,,Philadelphia,Washington,inferred travel from Basketball-Reference schedule before game vs WAS
+LAL,LAL_076,GDP,2025-01-30 19:00,2025-01-30 21:14,America/New_York,America/New_York,WAS,AWAY,Washington,,,Basketball-Reference schedule; LOG=2:14; arena=Capital One Arena
+LAL,LAL_077,TDP,2025-02-01 00:00,2025-02-01 02:30,America/New_York,America/New_York,,,,Washington,New York,inferred travel from Basketball-Reference schedule before game vs NYK
+LAL,LAL_078,GDP,2025-02-01 20:30,2025-02-01 22:48,America/New_York,America/New_York,NYK,AWAY,New York,,,Basketball-Reference schedule; LOG=2:18; arena=Madison Square Garden (IV)
+LAL,LAL_079,TDP,2025-02-03 22:30,2025-02-04 01:00,America/New_York,America/Los_Angeles,,,,New York,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAC
+LAL,LAL_080,GDP,2025-02-04 19:00,2025-02-04 21:13,America/Los_Angeles,America/Los_Angeles,LAC,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:13; arena=Intuit Dome
+LAL,LAL_081,GDP,2025-02-06 19:00,2025-02-06 21:30,America/Los_Angeles,America/Los_Angeles,GSW,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:30; arena=Crypto.com Arena
+LAL,LAL_082,GDP,2025-02-08 13:00,2025-02-08 15:37,America/Los_Angeles,America/Los_Angeles,IND,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:37; arena=Crypto.com Arena
+LAL,LAL_083,GDP,2025-02-10 19:30,2025-02-10 21:44,America/Los_Angeles,America/Los_Angeles,UTA,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:14; arena=Crypto.com Arena
+LAL,LAL_084,TDP,2025-02-11 20:30,2025-02-12 01:00,America/Los_Angeles,America/Denver,,,,Los Angeles,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs UTA
+LAL,LAL_085,GDP,2025-02-12 19:00,2025-02-12 21:11,America/Denver,America/Denver,UTA,AWAY,Salt Lake City,,,Basketball-Reference schedule; LOG=2:11; arena=Delta Center
+LAL,LAL_086,TDP,2025-02-18 22:30,2025-02-19 01:00,America/Denver,America/Los_Angeles,,,,Salt Lake City,Los Angeles,inferred travel from Basketball-Reference schedule before game vs CHA
+LAL,LAL_087,GDP,2025-02-19 19:00,2025-02-19 21:15,America/Los_Angeles,America/Los_Angeles,CHA,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:15; arena=Crypto.com Arena
+LAL,LAL_088,TDP,2025-02-19 23:15,2025-02-20 01:45,America/Los_Angeles,America/Los_Angeles,,,,Los Angeles,Portland,inferred travel from Basketball-Reference schedule before game vs POR
+LAL,LAL_089,GDP,2025-02-20 19:00,2025-02-20 21:21,America/Los_Angeles,America/Los_Angeles,POR,AWAY,Portland,,,Basketball-Reference schedule; LOG=2:21; arena=Moda Center
+LAL,LAL_090,TDP,2025-02-21 20:00,2025-02-22 00:30,America/Los_Angeles,America/Denver,,,,Portland,Denver,inferred travel from Basketball-Reference schedule before game vs DEN
+LAL,LAL_091,GDP,2025-02-22 18:30,2025-02-22 20:54,America/Denver,America/Denver,DEN,AWAY,Denver,,,Basketball-Reference schedule; LOG=2:24; arena=Ball Arena
+LAL,LAL_092,TDP,2025-02-24 22:30,2025-02-25 01:00,America/Denver,America/Los_Angeles,,,,Denver,Los Angeles,inferred travel from Basketball-Reference schedule before game vs DAL
+LAL,LAL_093,GDP,2025-02-25 19:00,2025-02-25 21:16,America/Los_Angeles,America/Los_Angeles,DAL,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:16; arena=Crypto.com Arena
+LAL,LAL_094,GDP,2025-02-27 19:30,2025-02-27 21:58,America/Los_Angeles,America/Los_Angeles,MIN,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:28; arena=Crypto.com Arena
+LAL,LAL_095,GDP,2025-02-28 19:00,2025-02-28 21:25,America/Los_Angeles,America/Los_Angeles,LAC,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:25; arena=Crypto.com Arena
+LAL,LAL_096,GDP,2025-03-02 18:30,2025-03-02 20:44,America/Los_Angeles,America/Los_Angeles,LAC,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:14; arena=Crypto.com Arena
+LAL,LAL_097,GDP,2025-03-04 19:30,2025-03-04 21:40,America/Los_Angeles,America/Los_Angeles,NOP,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:10; arena=Crypto.com Arena
+LAL,LAL_098,GDP,2025-03-06 19:00,2025-03-06 21:52,America/Los_Angeles,America/Los_Angeles,NYK,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:52; arena=Crypto.com Arena; notes=OT
+LAL,LAL_099,TDP,2025-03-07 18:00,2025-03-08 02:30,America/Los_Angeles,America/New_York,,,,Los Angeles,Boston,inferred travel from Basketball-Reference schedule before game vs BOS
+LAL,LAL_100,GDP,2025-03-08 20:30,2025-03-08 22:48,America/New_York,America/New_York,BOS,AWAY,Boston,,,Basketball-Reference schedule; LOG=2:18; arena=TD Garden
+LAL,LAL_101,TDP,2025-03-09 23:00,2025-03-10 01:30,America/New_York,America/New_York,,,,Boston,Brooklyn,inferred travel from Basketball-Reference schedule before game vs BKN
+LAL,LAL_102,GDP,2025-03-10 19:30,2025-03-10 21:48,America/New_York,America/New_York,BKN,AWAY,Brooklyn,,,Basketball-Reference schedule; LOG=2:18; arena=Barclays Center
+LAL,LAL_103,TDP,2025-03-12 22:00,2025-03-13 00:30,America/New_York,America/Chicago,,,,Brooklyn,Milwaukee,inferred travel from Basketball-Reference schedule before game vs MIL
+LAL,LAL_104,GDP,2025-03-13 18:30,2025-03-13 20:55,America/Chicago,America/Chicago,MIL,AWAY,Milwaukee,,,Basketball-Reference schedule; LOG=2:25; arena=Fiserv Forum
+LAL,LAL_105,TDP,2025-03-13 23:00,2025-03-14 01:30,America/Chicago,America/Denver,,,,Milwaukee,Denver,inferred travel from Basketball-Reference schedule before game vs DEN
+LAL,LAL_106,GDP,2025-03-14 19:30,2025-03-14 21:48,America/Denver,America/Denver,DEN,AWAY,Denver,,,Basketball-Reference schedule; LOG=2:18; arena=Ball Arena
+LAL,LAL_107,TDP,2025-03-15 16:00,2025-03-15 18:30,America/Denver,America/Los_Angeles,,,,Denver,Los Angeles,inferred travel from Basketball-Reference schedule before game vs PHX
+LAL,LAL_108,GDP,2025-03-16 12:30,2025-03-16 14:54,America/Los_Angeles,America/Los_Angeles,PHX,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:24; arena=Crypto.com Arena
+LAL,LAL_109,GDP,2025-03-17 19:30,2025-03-17 21:38,America/Los_Angeles,America/Los_Angeles,SAS,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:08; arena=Crypto.com Arena
+LAL,LAL_110,GDP,2025-03-19 19:00,2025-03-19 21:15,America/Los_Angeles,America/Los_Angeles,DEN,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:15; arena=Crypto.com Arena
+LAL,LAL_111,GDP,2025-03-20 19:30,2025-03-20 21:40,America/Los_Angeles,America/Los_Angeles,MIL,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:10; arena=Crypto.com Arena
+LAL,LAL_112,GDP,2025-03-22 19:30,2025-03-22 21:40,America/Los_Angeles,America/Los_Angeles,CHI,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:10; arena=Crypto.com Arena
+LAL,LAL_113,TDP,2025-03-23 16:30,2025-03-24 01:00,America/Los_Angeles,America/New_York,,,,Los Angeles,Orlando,inferred travel from Basketball-Reference schedule before game vs ORL
+LAL,LAL_114,GDP,2025-03-24 19:00,2025-03-24 21:16,America/New_York,America/New_York,ORL,AWAY,Orlando,,,Basketball-Reference schedule; LOG=2:16; arena=Kia Center
+LAL,LAL_115,TDP,2025-03-25 23:00,2025-03-26 01:30,America/New_York,America/Indiana/Indianapolis,,,,Orlando,Indianapolis,inferred travel from Basketball-Reference schedule before game vs IND
+LAL,LAL_116,GDP,2025-03-26 19:30,2025-03-26 21:48,America/Indiana/Indianapolis,America/Indiana/Indianapolis,IND,AWAY,Indianapolis,,,Basketball-Reference schedule; LOG=2:18; arena=Gainbridge Fieldhouse
+LAL,LAL_117,TDP,2025-03-26 23:48,2025-03-27 02:18,America/Indiana/Indianapolis,America/Chicago,,,,Indianapolis,Chicago,inferred travel from Basketball-Reference schedule before game vs CHI
+LAL,LAL_118,GDP,2025-03-27 19:00,2025-03-27 21:21,America/Chicago,America/Chicago,CHI,AWAY,Chicago,,,Basketball-Reference schedule; LOG=2:21; arena=United Center
+LAL,LAL_119,TDP,2025-03-28 22:30,2025-03-29 01:00,America/Chicago,America/Chicago,,,,Chicago,Memphis,inferred travel from Basketball-Reference schedule before game vs MEM
+LAL,LAL_120,GDP,2025-03-29 19:00,2025-03-29 21:22,America/Chicago,America/Chicago,MEM,AWAY,Memphis,,,Basketball-Reference schedule; LOG=2:22; arena=FedEx Forum
+LAL,LAL_121,TDP,2025-03-30 22:30,2025-03-31 01:00,America/Chicago,America/Los_Angeles,,,,Memphis,Los Angeles,inferred travel from Basketball-Reference schedule before game vs HOU
+LAL,LAL_122,GDP,2025-03-31 19:00,2025-03-31 21:23,America/Los_Angeles,America/Los_Angeles,HOU,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:23; arena=Crypto.com Arena
+LAL,LAL_123,GDP,2025-04-03 19:00,2025-04-03 21:30,America/Los_Angeles,America/Los_Angeles,GSW,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:30; arena=Crypto.com Arena
+LAL,LAL_124,GDP,2025-04-04 19:30,2025-04-04 21:43,America/Los_Angeles,America/Los_Angeles,NOP,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:13; arena=Crypto.com Arena
+LAL,LAL_125,TDP,2025-04-05 14:00,2025-04-05 20:30,America/Los_Angeles,America/Chicago,,,,Los Angeles,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs OKC
+LAL,LAL_126,GDP,2025-04-06 14:30,2025-04-06 16:38,America/Chicago,America/Chicago,OKC,AWAY,Oklahoma City,,,Basketball-Reference schedule; LOG=2:08; arena=Paycom Center
+LAL,LAL_127,GDP,2025-04-08 19:00,2025-04-08 21:20,America/Chicago,America/Chicago,OKC,AWAY,Oklahoma City,,,Basketball-Reference schedule; LOG=2:20; arena=Paycom Center
+LAL,LAL_128,TDP,2025-04-08 23:20,2025-04-09 01:50,America/Chicago,America/Chicago,,,,Oklahoma City,Dallas,inferred travel from Basketball-Reference schedule before game vs DAL
+LAL,LAL_129,GDP,2025-04-09 18:30,2025-04-09 20:47,America/Chicago,America/Chicago,DAL,AWAY,Dallas,,,Basketball-Reference schedule; LOG=2:17; arena=American Airlines Center
+LAL,LAL_130,TDP,2025-04-10 23:00,2025-04-11 01:30,America/Chicago,America/Los_Angeles,,,,Dallas,Los Angeles,inferred travel from Basketball-Reference schedule before game vs HOU
+LAL,LAL_131,GDP,2025-04-11 19:30,2025-04-11 21:34,America/Los_Angeles,America/Los_Angeles,HOU,HOME,Los Angeles,,,Basketball-Reference schedule; LOG=2:04; arena=Crypto.com Arena
+LAL,LAL_132,TDP,2025-04-12 16:00,2025-04-12 18:30,America/Los_Angeles,America/Los_Angeles,,,,Los Angeles,Portland,inferred travel from Basketball-Reference schedule before game vs POR
+LAL,LAL_133,GDP,2025-04-13 12:30,2025-04-13 14:33,America/Los_Angeles,America/Los_Angeles,POR,AWAY,Portland,,,Basketball-Reference schedule; LOG=2:03; arena=Moda Center

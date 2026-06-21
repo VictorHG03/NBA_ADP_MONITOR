@@ -1,0 +1,143 @@
+team,period_id,period_type,start_datetime,end_datetime,start_timezone,end_timezone,opponent,home_away,host_city,origin_city,destination_city,notes
+IND,IND_001,TDP,2024-10-22 22:30,2024-10-23 01:00,America/Indiana/Indianapolis,America/New_York,,,,Indianapolis,Detroit,inferred travel from Basketball-Reference schedule before game vs DET
+IND,IND_002,GDP,2024-10-23 19:00,2024-10-23 21:23,America/New_York,America/New_York,DET,AWAY,Detroit,,,Basketball-Reference schedule; LOG=2:23; arena=Little Caesars Arena
+IND,IND_003,TDP,2024-10-24 23:00,2024-10-25 01:30,America/New_York,America/New_York,,,,Detroit,New York,inferred travel from Basketball-Reference schedule before game vs NYK
+IND,IND_004,GDP,2024-10-25 19:30,2024-10-25 21:51,America/New_York,America/New_York,NYK,AWAY,New York,,,Basketball-Reference schedule; LOG=2:21; arena=Madison Square Garden (IV)
+IND,IND_005,TDP,2024-10-26 19:00,2024-10-26 21:30,America/New_York,America/Indiana/Indianapolis,,,,New York,Indianapolis,inferred travel from Basketball-Reference schedule before game vs PHI
+IND,IND_006,GDP,2024-10-27 15:30,2024-10-27 18:22,America/Indiana/Indianapolis,America/Indiana/Indianapolis,PHI,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:52; arena=Gainbridge Fieldhouse; notes=OT
+IND,IND_007,TDP,2024-10-27 22:30,2024-10-28 01:00,America/Indiana/Indianapolis,America/New_York,,,,Indianapolis,Orlando,inferred travel from Basketball-Reference schedule before game vs ORL
+IND,IND_008,GDP,2024-10-28 19:00,2024-10-28 21:31,America/New_York,America/New_York,ORL,AWAY,Orlando,,,Basketball-Reference schedule; LOG=2:31; arena=Kia Center
+IND,IND_009,TDP,2024-10-29 22:30,2024-10-30 01:00,America/New_York,America/Indiana/Indianapolis,,,,Orlando,Indianapolis,inferred travel from Basketball-Reference schedule before game vs BOS
+IND,IND_010,GDP,2024-10-30 19:00,2024-10-30 21:37,America/Indiana/Indianapolis,America/Indiana/Indianapolis,BOS,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:37; arena=Gainbridge Fieldhouse; notes=OT
+IND,IND_011,TDP,2024-10-31 22:30,2024-11-01 01:00,America/Indiana/Indianapolis,America/Chicago,,,,Indianapolis,New Orleans,inferred travel from Basketball-Reference schedule before game vs NOP
+IND,IND_012,GDP,2024-11-01 19:00,2024-11-01 21:10,America/Chicago,America/Chicago,NOP,AWAY,New Orleans,,,Basketball-Reference schedule; LOG=2:10; arena=Smoothie King Center
+IND,IND_013,TDP,2024-11-04 00:15,2024-11-04 02:45,America/Chicago,America/Chicago,,,,New Orleans,Dallas,inferred travel from Basketball-Reference schedule before game vs DAL
+IND,IND_014,GDP,2024-11-04 20:45,2024-11-04 22:57,America/Chicago,America/Chicago,DAL,AWAY,Dallas,,,Basketball-Reference schedule; LOG=2:12; arena=American Airlines Center
+IND,IND_015,TDP,2024-11-05 20:30,2024-11-06 01:00,America/Chicago,America/Indiana/Indianapolis,,,,Dallas,Indianapolis,inferred travel from Basketball-Reference schedule before game vs ORL
+IND,IND_016,GDP,2024-11-06 19:00,2024-11-06 21:20,America/Indiana/Indianapolis,America/Indiana/Indianapolis,ORL,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:20; arena=Gainbridge Fieldhouse
+IND,IND_017,TDP,2024-11-07 22:30,2024-11-08 01:00,America/Indiana/Indianapolis,America/New_York,,,,Indianapolis,Charlotte,inferred travel from Basketball-Reference schedule before game vs CHA
+IND,IND_018,GDP,2024-11-08 19:00,2024-11-08 21:13,America/New_York,America/New_York,CHA,AWAY,Charlotte,,,Basketball-Reference schedule; LOG=2:13; arena=Spectrum Center
+IND,IND_019,TDP,2024-11-09 20:30,2024-11-09 23:00,America/New_York,America/Indiana/Indianapolis,,,,Charlotte,Indianapolis,inferred travel from Basketball-Reference schedule before game vs NYK
+IND,IND_020,GDP,2024-11-10 17:00,2024-11-10 19:22,America/Indiana/Indianapolis,America/Indiana/Indianapolis,NYK,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:22; arena=Gainbridge Fieldhouse
+IND,IND_021,TDP,2024-11-12 22:30,2024-11-13 01:00,America/Indiana/Indianapolis,America/New_York,,,,Indianapolis,Orlando,inferred travel from Basketball-Reference schedule before game vs ORL
+IND,IND_022,GDP,2024-11-13 19:00,2024-11-13 21:10,America/New_York,America/New_York,ORL,AWAY,Orlando,,,Basketball-Reference schedule; LOG=2:10; arena=Kia Center
+IND,IND_023,TDP,2024-11-14 22:30,2024-11-15 01:00,America/New_York,America/Indiana/Indianapolis,,,,Orlando,Indianapolis,inferred travel from Basketball-Reference schedule before game vs MIA
+IND,IND_024,GDP,2024-11-15 19:00,2024-11-15 21:10,America/Indiana/Indianapolis,America/Indiana/Indianapolis,MIA,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:10; arena=Gainbridge Fieldhouse; notes=NBA Cup
+IND,IND_025,GDP,2024-11-17 17:00,2024-11-17 19:15,America/Indiana/Indianapolis,America/Indiana/Indianapolis,MIA,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:15; arena=Gainbridge Fieldhouse
+IND,IND_026,TDP,2024-11-17 23:00,2024-11-18 01:30,America/Indiana/Indianapolis,America/Toronto,,,,Indianapolis,Toronto,inferred travel from Basketball-Reference schedule before game vs TOR
+IND,IND_027,GDP,2024-11-18 19:30,2024-11-18 21:46,America/Toronto,America/Toronto,TOR,AWAY,Toronto,,,Basketball-Reference schedule; LOG=2:16; arena=Scotiabank Arena
+IND,IND_028,TDP,2024-11-19 22:30,2024-11-20 01:00,America/Toronto,America/Chicago,,,,Toronto,Houston,inferred travel from Basketball-Reference schedule before game vs HOU
+IND,IND_029,GDP,2024-11-20 19:00,2024-11-20 21:18,America/Chicago,America/Chicago,HOU,AWAY,Houston,,,Basketball-Reference schedule; LOG=2:18; arena=Toyota Center
+IND,IND_030,TDP,2024-11-21 22:30,2024-11-22 01:00,America/Chicago,America/Chicago,,,,Houston,Milwaukee,inferred travel from Basketball-Reference schedule before game vs MIL
+IND,IND_031,GDP,2024-11-22 19:00,2024-11-22 21:16,America/Chicago,America/Chicago,MIL,AWAY,Milwaukee,,,Basketball-Reference schedule; LOG=2:16; arena=Fiserv Forum; notes=NBA Cup
+IND,IND_032,TDP,2024-11-23 18:30,2024-11-23 23:00,America/Chicago,America/Indiana/Indianapolis,,,,Milwaukee,Indianapolis,inferred travel from Basketball-Reference schedule before game vs WAS
+IND,IND_033,GDP,2024-11-24 17:00,2024-11-24 19:11,America/Indiana/Indianapolis,America/Indiana/Indianapolis,WAS,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:11; arena=Gainbridge Fieldhouse
+IND,IND_034,GDP,2024-11-25 19:00,2024-11-25 21:10,America/Indiana/Indianapolis,America/Indiana/Indianapolis,NOP,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:10; arena=Gainbridge Fieldhouse
+IND,IND_035,GDP,2024-11-27 19:00,2024-11-27 21:15,America/Indiana/Indianapolis,America/Indiana/Indianapolis,POR,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:15; arena=Gainbridge Fieldhouse
+IND,IND_036,GDP,2024-11-29 20:00,2024-11-29 22:11,America/Indiana/Indianapolis,America/Indiana/Indianapolis,DET,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:11; arena=Gainbridge Fieldhouse; notes=NBA Cup
+IND,IND_037,TDP,2024-11-30 18:00,2024-11-30 20:30,America/Indiana/Indianapolis,America/Chicago,,,,Indianapolis,Memphis,inferred travel from Basketball-Reference schedule before game vs MEM
+IND,IND_038,GDP,2024-12-01 14:30,2024-12-01 16:48,America/Chicago,America/Chicago,MEM,AWAY,Memphis,,,Basketball-Reference schedule; LOG=2:18; arena=FedEx Forum
+IND,IND_039,TDP,2024-12-02 21:00,2024-12-03 01:30,America/Chicago,America/Toronto,,,,Memphis,Toronto,inferred travel from Basketball-Reference schedule before game vs TOR
+IND,IND_040,GDP,2024-12-03 19:30,2024-12-03 21:47,America/Toronto,America/Toronto,TOR,AWAY,Toronto,,,Basketball-Reference schedule; LOG=2:17; arena=Scotiabank Arena; notes=NBA Cup
+IND,IND_041,TDP,2024-12-03 23:47,2024-12-04 02:17,America/Toronto,America/New_York,,,,Toronto,Brooklyn,inferred travel from Basketball-Reference schedule before game vs BKN
+IND,IND_042,GDP,2024-12-04 19:30,2024-12-04 21:46,America/New_York,America/New_York,BKN,AWAY,Brooklyn,,,Basketball-Reference schedule; LOG=2:16; arena=Barclays Center
+IND,IND_043,TDP,2024-12-05 22:30,2024-12-06 01:00,America/New_York,America/Chicago,,,,Brooklyn,Chicago,inferred travel from Basketball-Reference schedule before game vs CHI
+IND,IND_044,GDP,2024-12-06 19:00,2024-12-06 21:00,America/Chicago,America/Chicago,CHI,AWAY,Chicago,,,Basketball-Reference schedule; LOG=2:00; arena=United Center
+IND,IND_045,TDP,2024-12-07 18:30,2024-12-07 23:00,America/Chicago,America/Indiana/Indianapolis,,,,Chicago,Indianapolis,inferred travel from Basketball-Reference schedule before game vs CHA
+IND,IND_046,GDP,2024-12-08 17:00,2024-12-08 19:22,America/Indiana/Indianapolis,America/Indiana/Indianapolis,CHA,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:22; arena=Gainbridge Fieldhouse
+IND,IND_047,TDP,2024-12-12 22:30,2024-12-13 01:00,America/Indiana/Indianapolis,America/New_York,,,,Indianapolis,Philadelphia,inferred travel from Basketball-Reference schedule before game vs PHI
+IND,IND_048,GDP,2024-12-13 19:00,2024-12-13 21:17,America/New_York,America/New_York,PHI,AWAY,Philadelphia,,,Basketball-Reference schedule; LOG=2:17; arena=Wells Fargo Center
+IND,IND_049,TDP,2024-12-14 20:30,2024-12-14 23:00,America/New_York,America/Indiana/Indianapolis,,,,Philadelphia,Indianapolis,inferred travel from Basketball-Reference schedule before game vs NOP
+IND,IND_050,GDP,2024-12-15 17:00,2024-12-15 19:08,America/Indiana/Indianapolis,America/Indiana/Indianapolis,NOP,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:08; arena=Gainbridge Fieldhouse
+IND,IND_051,TDP,2024-12-18 22:30,2024-12-19 01:00,America/Indiana/Indianapolis,America/Phoenix,,,,Indianapolis,Phoenix,inferred travel from Basketball-Reference schedule before game vs PHX
+IND,IND_052,GDP,2024-12-19 19:00,2024-12-19 21:17,America/Phoenix,America/Phoenix,PHX,AWAY,Phoenix,,,Basketball-Reference schedule; LOG=2:17; arena=Footprint Center
+IND,IND_053,TDP,2024-12-21 18:30,2024-12-21 21:00,America/Phoenix,America/Los_Angeles,,,,Phoenix,Sacramento,inferred travel from Basketball-Reference schedule before game vs SAC
+IND,IND_054,GDP,2024-12-22 15:00,2024-12-22 17:00,America/Los_Angeles,America/Los_Angeles,SAC,AWAY,Sacramento,,,Basketball-Reference schedule; LOG=2:00; arena=Golden 1 Center
+IND,IND_055,TDP,2024-12-22 22:30,2024-12-23 01:00,America/Los_Angeles,America/Los_Angeles,,,,Sacramento,San Francisco,inferred travel from Basketball-Reference schedule before game vs GSW
+IND,IND_056,GDP,2024-12-23 19:00,2024-12-23 21:13,America/Los_Angeles,America/Los_Angeles,GSW,AWAY,San Francisco,,,Basketball-Reference schedule; LOG=2:13; arena=Chase Center
+IND,IND_057,TDP,2024-12-25 16:30,2024-12-26 01:00,America/Los_Angeles,America/Indiana/Indianapolis,,,,San Francisco,Indianapolis,inferred travel from Basketball-Reference schedule before game vs OKC
+IND,IND_058,GDP,2024-12-26 19:00,2024-12-26 21:11,America/Indiana/Indianapolis,America/Indiana/Indianapolis,OKC,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:11; arena=Gainbridge Fieldhouse
+IND,IND_059,TDP,2024-12-26 23:11,2024-12-27 01:41,America/Indiana/Indianapolis,America/New_York,,,,Indianapolis,Boston,inferred travel from Basketball-Reference schedule before game vs BOS
+IND,IND_060,GDP,2024-12-27 19:30,2024-12-27 21:38,America/New_York,America/New_York,BOS,AWAY,Boston,,,Basketball-Reference schedule; LOG=2:08; arena=TD Garden
+IND,IND_061,GDP,2024-12-29 18:00,2024-12-29 20:13,America/New_York,America/New_York,BOS,AWAY,Boston,,,Basketball-Reference schedule; LOG=2:13; arena=TD Garden
+IND,IND_062,TDP,2024-12-30 18:30,2024-12-30 21:00,America/New_York,America/Indiana/Indianapolis,,,,Boston,Indianapolis,inferred travel from Basketball-Reference schedule before game vs MIL
+IND,IND_063,GDP,2024-12-31 15:00,2024-12-31 17:24,America/Indiana/Indianapolis,America/Indiana/Indianapolis,MIL,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:24; arena=Gainbridge Fieldhouse
+IND,IND_064,TDP,2025-01-01 23:00,2025-01-02 01:30,America/Indiana/Indianapolis,America/New_York,,,,Indianapolis,Miami,inferred travel from Basketball-Reference schedule before game vs MIA
+IND,IND_065,GDP,2025-01-02 19:30,2025-01-02 21:35,America/New_York,America/New_York,MIA,AWAY,Miami,,,Basketball-Reference schedule; LOG=2:05; arena=Kaseya Center
+IND,IND_066,TDP,2025-01-03 22:30,2025-01-04 01:00,America/New_York,America/Indiana/Indianapolis,,,,Miami,Indianapolis,inferred travel from Basketball-Reference schedule before game vs PHX
+IND,IND_067,GDP,2025-01-04 19:00,2025-01-04 21:07,America/Indiana/Indianapolis,America/Indiana/Indianapolis,PHX,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:07; arena=Gainbridge Fieldhouse
+IND,IND_068,TDP,2025-01-05 23:00,2025-01-06 01:30,America/Indiana/Indianapolis,America/New_York,,,,Indianapolis,Brooklyn,inferred travel from Basketball-Reference schedule before game vs BKN
+IND,IND_069,GDP,2025-01-06 19:30,2025-01-06 21:42,America/New_York,America/New_York,BKN,AWAY,Brooklyn,,,Basketball-Reference schedule; LOG=2:12; arena=Barclays Center
+IND,IND_070,TDP,2025-01-07 22:30,2025-01-08 01:00,America/New_York,America/Indiana/Indianapolis,,,,Brooklyn,Indianapolis,inferred travel from Basketball-Reference schedule before game vs CHI
+IND,IND_071,GDP,2025-01-08 19:00,2025-01-08 21:15,America/Indiana/Indianapolis,America/Indiana/Indianapolis,CHI,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:15; arena=Gainbridge Fieldhouse
+IND,IND_072,GDP,2025-01-10 19:00,2025-01-10 21:03,America/Indiana/Indianapolis,America/Indiana/Indianapolis,GSW,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:03; arena=Gainbridge Fieldhouse
+IND,IND_073,TDP,2025-01-11 21:30,2025-01-12 00:00,America/Indiana/Indianapolis,America/New_York,,,,Indianapolis,Cleveland,inferred travel from Basketball-Reference schedule before game vs CLE
+IND,IND_074,GDP,2025-01-12 18:00,2025-01-12 20:08,America/New_York,America/New_York,CLE,AWAY,Cleveland,,,Basketball-Reference schedule; LOG=2:08; arena=Rocket Arena
+IND,IND_075,TDP,2025-01-13 22:30,2025-01-14 01:00,America/New_York,America/Indiana/Indianapolis,,,,Cleveland,Indianapolis,inferred travel from Basketball-Reference schedule before game vs CLE
+IND,IND_076,GDP,2025-01-14 19:00,2025-01-14 21:26,America/Indiana/Indianapolis,America/Indiana/Indianapolis,CLE,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:26; arena=Gainbridge Fieldhouse
+IND,IND_077,TDP,2025-01-15 22:30,2025-01-16 01:00,America/Indiana/Indianapolis,America/New_York,,,,Indianapolis,Detroit,inferred travel from Basketball-Reference schedule before game vs DET
+IND,IND_078,GDP,2025-01-16 19:00,2025-01-16 21:16,America/New_York,America/New_York,DET,AWAY,Detroit,,,Basketball-Reference schedule; LOG=2:16; arena=Little Caesars Arena
+IND,IND_079,TDP,2025-01-17 22:30,2025-01-18 01:00,America/New_York,America/Indiana/Indianapolis,,,,Detroit,Indianapolis,inferred travel from Basketball-Reference schedule before game vs PHI
+IND,IND_080,GDP,2025-01-18 19:00,2025-01-18 21:20,America/Indiana/Indianapolis,America/Indiana/Indianapolis,PHI,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:20; arena=Gainbridge Fieldhouse
+IND,IND_081,GDP,2025-01-23 14:00,2025-01-23 16:02,America/Indiana/Indianapolis,America/Indiana/Indianapolis,SAS,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:02; arena=AccorHotels Arena
+IND,IND_082,TDP,2025-01-24 14:30,2025-01-24 17:00,America/Indiana/Indianapolis,America/Chicago,,,,Indianapolis,San Antonio,inferred travel from Basketball-Reference schedule before game vs SAS
+IND,IND_083,GDP,2025-01-25 11:00,2025-01-25 13:22,America/Chicago,America/Chicago,SAS,AWAY,San Antonio,,,Basketball-Reference schedule; LOG=2:22; arena=AccorHotels Arena
+IND,IND_084,TDP,2025-01-28 20:30,2025-01-29 01:00,America/Chicago,America/Indiana/Indianapolis,,,,San Antonio,Indianapolis,inferred travel from Basketball-Reference schedule before game vs DET
+IND,IND_085,GDP,2025-01-29 19:00,2025-01-29 21:23,America/Indiana/Indianapolis,America/Indiana/Indianapolis,DET,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:23; arena=Gainbridge Fieldhouse
+IND,IND_086,GDP,2025-02-01 17:00,2025-02-01 19:28,America/Indiana/Indianapolis,America/Indiana/Indianapolis,ATL,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:28; arena=Gainbridge Fieldhouse
+IND,IND_087,TDP,2025-02-02 22:30,2025-02-03 01:00,America/Indiana/Indianapolis,America/Denver,,,,Indianapolis,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs UTA
+IND,IND_088,GDP,2025-02-03 19:00,2025-02-03 21:23,America/Denver,America/Denver,UTA,AWAY,Salt Lake City,,,Basketball-Reference schedule; LOG=2:23; arena=Delta Center
+IND,IND_089,TDP,2025-02-03 23:23,2025-02-04 01:53,America/Denver,America/Los_Angeles,,,,Salt Lake City,Portland,inferred travel from Basketball-Reference schedule before game vs POR
+IND,IND_090,GDP,2025-02-04 19:00,2025-02-04 21:10,America/Los_Angeles,America/Los_Angeles,POR,AWAY,Portland,,,Basketball-Reference schedule; LOG=2:10; arena=Moda Center
+IND,IND_091,TDP,2025-02-05 23:00,2025-02-06 01:30,America/Los_Angeles,America/Los_Angeles,,,,Portland,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAC
+IND,IND_092,GDP,2025-02-06 19:30,2025-02-06 21:44,America/Los_Angeles,America/Los_Angeles,LAC,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:14; arena=Intuit Dome
+IND,IND_093,GDP,2025-02-08 13:00,2025-02-08 15:37,America/Los_Angeles,America/Los_Angeles,LAL,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:37; arena=Crypto.com Arena
+IND,IND_094,TDP,2025-02-10 17:00,2025-02-11 01:30,America/Los_Angeles,America/Indiana/Indianapolis,,,,Los Angeles,Indianapolis,inferred travel from Basketball-Reference schedule before game vs NYK
+IND,IND_095,GDP,2025-02-11 19:30,2025-02-11 21:56,America/Indiana/Indianapolis,America/Indiana/Indianapolis,NYK,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:26; arena=Gainbridge Fieldhouse
+IND,IND_096,TDP,2025-02-11 23:56,2025-02-12 02:26,America/Indiana/Indianapolis,America/New_York,,,,Indianapolis,Washington,inferred travel from Basketball-Reference schedule before game vs WAS
+IND,IND_097,GDP,2025-02-12 19:00,2025-02-12 21:35,America/New_York,America/New_York,WAS,AWAY,Washington,,,Basketball-Reference schedule; LOG=2:35; arena=Capital One Arena; notes=OT
+IND,IND_098,TDP,2025-02-19 22:30,2025-02-20 01:00,America/New_York,America/Indiana/Indianapolis,,,,Washington,Indianapolis,inferred travel from Basketball-Reference schedule before game vs MEM
+IND,IND_099,GDP,2025-02-20 19:00,2025-02-20 21:13,America/Indiana/Indianapolis,America/Indiana/Indianapolis,MEM,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:13; arena=Gainbridge Fieldhouse
+IND,IND_100,GDP,2025-02-23 17:00,2025-02-23 19:19,America/Indiana/Indianapolis,America/Indiana/Indianapolis,LAC,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:19; arena=Gainbridge Fieldhouse
+IND,IND_101,GDP,2025-02-24 19:00,2025-02-24 21:09,America/Indiana/Indianapolis,America/Indiana/Indianapolis,DEN,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:09; arena=Gainbridge Fieldhouse
+IND,IND_102,GDP,2025-02-26 19:00,2025-02-26 21:05,America/Indiana/Indianapolis,America/Indiana/Indianapolis,TOR,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:05; arena=Gainbridge Fieldhouse
+IND,IND_103,TDP,2025-02-27 23:30,2025-02-28 02:00,America/Indiana/Indianapolis,America/New_York,,,,Indianapolis,Miami,inferred travel from Basketball-Reference schedule before game vs MIA
+IND,IND_104,GDP,2025-02-28 20:00,2025-02-28 22:07,America/New_York,America/New_York,MIA,AWAY,Miami,,,Basketball-Reference schedule; LOG=2:07; arena=Kaseya Center
+IND,IND_105,TDP,2025-03-01 20:30,2025-03-01 23:00,America/New_York,America/Indiana/Indianapolis,,,,Miami,Indianapolis,inferred travel from Basketball-Reference schedule before game vs CHI
+IND,IND_106,GDP,2025-03-02 17:00,2025-03-02 19:05,America/Indiana/Indianapolis,America/Indiana/Indianapolis,CHI,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:05; arena=Gainbridge Fieldhouse
+IND,IND_107,GDP,2025-03-04 19:00,2025-03-04 21:09,America/Indiana/Indianapolis,America/Indiana/Indianapolis,HOU,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:09; arena=Gainbridge Fieldhouse
+IND,IND_108,TDP,2025-03-05 23:00,2025-03-06 01:30,America/Indiana/Indianapolis,America/New_York,,,,Indianapolis,Atlanta,inferred travel from Basketball-Reference schedule before game vs ATL
+IND,IND_109,GDP,2025-03-06 19:30,2025-03-06 21:44,America/New_York,America/New_York,ATL,AWAY,Atlanta,,,Basketball-Reference schedule; LOG=2:14; arena=State Farm Arena
+IND,IND_110,GDP,2025-03-08 19:30,2025-03-08 22:02,America/New_York,America/New_York,ATL,AWAY,Atlanta,,,Basketball-Reference schedule; LOG=2:32; arena=State Farm Arena
+IND,IND_111,TDP,2025-03-09 22:30,2025-03-10 01:00,America/New_York,America/Chicago,,,,Atlanta,Chicago,inferred travel from Basketball-Reference schedule before game vs CHI
+IND,IND_112,GDP,2025-03-10 19:00,2025-03-10 21:09,America/Chicago,America/Chicago,CHI,AWAY,Chicago,,,Basketball-Reference schedule; LOG=2:09; arena=United Center
+IND,IND_113,TDP,2025-03-10 23:09,2025-03-11 03:39,America/Chicago,America/Indiana/Indianapolis,,,,Chicago,Indianapolis,inferred travel from Basketball-Reference schedule before game vs MIL
+IND,IND_114,GDP,2025-03-11 19:30,2025-03-11 22:00,America/Indiana/Indianapolis,America/Indiana/Indianapolis,MIL,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:30; arena=Gainbridge Fieldhouse
+IND,IND_115,TDP,2025-03-13 22:30,2025-03-14 01:00,America/Indiana/Indianapolis,America/New_York,,,,Indianapolis,Philadelphia,inferred travel from Basketball-Reference schedule before game vs PHI
+IND,IND_116,GDP,2025-03-14 19:00,2025-03-14 21:10,America/New_York,America/New_York,PHI,AWAY,Philadelphia,,,Basketball-Reference schedule; LOG=2:10; arena=Wells Fargo Center
+IND,IND_117,TDP,2025-03-14 23:10,2025-03-15 01:40,America/New_York,America/Chicago,,,,Philadelphia,Milwaukee,inferred travel from Basketball-Reference schedule before game vs MIL
+IND,IND_118,GDP,2025-03-15 19:00,2025-03-15 21:19,America/Chicago,America/Chicago,MIL,AWAY,Milwaukee,,,Basketball-Reference schedule; LOG=2:19; arena=Fiserv Forum
+IND,IND_119,TDP,2025-03-16 22:30,2025-03-17 01:00,America/Chicago,America/Chicago,,,,Milwaukee,Minneapolis,inferred travel from Basketball-Reference schedule before game vs MIN
+IND,IND_120,GDP,2025-03-17 19:00,2025-03-17 21:48,America/Chicago,America/Chicago,MIN,AWAY,Minneapolis,,,Basketball-Reference schedule; LOG=2:48; arena=Target Center; notes=OT
+IND,IND_121,TDP,2025-03-18 20:30,2025-03-19 01:00,America/Chicago,America/Indiana/Indianapolis,,,,Minneapolis,Indianapolis,inferred travel from Basketball-Reference schedule before game vs DAL
+IND,IND_122,GDP,2025-03-19 19:00,2025-03-19 21:30,America/Indiana/Indianapolis,America/Indiana/Indianapolis,DAL,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:30; arena=Gainbridge Fieldhouse
+IND,IND_123,GDP,2025-03-20 19:00,2025-03-20 21:37,America/Indiana/Indianapolis,America/Indiana/Indianapolis,BKN,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:37; arena=Gainbridge Fieldhouse; notes=OT
+IND,IND_124,GDP,2025-03-22 17:00,2025-03-22 19:23,America/Indiana/Indianapolis,America/Indiana/Indianapolis,BKN,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:23; arena=Gainbridge Fieldhouse
+IND,IND_125,GDP,2025-03-24 19:00,2025-03-24 21:07,America/Indiana/Indianapolis,America/Indiana/Indianapolis,MIN,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:07; arena=Gainbridge Fieldhouse
+IND,IND_126,GDP,2025-03-26 19:30,2025-03-26 21:48,America/Indiana/Indianapolis,America/Indiana/Indianapolis,LAL,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:18; arena=Gainbridge Fieldhouse
+IND,IND_127,TDP,2025-03-26 23:48,2025-03-27 02:18,America/Indiana/Indianapolis,America/New_York,,,,Indianapolis,Washington,inferred travel from Basketball-Reference schedule before game vs WAS
+IND,IND_128,GDP,2025-03-27 19:00,2025-03-27 21:05,America/New_York,America/New_York,WAS,AWAY,Washington,,,Basketball-Reference schedule; LOG=2:05; arena=Capital One Arena
+IND,IND_129,TDP,2025-03-28 22:30,2025-03-29 01:00,America/New_York,America/Chicago,,,,Washington,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs OKC
+IND,IND_130,GDP,2025-03-29 19:00,2025-03-29 21:08,America/Chicago,America/Chicago,OKC,AWAY,Oklahoma City,,,Basketball-Reference schedule; LOG=2:08; arena=Paycom Center
+IND,IND_131,TDP,2025-03-30 20:30,2025-03-31 01:00,America/Chicago,America/Indiana/Indianapolis,,,,Oklahoma City,Indianapolis,inferred travel from Basketball-Reference schedule before game vs SAC
+IND,IND_132,GDP,2025-03-31 19:00,2025-03-31 21:07,America/Indiana/Indianapolis,America/Indiana/Indianapolis,SAC,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:07; arena=Gainbridge Fieldhouse
+IND,IND_133,GDP,2025-04-02 19:00,2025-04-02 21:04,America/Indiana/Indianapolis,America/Indiana/Indianapolis,CHA,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:04; arena=Gainbridge Fieldhouse
+IND,IND_134,GDP,2025-04-04 19:00,2025-04-04 21:13,America/Indiana/Indianapolis,America/Indiana/Indianapolis,UTA,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:13; arena=Gainbridge Fieldhouse
+IND,IND_135,TDP,2025-04-05 21:30,2025-04-06 00:00,America/Indiana/Indianapolis,America/Denver,,,,Indianapolis,Denver,inferred travel from Basketball-Reference schedule before game vs DEN
+IND,IND_136,GDP,2025-04-06 18:00,2025-04-06 20:16,America/Denver,America/Denver,DEN,AWAY,Denver,,,Basketball-Reference schedule; LOG=2:16; arena=Ball Arena
+IND,IND_137,TDP,2025-04-07 18:30,2025-04-08 01:00,America/Denver,America/Indiana/Indianapolis,,,,Denver,Indianapolis,inferred travel from Basketball-Reference schedule before game vs WAS
+IND,IND_138,GDP,2025-04-08 19:00,2025-04-08 21:07,America/Indiana/Indianapolis,America/Indiana/Indianapolis,WAS,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:07; arena=Gainbridge Fieldhouse
+IND,IND_139,GDP,2025-04-10 19:00,2025-04-10 21:21,America/Indiana/Indianapolis,America/Indiana/Indianapolis,CLE,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:21; arena=Gainbridge Fieldhouse
+IND,IND_140,GDP,2025-04-11 19:00,2025-04-11 21:19,America/Indiana/Indianapolis,America/Indiana/Indianapolis,ORL,HOME,Indianapolis,,,Basketball-Reference schedule; LOG=2:19; arena=Gainbridge Fieldhouse
+IND,IND_141,TDP,2025-04-12 16:30,2025-04-12 19:00,America/Indiana/Indianapolis,America/New_York,,,,Indianapolis,Cleveland,inferred travel from Basketball-Reference schedule before game vs CLE
+IND,IND_142,GDP,2025-04-13 13:00,2025-04-13 15:48,America/New_York,America/New_York,CLE,AWAY,Cleveland,,,Basketball-Reference schedule; LOG=2:48; arena=Rocket Arena; notes=2OT

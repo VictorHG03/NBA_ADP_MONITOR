@@ -1,0 +1,139 @@
+team,period_id,period_type,start_datetime,end_datetime,start_timezone,end_timezone,opponent,home_away,host_city,origin_city,destination_city,notes
+DET,DET_001,GDP,2024-10-23 19:00,2024-10-23 21:23,America/New_York,America/New_York,IND,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:23; arena=Little Caesars Arena
+DET,DET_002,TDP,2024-10-24 23:00,2024-10-25 01:30,America/New_York,America/New_York,,,,Detroit,Cleveland,inferred travel from Basketball-Reference schedule before game vs CLE
+DET,DET_003,GDP,2024-10-25 19:30,2024-10-25 21:40,America/New_York,America/New_York,CLE,AWAY,Cleveland,,,Basketball-Reference schedule; LOG=2:10; arena=Rocket Arena
+DET,DET_004,TDP,2024-10-25 23:40,2024-10-26 02:10,America/New_York,America/New_York,,,,Cleveland,Detroit,inferred travel from Basketball-Reference schedule before game vs BOS
+DET,DET_005,GDP,2024-10-26 19:00,2024-10-26 21:18,America/New_York,America/New_York,BOS,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:18; arena=Little Caesars Arena
+DET,DET_006,TDP,2024-10-27 23:00,2024-10-28 01:30,America/New_York,America/New_York,,,,Detroit,Miami,inferred travel from Basketball-Reference schedule before game vs MIA
+DET,DET_007,GDP,2024-10-28 19:30,2024-10-28 21:48,America/New_York,America/New_York,MIA,AWAY,Miami,,,Basketball-Reference schedule; LOG=2:18; arena=Kaseya Center
+DET,DET_008,TDP,2024-10-29 22:30,2024-10-30 01:00,America/New_York,America/New_York,,,,Miami,Philadelphia,inferred travel from Basketball-Reference schedule before game vs PHI
+DET,DET_009,GDP,2024-10-30 19:00,2024-10-30 21:15,America/New_York,America/New_York,PHI,AWAY,Philadelphia,,,Basketball-Reference schedule; LOG=2:15; arena=Wells Fargo Center
+DET,DET_010,TDP,2024-10-31 22:30,2024-11-01 01:00,America/New_York,America/New_York,,,,Philadelphia,Detroit,inferred travel from Basketball-Reference schedule before game vs NYK
+DET,DET_011,GDP,2024-11-01 19:00,2024-11-01 20:55,America/New_York,America/New_York,NYK,HOME,Detroit,,,Basketball-Reference schedule; LOG=1:55; arena=Little Caesars Arena
+DET,DET_012,TDP,2024-11-02 20:00,2024-11-02 22:30,America/New_York,America/New_York,,,,Detroit,Brooklyn,inferred travel from Basketball-Reference schedule before game vs BKN
+DET,DET_013,GDP,2024-11-03 15:30,2024-11-03 17:52,America/New_York,America/New_York,BKN,AWAY,Brooklyn,,,Basketball-Reference schedule; LOG=2:22; arena=Barclays Center
+DET,DET_014,TDP,2024-11-03 23:00,2024-11-04 01:30,America/New_York,America/New_York,,,,Brooklyn,Detroit,inferred travel from Basketball-Reference schedule before game vs LAL
+DET,DET_015,GDP,2024-11-04 19:30,2024-11-04 21:45,America/New_York,America/New_York,LAL,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:15; arena=Little Caesars Arena
+DET,DET_016,TDP,2024-11-05 22:30,2024-11-06 01:00,America/New_York,America/New_York,,,,Detroit,Charlotte,inferred travel from Basketball-Reference schedule before game vs CHA
+DET,DET_017,GDP,2024-11-06 19:00,2024-11-06 21:11,America/New_York,America/New_York,CHA,AWAY,Charlotte,,,Basketball-Reference schedule; LOG=2:11; arena=Spectrum Center
+DET,DET_018,TDP,2024-11-07 22:30,2024-11-08 01:00,America/New_York,America/New_York,,,,Charlotte,Detroit,inferred travel from Basketball-Reference schedule before game vs ATL
+DET,DET_019,GDP,2024-11-08 19:00,2024-11-08 21:19,America/New_York,America/New_York,ATL,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:19; arena=Little Caesars Arena
+DET,DET_020,GDP,2024-11-10 15:00,2024-11-10 17:21,America/New_York,America/New_York,HOU,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:21; arena=Little Caesars Arena
+DET,DET_021,GDP,2024-11-12 19:00,2024-11-12 21:36,America/New_York,America/New_York,MIA,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:36; arena=Little Caesars Arena; notes=NBA Cup; OT
+DET,DET_022,TDP,2024-11-12 23:36,2024-11-13 02:06,America/New_York,America/Chicago,,,,Detroit,Milwaukee,inferred travel from Basketball-Reference schedule before game vs MIL
+DET,DET_023,GDP,2024-11-13 19:00,2024-11-13 21:43,America/Chicago,America/Chicago,MIL,AWAY,Milwaukee,,,Basketball-Reference schedule; LOG=2:43; arena=Fiserv Forum; notes=OT
+DET,DET_024,TDP,2024-11-14 20:30,2024-11-15 01:00,America/Chicago,America/Toronto,,,,Milwaukee,Toronto,inferred travel from Basketball-Reference schedule before game vs TOR
+DET,DET_025,GDP,2024-11-15 19:00,2024-11-15 21:20,America/Toronto,America/Toronto,TOR,AWAY,Toronto,,,Basketball-Reference schedule; LOG=2:20; arena=Scotiabank Arena; notes=NBA Cup
+DET,DET_026,TDP,2024-11-16 21:30,2024-11-17 00:00,America/Toronto,America/New_York,,,,Toronto,Washington,inferred travel from Basketball-Reference schedule before game vs WAS
+DET,DET_027,GDP,2024-11-17 18:00,2024-11-17 20:08,America/New_York,America/New_York,WAS,AWAY,Washington,,,Basketball-Reference schedule; LOG=2:08; arena=Capital One Arena
+DET,DET_028,TDP,2024-11-17 22:30,2024-11-18 01:00,America/New_York,America/New_York,,,,Washington,Detroit,inferred travel from Basketball-Reference schedule before game vs CHI
+DET,DET_029,GDP,2024-11-18 19:00,2024-11-18 21:09,America/New_York,America/New_York,CHI,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:09; arena=Little Caesars Arena
+DET,DET_030,TDP,2024-11-20 22:30,2024-11-21 01:00,America/New_York,America/New_York,,,,Detroit,Charlotte,inferred travel from Basketball-Reference schedule before game vs CHA
+DET,DET_031,GDP,2024-11-21 19:00,2024-11-21 21:39,America/New_York,America/New_York,CHA,AWAY,Charlotte,,,Basketball-Reference schedule; LOG=2:39; arena=Spectrum Center; notes=OT
+DET,DET_032,TDP,2024-11-22 22:30,2024-11-23 01:00,America/New_York,America/New_York,,,,Charlotte,Orlando,inferred travel from Basketball-Reference schedule before game vs ORL
+DET,DET_033,GDP,2024-11-23 19:00,2024-11-23 21:13,America/New_York,America/New_York,ORL,AWAY,Orlando,,,Basketball-Reference schedule; LOG=2:13; arena=Kia Center
+DET,DET_034,TDP,2024-11-24 22:30,2024-11-25 01:00,America/New_York,America/New_York,,,,Orlando,Detroit,inferred travel from Basketball-Reference schedule before game vs TOR
+DET,DET_035,GDP,2024-11-25 19:00,2024-11-25 21:24,America/New_York,America/New_York,TOR,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:24; arena=Little Caesars Arena
+DET,DET_036,TDP,2024-11-26 22:30,2024-11-27 01:00,America/New_York,America/Chicago,,,,Detroit,Memphis,inferred travel from Basketball-Reference schedule before game vs MEM
+DET,DET_037,GDP,2024-11-27 19:00,2024-11-27 21:11,America/Chicago,America/Chicago,MEM,AWAY,Memphis,,,Basketball-Reference schedule; LOG=2:11; arena=FedEx Forum
+DET,DET_038,TDP,2024-11-28 21:30,2024-11-29 02:00,America/Chicago,America/Indiana/Indianapolis,,,,Memphis,Indianapolis,inferred travel from Basketball-Reference schedule before game vs IND
+DET,DET_039,GDP,2024-11-29 20:00,2024-11-29 22:11,America/Indiana/Indianapolis,America/Indiana/Indianapolis,IND,AWAY,Indianapolis,,,Basketball-Reference schedule; LOG=2:11; arena=Gainbridge Fieldhouse; notes=NBA Cup
+DET,DET_040,TDP,2024-11-30 00:11,2024-11-30 02:41,America/Indiana/Indianapolis,America/New_York,,,,Indianapolis,Detroit,inferred travel from Basketball-Reference schedule before game vs PHI
+DET,DET_041,GDP,2024-11-30 19:00,2024-11-30 21:12,America/New_York,America/New_York,PHI,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:12; arena=Little Caesars Arena
+DET,DET_042,GDP,2024-12-03 19:00,2024-12-03 21:10,America/New_York,America/New_York,MIL,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:10; arena=Little Caesars Arena; notes=NBA Cup
+DET,DET_043,TDP,2024-12-03 23:10,2024-12-04 01:40,America/New_York,America/New_York,,,,Detroit,Boston,inferred travel from Basketball-Reference schedule before game vs BOS
+DET,DET_044,GDP,2024-12-04 19:30,2024-12-04 21:42,America/New_York,America/New_York,BOS,AWAY,Boston,,,Basketball-Reference schedule; LOG=2:12; arena=TD Garden
+DET,DET_045,TDP,2024-12-06 23:00,2024-12-07 01:30,America/New_York,America/New_York,,,,Boston,New York,inferred travel from Basketball-Reference schedule before game vs NYK
+DET,DET_046,GDP,2024-12-07 19:30,2024-12-07 21:45,America/New_York,America/New_York,NYK,AWAY,New York,,,Basketball-Reference schedule; LOG=2:15; arena=Madison Square Garden (IV)
+DET,DET_047,TDP,2024-12-11 23:00,2024-12-12 01:30,America/New_York,America/New_York,,,,New York,Boston,inferred travel from Basketball-Reference schedule before game vs BOS
+DET,DET_048,GDP,2024-12-12 19:30,2024-12-12 21:27,America/New_York,America/New_York,BOS,AWAY,Boston,,,Basketball-Reference schedule; LOG=1:57; arena=TD Garden
+DET,DET_049,TDP,2024-12-15 22:30,2024-12-16 01:00,America/New_York,America/New_York,,,,Boston,Detroit,inferred travel from Basketball-Reference schedule before game vs MIA
+DET,DET_050,GDP,2024-12-16 19:00,2024-12-16 21:35,America/New_York,America/New_York,MIA,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:35; arena=Little Caesars Arena; notes=OT
+DET,DET_051,GDP,2024-12-19 19:00,2024-12-19 21:32,America/New_York,America/New_York,UTA,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:32; arena=Little Caesars Arena
+DET,DET_052,TDP,2024-12-20 22:30,2024-12-21 01:00,America/New_York,America/Phoenix,,,,Detroit,Phoenix,inferred travel from Basketball-Reference schedule before game vs PHX
+DET,DET_053,GDP,2024-12-21 19:00,2024-12-21 21:22,America/Phoenix,America/Phoenix,PHX,AWAY,Phoenix,,,Basketball-Reference schedule; LOG=2:22; arena=Footprint Center
+DET,DET_054,TDP,2024-12-22 23:00,2024-12-23 01:30,America/Phoenix,America/Los_Angeles,,,,Phoenix,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAL
+DET,DET_055,GDP,2024-12-23 19:30,2024-12-23 21:41,America/Los_Angeles,America/Los_Angeles,LAL,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:11; arena=Crypto.com Arena
+DET,DET_056,TDP,2024-12-25 22:30,2024-12-26 01:00,America/Los_Angeles,America/Los_Angeles,,,,Los Angeles,Sacramento,inferred travel from Basketball-Reference schedule before game vs SAC
+DET,DET_057,GDP,2024-12-26 19:00,2024-12-26 21:22,America/Los_Angeles,America/Los_Angeles,SAC,AWAY,Sacramento,,,Basketball-Reference schedule; LOG=2:22; arena=Golden 1 Center
+DET,DET_058,TDP,2024-12-27 20:30,2024-12-28 01:00,America/Los_Angeles,America/Denver,,,,Sacramento,Denver,inferred travel from Basketball-Reference schedule before game vs DEN
+DET,DET_059,GDP,2024-12-28 19:00,2024-12-28 21:19,America/Denver,America/Denver,DEN,AWAY,Denver,,,Basketball-Reference schedule; LOG=2:19; arena=Ball Arena
+DET,DET_060,TDP,2024-12-31 18:30,2025-01-01 01:00,America/Denver,America/New_York,,,,Denver,Detroit,inferred travel from Basketball-Reference schedule before game vs ORL
+DET,DET_061,GDP,2025-01-01 19:00,2025-01-01 21:17,America/New_York,America/New_York,ORL,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:17; arena=Little Caesars Arena
+DET,DET_062,GDP,2025-01-03 19:00,2025-01-03 21:22,America/New_York,America/New_York,CHA,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:22; arena=Little Caesars Arena
+DET,DET_063,GDP,2025-01-04 19:00,2025-01-04 21:14,America/New_York,America/New_York,MIN,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:14; arena=Little Caesars Arena
+DET,DET_064,GDP,2025-01-06 19:00,2025-01-06 21:09,America/New_York,America/New_York,POR,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:09; arena=Little Caesars Arena
+DET,DET_065,TDP,2025-01-07 23:00,2025-01-08 01:30,America/New_York,America/New_York,,,,Detroit,Brooklyn,inferred travel from Basketball-Reference schedule before game vs BKN
+DET,DET_066,GDP,2025-01-08 19:30,2025-01-08 21:37,America/New_York,America/New_York,BKN,AWAY,Brooklyn,,,Basketball-Reference schedule; LOG=2:07; arena=Barclays Center
+DET,DET_067,TDP,2025-01-08 23:37,2025-01-09 02:07,America/New_York,America/New_York,,,,Brooklyn,Detroit,inferred travel from Basketball-Reference schedule before game vs GSW
+DET,DET_068,GDP,2025-01-09 19:00,2025-01-09 21:25,America/New_York,America/New_York,GSW,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:25; arena=Little Caesars Arena
+DET,DET_069,GDP,2025-01-11 19:00,2025-01-11 21:15,America/New_York,America/New_York,TOR,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:15; arena=Little Caesars Arena
+DET,DET_070,TDP,2025-01-12 23:00,2025-01-13 01:30,America/New_York,America/New_York,,,,Detroit,New York,inferred travel from Basketball-Reference schedule before game vs NYK
+DET,DET_071,GDP,2025-01-13 19:30,2025-01-13 21:47,America/New_York,America/New_York,NYK,AWAY,New York,,,Basketball-Reference schedule; LOG=2:17; arena=Madison Square Garden (IV)
+DET,DET_072,TDP,2025-01-15 22:30,2025-01-16 01:00,America/New_York,America/New_York,,,,New York,Detroit,inferred travel from Basketball-Reference schedule before game vs IND
+DET,DET_073,GDP,2025-01-16 19:00,2025-01-16 21:16,America/New_York,America/New_York,IND,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:16; arena=Little Caesars Arena
+DET,DET_074,GDP,2025-01-18 16:00,2025-01-18 18:27,America/New_York,America/New_York,PHX,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:27; arena=Little Caesars Arena
+DET,DET_075,TDP,2025-01-19 16:30,2025-01-19 19:00,America/New_York,America/Chicago,,,,Detroit,Houston,inferred travel from Basketball-Reference schedule before game vs HOU
+DET,DET_076,GDP,2025-01-20 13:00,2025-01-20 15:04,America/Chicago,America/Chicago,HOU,AWAY,Houston,,,Basketball-Reference schedule; LOG=2:04; arena=Toyota Center
+DET,DET_077,TDP,2025-01-21 21:00,2025-01-22 01:30,America/Chicago,America/New_York,,,,Houston,Atlanta,inferred travel from Basketball-Reference schedule before game vs ATL
+DET,DET_078,GDP,2025-01-22 19:30,2025-01-22 21:37,America/New_York,America/New_York,ATL,AWAY,Atlanta,,,Basketball-Reference schedule; LOG=2:07; arena=State Farm Arena
+DET,DET_079,TDP,2025-01-24 22:30,2025-01-25 01:00,America/New_York,America/New_York,,,,Atlanta,Orlando,inferred travel from Basketball-Reference schedule before game vs ORL
+DET,DET_080,GDP,2025-01-25 19:00,2025-01-25 21:45,America/New_York,America/New_York,ORL,AWAY,Orlando,,,Basketball-Reference schedule; LOG=2:45; arena=Kia Center
+DET,DET_081,TDP,2025-01-26 22:30,2025-01-27 01:00,America/New_York,America/New_York,,,,Orlando,Cleveland,inferred travel from Basketball-Reference schedule before game vs CLE
+DET,DET_082,GDP,2025-01-27 19:00,2025-01-27 21:07,America/New_York,America/New_York,CLE,AWAY,Cleveland,,,Basketball-Reference schedule; LOG=2:07; arena=Rocket Arena
+DET,DET_083,TDP,2025-01-28 22:30,2025-01-29 01:00,America/New_York,America/Indiana/Indianapolis,,,,Cleveland,Indianapolis,inferred travel from Basketball-Reference schedule before game vs IND
+DET,DET_084,GDP,2025-01-29 19:00,2025-01-29 21:23,America/Indiana/Indianapolis,America/Indiana/Indianapolis,IND,AWAY,Indianapolis,,,Basketball-Reference schedule; LOG=2:23; arena=Gainbridge Fieldhouse
+DET,DET_085,TDP,2025-01-30 22:30,2025-01-31 01:00,America/Indiana/Indianapolis,America/New_York,,,,Indianapolis,Detroit,inferred travel from Basketball-Reference schedule before game vs DAL
+DET,DET_086,GDP,2025-01-31 19:00,2025-01-31 21:06,America/New_York,America/New_York,DAL,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:06; arena=Little Caesars Arena
+DET,DET_087,GDP,2025-02-02 15:00,2025-02-02 17:08,America/New_York,America/New_York,CHI,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:08; arena=Little Caesars Arena
+DET,DET_088,GDP,2025-02-03 19:00,2025-02-03 21:28,America/New_York,America/New_York,ATL,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:28; arena=Little Caesars Arena
+DET,DET_089,GDP,2025-02-05 19:00,2025-02-05 21:34,America/New_York,America/New_York,CLE,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:34; arena=Little Caesars Arena
+DET,DET_090,GDP,2025-02-07 19:30,2025-02-07 21:59,America/New_York,America/New_York,PHI,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:29; arena=Little Caesars Arena
+DET,DET_091,GDP,2025-02-09 13:00,2025-02-09 15:15,America/New_York,America/New_York,CHA,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:15; arena=Little Caesars Arena
+DET,DET_092,TDP,2025-02-10 22:30,2025-02-11 01:00,America/New_York,America/Chicago,,,,Detroit,Chicago,inferred travel from Basketball-Reference schedule before game vs CHI
+DET,DET_093,GDP,2025-02-11 19:00,2025-02-11 21:01,America/Chicago,America/Chicago,CHI,AWAY,Chicago,,,Basketball-Reference schedule; LOG=2:01; arena=United Center
+DET,DET_094,GDP,2025-02-12 19:00,2025-02-12 21:20,America/Chicago,America/Chicago,CHI,AWAY,Chicago,,,Basketball-Reference schedule; LOG=2:20; arena=United Center
+DET,DET_095,TDP,2025-02-20 23:00,2025-02-21 01:30,America/Chicago,America/Chicago,,,,Chicago,San Antonio,inferred travel from Basketball-Reference schedule before game vs SAS
+DET,DET_096,GDP,2025-02-21 19:30,2025-02-21 21:41,America/Chicago,America/Chicago,SAS,AWAY,San Antonio,,,Basketball-Reference schedule; LOG=2:11; arena=Moody Center
+DET,DET_097,TDP,2025-02-22 19:30,2025-02-23 00:00,America/Chicago,America/New_York,,,,San Antonio,Atlanta,inferred travel from Basketball-Reference schedule before game vs ATL
+DET,DET_098,GDP,2025-02-23 18:00,2025-02-23 20:30,America/New_York,America/New_York,ATL,AWAY,Atlanta,,,Basketball-Reference schedule; LOG=2:30; arena=State Farm Arena
+DET,DET_099,TDP,2025-02-23 22:30,2025-02-24 01:00,America/New_York,America/New_York,,,,Atlanta,Detroit,inferred travel from Basketball-Reference schedule before game vs LAC
+DET,DET_100,GDP,2025-02-24 19:00,2025-02-24 21:25,America/New_York,America/New_York,LAC,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:25; arena=Little Caesars Arena
+DET,DET_101,GDP,2025-02-26 19:00,2025-02-26 21:01,America/New_York,America/New_York,BOS,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:01; arena=Little Caesars Arena
+DET,DET_102,GDP,2025-02-28 19:00,2025-02-28 21:14,America/New_York,America/New_York,DEN,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:14; arena=Little Caesars Arena
+DET,DET_103,GDP,2025-03-01 19:00,2025-03-01 21:23,America/New_York,America/New_York,BKN,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:23; arena=Little Caesars Arena
+DET,DET_104,TDP,2025-03-02 22:30,2025-03-03 01:00,America/New_York,America/Denver,,,,Detroit,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs UTA
+DET,DET_105,GDP,2025-03-03 19:00,2025-03-03 21:19,America/Denver,America/Denver,UTA,AWAY,Salt Lake City,,,Basketball-Reference schedule; LOG=2:19; arena=Delta Center
+DET,DET_106,TDP,2025-03-04 23:00,2025-03-05 01:30,America/Denver,America/Los_Angeles,,,,Salt Lake City,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAC
+DET,DET_107,GDP,2025-03-05 19:30,2025-03-05 21:44,America/Los_Angeles,America/Los_Angeles,LAC,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:14; arena=Intuit Dome
+DET,DET_108,TDP,2025-03-07 21:00,2025-03-07 23:30,America/Los_Angeles,America/Los_Angeles,,,,Los Angeles,San Francisco,inferred travel from Basketball-Reference schedule before game vs GSW
+DET,DET_109,GDP,2025-03-08 17:30,2025-03-08 20:14,America/Los_Angeles,America/Los_Angeles,GSW,AWAY,San Francisco,,,Basketball-Reference schedule; LOG=2:44; arena=Chase Center
+DET,DET_110,TDP,2025-03-08 22:14,2025-03-09 00:44,America/Los_Angeles,America/Los_Angeles,,,,San Francisco,Portland,inferred travel from Basketball-Reference schedule before game vs POR
+DET,DET_111,GDP,2025-03-09 18:00,2025-03-09 20:22,America/Los_Angeles,America/Los_Angeles,POR,AWAY,Portland,,,Basketball-Reference schedule; LOG=2:22; arena=Moda Center
+DET,DET_112,TDP,2025-03-10 16:30,2025-03-11 01:00,America/Los_Angeles,America/New_York,,,,Portland,Detroit,inferred travel from Basketball-Reference schedule before game vs WAS
+DET,DET_113,GDP,2025-03-11 19:00,2025-03-11 21:14,America/New_York,America/New_York,WAS,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:14; arena=Little Caesars Arena
+DET,DET_114,GDP,2025-03-13 19:00,2025-03-13 21:32,America/New_York,America/New_York,WAS,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:32; arena=Little Caesars Arena
+DET,DET_115,GDP,2025-03-15 19:00,2025-03-15 21:34,America/New_York,America/New_York,OKC,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:34; arena=Little Caesars Arena
+DET,DET_116,TDP,2025-03-16 22:30,2025-03-17 01:00,America/New_York,America/Chicago,,,,Detroit,New Orleans,inferred travel from Basketball-Reference schedule before game vs NOP
+DET,DET_117,GDP,2025-03-17 19:00,2025-03-17 21:16,America/Chicago,America/Chicago,NOP,AWAY,New Orleans,,,Basketball-Reference schedule; LOG=2:16; arena=Smoothie King Center
+DET,DET_118,TDP,2025-03-18 21:00,2025-03-19 01:30,America/Chicago,America/New_York,,,,New Orleans,Miami,inferred travel from Basketball-Reference schedule before game vs MIA
+DET,DET_119,GDP,2025-03-19 19:30,2025-03-19 21:51,America/New_York,America/New_York,MIA,AWAY,Miami,,,Basketball-Reference schedule; LOG=2:21; arena=Kaseya Center
+DET,DET_120,TDP,2025-03-20 23:00,2025-03-21 01:30,America/New_York,America/Chicago,,,,Miami,Dallas,inferred travel from Basketball-Reference schedule before game vs DAL
+DET,DET_121,GDP,2025-03-21 19:30,2025-03-21 21:57,America/Chicago,America/Chicago,DAL,AWAY,Dallas,,,Basketball-Reference schedule; LOG=2:27; arena=American Airlines Center
+DET,DET_122,TDP,2025-03-22 16:30,2025-03-22 21:00,America/Chicago,America/New_York,,,,Dallas,Detroit,inferred travel from Basketball-Reference schedule before game vs NOP
+DET,DET_123,GDP,2025-03-23 15:00,2025-03-23 17:27,America/New_York,America/New_York,NOP,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:27; arena=Little Caesars Arena
+DET,DET_124,GDP,2025-03-25 19:00,2025-03-25 21:06,America/New_York,America/New_York,SAS,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:06; arena=Little Caesars Arena
+DET,DET_125,GDP,2025-03-28 19:00,2025-03-28 21:29,America/New_York,America/New_York,CLE,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:29; arena=Little Caesars Arena
+DET,DET_126,TDP,2025-03-29 21:30,2025-03-30 00:00,America/New_York,America/Chicago,,,,Detroit,Minneapolis,inferred travel from Basketball-Reference schedule before game vs MIN
+DET,DET_127,GDP,2025-03-30 18:00,2025-03-30 20:37,America/Chicago,America/Chicago,MIN,AWAY,Minneapolis,,,Basketball-Reference schedule; LOG=2:37; arena=Target Center
+DET,DET_128,TDP,2025-04-02 00:00,2025-04-02 02:30,America/Chicago,America/Chicago,,,,Minneapolis,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs OKC
+DET,DET_129,GDP,2025-04-02 20:30,2025-04-02 22:53,America/Chicago,America/Chicago,OKC,AWAY,Oklahoma City,,,Basketball-Reference schedule; LOG=2:23; arena=Paycom Center
+DET,DET_130,TDP,2025-04-03 21:00,2025-04-04 01:30,America/Chicago,America/Toronto,,,,Oklahoma City,Toronto,inferred travel from Basketball-Reference schedule before game vs TOR
+DET,DET_131,GDP,2025-04-04 19:30,2025-04-04 21:45,America/Toronto,America/Toronto,TOR,AWAY,Toronto,,,Basketball-Reference schedule; LOG=2:15; arena=Scotiabank Arena
+DET,DET_132,TDP,2025-04-04 23:45,2025-04-05 02:15,America/Toronto,America/New_York,,,,Toronto,Detroit,inferred travel from Basketball-Reference schedule before game vs MEM
+DET,DET_133,GDP,2025-04-05 19:00,2025-04-05 21:23,America/New_York,America/New_York,MEM,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:23; arena=Little Caesars Arena
+DET,DET_134,GDP,2025-04-07 19:00,2025-04-07 21:24,America/New_York,America/New_York,SAC,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:24; arena=Little Caesars Arena
+DET,DET_135,GDP,2025-04-10 19:00,2025-04-10 21:16,America/New_York,America/New_York,NYK,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:16; arena=Little Caesars Arena
+DET,DET_136,GDP,2025-04-11 19:00,2025-04-11 21:21,America/New_York,America/New_York,MIL,HOME,Detroit,,,Basketball-Reference schedule; LOG=2:21; arena=Little Caesars Arena
+DET,DET_137,TDP,2025-04-12 15:30,2025-04-12 18:00,America/New_York,America/Chicago,,,,Detroit,Milwaukee,inferred travel from Basketball-Reference schedule before game vs MIL
+DET,DET_138,GDP,2025-04-13 12:00,2025-04-13 14:23,America/Chicago,America/Chicago,MIL,AWAY,Milwaukee,,,Basketball-Reference schedule; LOG=2:23; arena=Fiserv Forum; notes=OT

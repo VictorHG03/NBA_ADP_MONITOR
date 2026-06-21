@@ -1,0 +1,134 @@
+team,period_id,period_type,start_datetime,end_datetime,start_timezone,end_timezone,opponent,home_away,host_city,origin_city,destination_city,notes
+UTA,UTA_001,GDP,2024-10-23 19:00,2024-10-23 21:33,America/Denver,America/Denver,MEM,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:33; arena=Delta Center
+UTA,UTA_002,GDP,2024-10-25 19:30,2024-10-25 21:37,America/Denver,America/Denver,GSW,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:07; arena=Delta Center
+UTA,UTA_003,TDP,2024-10-27 21:00,2024-10-28 01:30,America/Denver,America/Chicago,,,,Salt Lake City,Dallas,inferred travel from Basketball-Reference schedule before game vs DAL
+UTA,UTA_004,GDP,2024-10-28 19:30,2024-10-28 21:46,America/Chicago,America/Chicago,DAL,AWAY,Dallas,,,Basketball-Reference schedule; LOG=2:16; arena=American Airlines Center
+UTA,UTA_005,TDP,2024-10-28 23:46,2024-10-29 02:16,America/Chicago,America/Denver,,,,Dallas,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs SAC
+UTA,UTA_006,GDP,2024-10-29 19:00,2024-10-29 20:59,America/Denver,America/Denver,SAC,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=1:59; arena=Delta Center
+UTA,UTA_007,GDP,2024-10-31 19:00,2024-10-31 21:10,America/Denver,America/Denver,SAS,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:10; arena=Delta Center
+UTA,UTA_008,TDP,2024-11-01 23:30,2024-11-02 02:00,America/Denver,America/Denver,,,,Salt Lake City,Denver,inferred travel from Basketball-Reference schedule before game vs DEN
+UTA,UTA_009,GDP,2024-11-02 20:00,2024-11-02 22:28,America/Denver,America/Denver,DEN,AWAY,Denver,,,Basketball-Reference schedule; LOG=2:28; arena=Ball Arena
+UTA,UTA_010,TDP,2024-11-03 21:00,2024-11-04 01:30,America/Denver,America/Chicago,,,,Denver,Chicago,inferred travel from Basketball-Reference schedule before game vs CHI
+UTA,UTA_011,GDP,2024-11-04 19:30,2024-11-04 21:52,America/Chicago,America/Chicago,CHI,AWAY,Chicago,,,Basketball-Reference schedule; LOG=2:22; arena=United Center
+UTA,UTA_012,TDP,2024-11-06 22:30,2024-11-07 01:00,America/Chicago,America/Chicago,,,,Chicago,Milwaukee,inferred travel from Basketball-Reference schedule before game vs MIL
+UTA,UTA_013,GDP,2024-11-07 19:00,2024-11-07 21:14,America/Chicago,America/Chicago,MIL,AWAY,Milwaukee,,,Basketball-Reference schedule; LOG=2:14; arena=Fiserv Forum
+UTA,UTA_014,TDP,2024-11-08 19:30,2024-11-08 22:00,America/Chicago,America/Chicago,,,,Milwaukee,San Antonio,inferred travel from Basketball-Reference schedule before game vs SAS
+UTA,UTA_015,GDP,2024-11-09 16:00,2024-11-09 18:22,America/Chicago,America/Chicago,SAS,AWAY,San Antonio,,,Basketball-Reference schedule; LOG=2:22; arena=Frost Bank Center
+UTA,UTA_016,TDP,2024-11-11 22:30,2024-11-12 01:00,America/Chicago,America/Denver,,,,San Antonio,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs PHX
+UTA,UTA_017,GDP,2024-11-12 19:00,2024-11-12 21:05,America/Denver,America/Denver,PHX,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:05; arena=Delta Center; notes=NBA Cup
+UTA,UTA_018,GDP,2024-11-14 19:00,2024-11-14 21:10,America/Denver,America/Denver,DAL,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:10; arena=Delta Center
+UTA,UTA_019,TDP,2024-11-15 22:30,2024-11-16 01:00,America/Denver,America/Los_Angeles,,,,Salt Lake City,Sacramento,inferred travel from Basketball-Reference schedule before game vs SAC
+UTA,UTA_020,GDP,2024-11-16 19:00,2024-11-16 21:35,America/Los_Angeles,America/Los_Angeles,SAC,AWAY,Sacramento,,,Basketball-Reference schedule; LOG=2:35; arena=Golden 1 Center
+UTA,UTA_021,TDP,2024-11-16 23:35,2024-11-17 02:05,America/Los_Angeles,America/Los_Angeles,,,,Sacramento,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAC
+UTA,UTA_022,GDP,2024-11-17 18:00,2024-11-17 20:02,America/Los_Angeles,America/Los_Angeles,LAC,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:02; arena=Intuit Dome
+UTA,UTA_023,GDP,2024-11-19 19:30,2024-11-19 21:46,America/Los_Angeles,America/Los_Angeles,LAL,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:16; arena=Crypto.com Arena; notes=NBA Cup
+UTA,UTA_024,TDP,2024-11-20 18:30,2024-11-21 01:00,America/Los_Angeles,America/Chicago,,,,Los Angeles,San Antonio,inferred travel from Basketball-Reference schedule before game vs SAS
+UTA,UTA_025,GDP,2024-11-21 19:00,2024-11-21 21:22,America/Chicago,America/Chicago,SAS,AWAY,San Antonio,,,Basketball-Reference schedule; LOG=2:22; arena=Frost Bank Center
+UTA,UTA_026,TDP,2024-11-22 18:30,2024-11-22 21:00,America/Chicago,America/Denver,,,,San Antonio,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs NYK
+UTA,UTA_027,GDP,2024-11-23 15:00,2024-11-23 17:07,America/Denver,America/Denver,NYK,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:07; arena=Delta Center
+UTA,UTA_028,GDP,2024-11-26 19:00,2024-11-26 21:19,America/Denver,America/Denver,SAS,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:19; arena=Delta Center; notes=NBA Cup
+UTA,UTA_029,GDP,2024-11-27 19:00,2024-11-27 21:05,America/Denver,America/Denver,DEN,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:05; arena=Delta Center
+UTA,UTA_030,GDP,2024-11-30 19:30,2024-11-30 21:34,America/Denver,America/Denver,DAL,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:04; arena=Delta Center
+UTA,UTA_031,GDP,2024-12-01 18:00,2024-12-01 20:09,America/Denver,America/Denver,LAL,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:09; arena=Delta Center
+UTA,UTA_032,TDP,2024-12-02 20:30,2024-12-03 01:00,America/Denver,America/Chicago,,,,Salt Lake City,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs OKC
+UTA,UTA_033,GDP,2024-12-03 19:00,2024-12-03 21:13,America/Chicago,America/Chicago,OKC,AWAY,Oklahoma City,,,Basketball-Reference schedule; LOG=2:13; arena=Paycom Center; notes=NBA Cup
+UTA,UTA_034,TDP,2024-12-05 22:30,2024-12-06 01:00,America/Chicago,America/Los_Angeles,,,,Oklahoma City,Portland,inferred travel from Basketball-Reference schedule before game vs POR
+UTA,UTA_035,GDP,2024-12-06 19:00,2024-12-06 21:07,America/Los_Angeles,America/Los_Angeles,POR,AWAY,Portland,,,Basketball-Reference schedule; LOG=2:07; arena=Moda Center
+UTA,UTA_036,TDP,2024-12-07 21:30,2024-12-08 00:00,America/Los_Angeles,America/Los_Angeles,,,,Portland,Sacramento,inferred travel from Basketball-Reference schedule before game vs SAC
+UTA,UTA_037,GDP,2024-12-08 18:00,2024-12-08 20:09,America/Los_Angeles,America/Los_Angeles,SAC,AWAY,Sacramento,,,Basketball-Reference schedule; LOG=2:09; arena=Golden 1 Center
+UTA,UTA_038,TDP,2024-12-12 21:00,2024-12-13 01:30,America/Los_Angeles,America/Denver,,,,Sacramento,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs PHX
+UTA,UTA_039,GDP,2024-12-13 19:30,2024-12-13 21:41,America/Denver,America/Denver,PHX,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:11; arena=Delta Center
+UTA,UTA_040,TDP,2024-12-15 23:00,2024-12-16 01:30,America/Denver,America/Los_Angeles,,,,Salt Lake City,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAC
+UTA,UTA_041,GDP,2024-12-16 19:30,2024-12-16 21:46,America/Los_Angeles,America/Los_Angeles,LAC,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:16; arena=Intuit Dome
+UTA,UTA_042,TDP,2024-12-18 16:30,2024-12-19 01:00,America/Los_Angeles,America/New_York,,,,Los Angeles,Detroit,inferred travel from Basketball-Reference schedule before game vs DET
+UTA,UTA_043,GDP,2024-12-19 19:00,2024-12-19 21:32,America/New_York,America/New_York,DET,AWAY,Detroit,,,Basketball-Reference schedule; LOG=2:32; arena=Little Caesars Arena
+UTA,UTA_044,TDP,2024-12-20 23:00,2024-12-21 01:30,America/New_York,America/New_York,,,,Detroit,Brooklyn,inferred travel from Basketball-Reference schedule before game vs BKN
+UTA,UTA_045,GDP,2024-12-21 19:30,2024-12-21 21:36,America/New_York,America/New_York,BKN,AWAY,Brooklyn,,,Basketball-Reference schedule; LOG=2:06; arena=Barclays Center
+UTA,UTA_046,TDP,2024-12-22 22:30,2024-12-23 01:00,America/New_York,America/New_York,,,,Brooklyn,Cleveland,inferred travel from Basketball-Reference schedule before game vs CLE
+UTA,UTA_047,GDP,2024-12-23 19:00,2024-12-23 21:09,America/New_York,America/New_York,CLE,AWAY,Cleveland,,,Basketball-Reference schedule; LOG=2:09; arena=Rocket Arena
+UTA,UTA_048,TDP,2024-12-25 22:30,2024-12-26 01:00,America/New_York,America/Los_Angeles,,,,Cleveland,Portland,inferred travel from Basketball-Reference schedule before game vs POR
+UTA,UTA_049,GDP,2024-12-26 19:00,2024-12-26 21:07,America/Los_Angeles,America/Los_Angeles,POR,AWAY,Portland,,,Basketball-Reference schedule; LOG=2:07; arena=Moda Center
+UTA,UTA_050,TDP,2024-12-27 21:00,2024-12-28 01:30,America/Los_Angeles,America/Denver,,,,Portland,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs PHI
+UTA,UTA_051,GDP,2024-12-28 19:30,2024-12-28 22:01,America/Denver,America/Denver,PHI,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:31; arena=Delta Center
+UTA,UTA_052,GDP,2024-12-30 19:00,2024-12-30 21:06,America/Denver,America/Denver,DEN,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:06; arena=Delta Center
+UTA,UTA_053,TDP,2024-12-31 19:00,2025-01-01 01:30,America/Denver,America/New_York,,,,Salt Lake City,New York,inferred travel from Basketball-Reference schedule before game vs NYK
+UTA,UTA_054,GDP,2025-01-01 19:30,2025-01-01 21:36,America/New_York,America/New_York,NYK,AWAY,New York,,,Basketball-Reference schedule; LOG=2:06; arena=Madison Square Garden (IV)
+UTA,UTA_055,TDP,2025-01-03 23:30,2025-01-04 02:00,America/New_York,America/New_York,,,,New York,Miami,inferred travel from Basketball-Reference schedule before game vs MIA
+UTA,UTA_056,GDP,2025-01-04 20:00,2025-01-04 22:07,America/New_York,America/New_York,MIA,AWAY,Miami,,,Basketball-Reference schedule; LOG=2:07; arena=Kaseya Center
+UTA,UTA_057,TDP,2025-01-05 00:07,2025-01-05 02:37,America/New_York,America/New_York,,,,Miami,Orlando,inferred travel from Basketball-Reference schedule before game vs ORL
+UTA,UTA_058,GDP,2025-01-05 18:30,2025-01-05 20:33,America/New_York,America/New_York,ORL,AWAY,Orlando,,,Basketball-Reference schedule; LOG=2:03; arena=Kia Center
+UTA,UTA_059,TDP,2025-01-06 22:30,2025-01-07 01:00,America/New_York,America/Denver,,,,Orlando,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs ATL
+UTA,UTA_060,GDP,2025-01-07 19:00,2025-01-07 21:18,America/Denver,America/Denver,ATL,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:18; arena=Delta Center
+UTA,UTA_061,GDP,2025-01-09 19:00,2025-01-09 21:11,America/Denver,America/Denver,MIA,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:11; arena=Delta Center
+UTA,UTA_062,TDP,2025-01-10 18:30,2025-01-10 21:00,America/Denver,America/Phoenix,,,,Salt Lake City,Phoenix,inferred travel from Basketball-Reference schedule before game vs PHX
+UTA,UTA_063,GDP,2025-01-11 15:00,2025-01-11 17:10,America/Phoenix,America/Phoenix,PHX,AWAY,Phoenix,,,Basketball-Reference schedule; LOG=2:10; arena=Footprint Center
+UTA,UTA_064,TDP,2025-01-11 21:30,2025-01-12 00:00,America/Phoenix,America/Denver,,,,Phoenix,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs BKN
+UTA,UTA_065,GDP,2025-01-12 18:00,2025-01-12 20:44,America/Denver,America/Denver,BKN,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:44; arena=Delta Center; notes=OT
+UTA,UTA_066,GDP,2025-01-15 19:00,2025-01-15 21:09,America/Denver,America/Denver,CHA,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:09; arena=Delta Center
+UTA,UTA_067,TDP,2025-01-16 20:30,2025-01-17 01:00,America/Denver,America/Chicago,,,,Salt Lake City,New Orleans,inferred travel from Basketball-Reference schedule before game vs NOP
+UTA,UTA_068,GDP,2025-01-17 19:00,2025-01-17 21:23,America/Chicago,America/Chicago,NOP,AWAY,New Orleans,,,Basketball-Reference schedule; LOG=2:23; arena=Smoothie King Center
+UTA,UTA_069,GDP,2025-01-20 19:00,2025-01-20 21:30,America/Chicago,America/Chicago,NOP,AWAY,New Orleans,,,Basketball-Reference schedule; LOG=2:30; arena=Smoothie King Center; notes=OT
+UTA,UTA_070,TDP,2025-01-21 22:30,2025-01-22 01:00,America/Chicago,America/Chicago,,,,New Orleans,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs OKC
+UTA,UTA_071,GDP,2025-01-22 19:00,2025-01-22 21:18,America/Chicago,America/Chicago,OKC,AWAY,Oklahoma City,,,Basketball-Reference schedule; LOG=2:18; arena=Paycom Center
+UTA,UTA_072,TDP,2025-01-24 22:30,2025-01-25 01:00,America/Chicago,America/Chicago,,,,Oklahoma City,Memphis,inferred travel from Basketball-Reference schedule before game vs MEM
+UTA,UTA_073,GDP,2025-01-25 19:00,2025-01-25 21:20,America/Chicago,America/Chicago,MEM,AWAY,Memphis,,,Basketball-Reference schedule; LOG=2:20; arena=FedEx Forum
+UTA,UTA_074,TDP,2025-01-26 22:30,2025-01-27 01:00,America/Chicago,America/Denver,,,,Memphis,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs MIL
+UTA,UTA_075,GDP,2025-01-27 19:00,2025-01-27 21:13,America/Denver,America/Denver,MIL,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:13; arena=Delta Center
+UTA,UTA_076,TDP,2025-01-27 23:13,2025-01-28 01:43,America/Denver,America/Los_Angeles,,,,Salt Lake City,San Francisco,inferred travel from Basketball-Reference schedule before game vs GSW
+UTA,UTA_077,GDP,2025-01-28 19:00,2025-01-28 21:19,America/Los_Angeles,America/Los_Angeles,GSW,AWAY,San Francisco,,,Basketball-Reference schedule; LOG=2:19; arena=Chase Center
+UTA,UTA_078,TDP,2025-01-29 20:30,2025-01-30 01:00,America/Los_Angeles,America/Denver,,,,San Francisco,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs MIN
+UTA,UTA_079,GDP,2025-01-30 19:00,2025-01-30 21:12,America/Denver,America/Denver,MIN,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:12; arena=Delta Center
+UTA,UTA_080,GDP,2025-02-01 15:00,2025-02-01 17:16,America/Denver,America/Denver,ORL,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:16; arena=Delta Center
+UTA,UTA_081,GDP,2025-02-03 19:00,2025-02-03 21:23,America/Denver,America/Denver,IND,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:23; arena=Delta Center
+UTA,UTA_082,GDP,2025-02-05 19:00,2025-02-05 21:27,America/Denver,America/Denver,GSW,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:27; arena=Delta Center
+UTA,UTA_083,TDP,2025-02-06 23:30,2025-02-07 02:00,America/Denver,America/Phoenix,,,,Salt Lake City,Phoenix,inferred travel from Basketball-Reference schedule before game vs PHX
+UTA,UTA_084,GDP,2025-02-07 20:00,2025-02-07 22:24,America/Phoenix,America/Phoenix,PHX,AWAY,Phoenix,,,Basketball-Reference schedule; LOG=2:24; arena=Footprint Center; notes=OT
+UTA,UTA_085,TDP,2025-02-08 00:24,2025-02-08 02:54,America/Phoenix,America/Los_Angeles,,,,Phoenix,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAC
+UTA,UTA_086,GDP,2025-02-08 19:30,2025-02-08 21:39,America/Los_Angeles,America/Los_Angeles,LAC,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:09; arena=Intuit Dome
+UTA,UTA_087,GDP,2025-02-10 19:30,2025-02-10 21:44,America/Los_Angeles,America/Los_Angeles,LAL,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:14; arena=Crypto.com Arena
+UTA,UTA_088,TDP,2025-02-11 20:30,2025-02-12 01:00,America/Los_Angeles,America/Denver,,,,Los Angeles,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs LAL
+UTA,UTA_089,GDP,2025-02-12 19:00,2025-02-12 21:11,America/Denver,America/Denver,LAL,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:11; arena=Delta Center
+UTA,UTA_090,GDP,2025-02-13 19:00,2025-02-13 21:40,America/Denver,America/Denver,LAC,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:40; arena=Delta Center; notes=OT
+UTA,UTA_091,GDP,2025-02-21 19:30,2025-02-21 21:33,America/Denver,America/Denver,OKC,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:03; arena=Delta Center
+UTA,UTA_092,GDP,2025-02-22 19:30,2025-02-22 21:38,America/Denver,America/Denver,HOU,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:08; arena=Delta Center
+UTA,UTA_093,GDP,2025-02-24 19:00,2025-02-24 21:25,America/Denver,America/Denver,POR,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:25; arena=Delta Center
+UTA,UTA_094,GDP,2025-02-26 19:00,2025-02-26 21:03,America/Denver,America/Denver,SAC,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:03; arena=Delta Center
+UTA,UTA_095,GDP,2025-02-28 19:30,2025-02-28 21:32,America/Denver,America/Denver,MIN,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:02; arena=Delta Center
+UTA,UTA_096,GDP,2025-03-02 18:00,2025-03-02 20:10,America/Denver,America/Denver,NOP,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:10; arena=Delta Center
+UTA,UTA_097,GDP,2025-03-03 19:00,2025-03-03 21:19,America/Denver,America/Denver,DET,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:19; arena=Delta Center
+UTA,UTA_098,TDP,2025-03-04 18:30,2025-03-05 01:00,America/Denver,America/New_York,,,,Salt Lake City,Washington,inferred travel from Basketball-Reference schedule before game vs WAS
+UTA,UTA_099,GDP,2025-03-05 19:00,2025-03-05 21:20,America/New_York,America/New_York,WAS,AWAY,Washington,,,Basketball-Reference schedule; LOG=2:20; arena=Capital One Arena
+UTA,UTA_100,TDP,2025-03-06 23:00,2025-03-07 01:30,America/New_York,America/Toronto,,,,Washington,Toronto,inferred travel from Basketball-Reference schedule before game vs TOR
+UTA,UTA_101,GDP,2025-03-07 19:30,2025-03-07 21:49,America/Toronto,America/Toronto,TOR,AWAY,Toronto,,,Basketball-Reference schedule; LOG=2:19; arena=Scotiabank Arena
+UTA,UTA_102,TDP,2025-03-08 22:00,2025-03-09 00:30,America/Toronto,America/New_York,,,,Toronto,Philadelphia,inferred travel from Basketball-Reference schedule before game vs PHI
+UTA,UTA_103,GDP,2025-03-09 19:30,2025-03-09 21:50,America/New_York,America/New_York,PHI,AWAY,Philadelphia,,,Basketball-Reference schedule; LOG=2:20; arena=Wells Fargo Center
+UTA,UTA_104,TDP,2025-03-09 23:50,2025-03-10 02:20,America/New_York,America/New_York,,,,Philadelphia,Boston,inferred travel from Basketball-Reference schedule before game vs BOS
+UTA,UTA_105,GDP,2025-03-10 19:30,2025-03-10 21:37,America/New_York,America/New_York,BOS,AWAY,Boston,,,Basketball-Reference schedule; LOG=2:07; arena=TD Garden
+UTA,UTA_106,TDP,2025-03-11 22:30,2025-03-12 01:00,America/New_York,America/Chicago,,,,Boston,Memphis,inferred travel from Basketball-Reference schedule before game vs MEM
+UTA,UTA_107,GDP,2025-03-12 19:00,2025-03-12 21:13,America/Chicago,America/Chicago,MEM,AWAY,Memphis,,,Basketball-Reference schedule; LOG=2:13; arena=FedEx Forum
+UTA,UTA_108,TDP,2025-03-13 23:00,2025-03-14 01:30,America/Chicago,America/Denver,,,,Memphis,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs TOR
+UTA,UTA_109,GDP,2025-03-14 19:30,2025-03-14 21:52,America/Denver,America/Denver,TOR,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:22; arena=Delta Center
+UTA,UTA_110,TDP,2025-03-15 19:30,2025-03-16 00:00,America/Denver,America/Chicago,,,,Salt Lake City,Minneapolis,inferred travel from Basketball-Reference schedule before game vs MIN
+UTA,UTA_111,GDP,2025-03-16 18:00,2025-03-16 20:03,America/Chicago,America/Chicago,MIN,AWAY,Minneapolis,,,Basketball-Reference schedule; LOG=2:03; arena=Target Center
+UTA,UTA_112,TDP,2025-03-16 22:30,2025-03-17 01:00,America/Chicago,America/Denver,,,,Minneapolis,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs CHI
+UTA,UTA_113,GDP,2025-03-17 19:00,2025-03-17 21:03,America/Denver,America/Denver,CHI,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:03; arena=Delta Center
+UTA,UTA_114,GDP,2025-03-19 19:00,2025-03-19 21:01,America/Denver,America/Denver,WAS,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:01; arena=Delta Center
+UTA,UTA_115,GDP,2025-03-21 19:30,2025-03-21 21:30,America/Denver,America/Denver,BOS,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:00; arena=Delta Center
+UTA,UTA_116,GDP,2025-03-23 13:30,2025-03-23 15:42,America/Denver,America/Denver,CLE,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:12; arena=Delta Center
+UTA,UTA_117,GDP,2025-03-25 19:00,2025-03-25 21:07,America/Denver,America/Denver,MEM,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:07; arena=Delta Center
+UTA,UTA_118,GDP,2025-03-27 19:00,2025-03-27 21:06,America/Denver,America/Denver,HOU,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:06; arena=Delta Center
+UTA,UTA_119,TDP,2025-03-27 23:06,2025-03-28 01:36,America/Denver,America/Denver,,,,Salt Lake City,Denver,inferred travel from Basketball-Reference schedule before game vs DEN
+UTA,UTA_120,GDP,2025-03-28 19:00,2025-03-28 21:11,America/Denver,America/Denver,DEN,AWAY,Denver,,,Basketball-Reference schedule; LOG=2:11; arena=Ball Arena
+UTA,UTA_121,TDP,2025-03-30 18:30,2025-03-31 01:00,America/Denver,America/New_York,,,,Denver,Charlotte,inferred travel from Basketball-Reference schedule before game vs CHA
+UTA,UTA_122,GDP,2025-03-31 19:00,2025-03-31 21:02,America/New_York,America/New_York,CHA,AWAY,Charlotte,,,Basketball-Reference schedule; LOG=2:02; arena=Spectrum Center
+UTA,UTA_123,TDP,2025-04-01 22:30,2025-04-02 01:00,America/New_York,America/Chicago,,,,Charlotte,Houston,inferred travel from Basketball-Reference schedule before game vs HOU
+UTA,UTA_124,GDP,2025-04-02 19:00,2025-04-02 21:06,America/Chicago,America/Chicago,HOU,AWAY,Houston,,,Basketball-Reference schedule; LOG=2:06; arena=Toyota Center
+UTA,UTA_125,TDP,2025-04-03 20:30,2025-04-04 01:00,America/Chicago,America/Indiana/Indianapolis,,,,Houston,Indianapolis,inferred travel from Basketball-Reference schedule before game vs IND
+UTA,UTA_126,GDP,2025-04-04 19:00,2025-04-04 21:13,America/Indiana/Indianapolis,America/Indiana/Indianapolis,IND,AWAY,Indianapolis,,,Basketball-Reference schedule; LOG=2:13; arena=Gainbridge Fieldhouse
+UTA,UTA_127,TDP,2025-04-05 21:30,2025-04-06 00:00,America/Indiana/Indianapolis,America/New_York,,,,Indianapolis,Atlanta,inferred travel from Basketball-Reference schedule before game vs ATL
+UTA,UTA_128,GDP,2025-04-06 18:00,2025-04-06 20:13,America/New_York,America/New_York,ATL,AWAY,Atlanta,,,Basketball-Reference schedule; LOG=2:13; arena=State Farm Arena
+UTA,UTA_129,TDP,2025-04-08 22:30,2025-04-09 01:00,America/New_York,America/Denver,,,,Atlanta,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs POR
+UTA,UTA_130,GDP,2025-04-09 19:00,2025-04-09 21:28,America/Denver,America/Denver,POR,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=2:28; arena=Delta Center; notes=OT
+UTA,UTA_131,GDP,2025-04-11 19:30,2025-04-11 21:27,America/Denver,America/Denver,OKC,HOME,Salt Lake City,,,Basketball-Reference schedule; LOG=1:57; arena=Delta Center
+UTA,UTA_132,TDP,2025-04-12 16:00,2025-04-12 20:30,America/Denver,America/Chicago,,,,Salt Lake City,Minneapolis,inferred travel from Basketball-Reference schedule before game vs MIN
+UTA,UTA_133,GDP,2025-04-13 14:30,2025-04-13 16:34,America/Chicago,America/Chicago,MIN,AWAY,Minneapolis,,,Basketball-Reference schedule; LOG=2:04; arena=Target Center

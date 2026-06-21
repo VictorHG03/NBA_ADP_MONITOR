@@ -1,0 +1,139 @@
+team,period_id,period_type,start_datetime,end_datetime,start_timezone,end_timezone,opponent,home_away,host_city,origin_city,destination_city,notes
+DEN,DEN_001,GDP,2024-10-24 20:00,2024-10-24 22:10,America/Denver,America/Denver,OKC,HOME,Denver,,,Basketball-Reference schedule; LOG=2:10; arena=Ball Arena
+DEN,DEN_002,GDP,2024-10-26 15:00,2024-10-26 17:23,America/Denver,America/Denver,LAC,HOME,Denver,,,Basketball-Reference schedule; LOG=2:23; arena=Ball Arena
+DEN,DEN_003,TDP,2024-10-27 19:00,2024-10-28 01:30,America/Denver,America/Toronto,,,,Denver,Toronto,inferred travel from Basketball-Reference schedule before game vs TOR
+DEN,DEN_004,GDP,2024-10-28 19:30,2024-10-28 22:05,America/Toronto,America/Toronto,TOR,AWAY,Toronto,,,Basketball-Reference schedule; LOG=2:35; arena=Scotiabank Arena; notes=OT
+DEN,DEN_005,TDP,2024-10-29 00:05,2024-10-29 02:35,America/Toronto,America/New_York,,,,Toronto,Brooklyn,inferred travel from Basketball-Reference schedule before game vs BKN
+DEN,DEN_006,GDP,2024-10-29 19:30,2024-10-29 22:16,America/New_York,America/New_York,BKN,AWAY,Brooklyn,,,Basketball-Reference schedule; LOG=2:46; arena=Barclays Center; notes=OT
+DEN,DEN_007,TDP,2024-11-01 00:00,2024-11-01 02:30,America/New_York,America/Chicago,,,,Brooklyn,Minneapolis,inferred travel from Basketball-Reference schedule before game vs MIN
+DEN,DEN_008,GDP,2024-11-01 20:30,2024-11-01 22:55,America/Chicago,America/Chicago,MIN,AWAY,Minneapolis,,,Basketball-Reference schedule; LOG=2:25; arena=Target Center
+DEN,DEN_009,TDP,2024-11-02 00:55,2024-11-02 03:25,America/Chicago,America/Denver,,,,Minneapolis,Denver,inferred travel from Basketball-Reference schedule before game vs UTA
+DEN,DEN_010,GDP,2024-11-02 20:00,2024-11-02 22:28,America/Denver,America/Denver,UTA,HOME,Denver,,,Basketball-Reference schedule; LOG=2:28; arena=Ball Arena
+DEN,DEN_011,GDP,2024-11-04 20:00,2024-11-04 22:19,America/Denver,America/Denver,TOR,HOME,Denver,,,Basketball-Reference schedule; LOG=2:19; arena=Ball Arena
+DEN,DEN_012,GDP,2024-11-06 19:00,2024-11-06 21:19,America/Denver,America/Denver,OKC,HOME,Denver,,,Basketball-Reference schedule; LOG=2:19; arena=Ball Arena
+DEN,DEN_013,GDP,2024-11-08 19:00,2024-11-08 21:11,America/Denver,America/Denver,MIA,HOME,Denver,,,Basketball-Reference schedule; LOG=2:11; arena=Ball Arena
+DEN,DEN_014,GDP,2024-11-10 18:00,2024-11-10 20:11,America/Denver,America/Denver,DAL,HOME,Denver,,,Basketball-Reference schedule; LOG=2:11; arena=Ball Arena
+DEN,DEN_015,TDP,2024-11-14 20:30,2024-11-15 01:00,America/Denver,America/Chicago,,,,Denver,New Orleans,inferred travel from Basketball-Reference schedule before game vs NOP
+DEN,DEN_016,GDP,2024-11-15 19:00,2024-11-15 21:04,America/Chicago,America/Chicago,NOP,AWAY,New Orleans,,,Basketball-Reference schedule; LOG=2:04; arena=Smoothie King Center; notes=NBA Cup
+DEN,DEN_017,TDP,2024-11-16 20:30,2024-11-16 23:00,America/Chicago,America/Chicago,,,,New Orleans,Memphis,inferred travel from Basketball-Reference schedule before game vs MEM
+DEN,DEN_018,GDP,2024-11-17 17:00,2024-11-17 19:12,America/Chicago,America/Chicago,MEM,AWAY,Memphis,,,Basketball-Reference schedule; LOG=2:12; arena=FedEx Forum
+DEN,DEN_019,GDP,2024-11-19 19:00,2024-11-19 21:25,America/Chicago,America/Chicago,MEM,AWAY,Memphis,,,Basketball-Reference schedule; LOG=2:25; arena=FedEx Forum; notes=NBA Cup
+DEN,DEN_020,TDP,2024-11-21 23:30,2024-11-22 02:00,America/Chicago,America/Denver,,,,Memphis,Denver,inferred travel from Basketball-Reference schedule before game vs DAL
+DEN,DEN_021,GDP,2024-11-22 20:00,2024-11-22 22:29,America/Denver,America/Denver,DAL,HOME,Denver,,,Basketball-Reference schedule; LOG=2:29; arena=Ball Arena; notes=NBA Cup
+DEN,DEN_022,TDP,2024-11-23 00:29,2024-11-23 02:59,America/Denver,America/Los_Angeles,,,,Denver,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAL
+DEN,DEN_023,GDP,2024-11-23 19:30,2024-11-23 21:35,America/Los_Angeles,America/Los_Angeles,LAL,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:05; arena=Crypto.com Arena
+DEN,DEN_024,TDP,2024-11-24 20:30,2024-11-25 01:00,America/Los_Angeles,America/Denver,,,,Los Angeles,Denver,inferred travel from Basketball-Reference schedule before game vs NYK
+DEN,DEN_025,GDP,2024-11-25 19:00,2024-11-25 21:30,America/Denver,America/Denver,NYK,HOME,Denver,,,Basketball-Reference schedule; LOG=2:30; arena=Ball Arena
+DEN,DEN_026,TDP,2024-11-26 22:30,2024-11-27 01:00,America/Denver,America/Denver,,,,Denver,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs UTA
+DEN,DEN_027,GDP,2024-11-27 19:00,2024-11-27 21:05,America/Denver,America/Denver,UTA,AWAY,Salt Lake City,,,Basketball-Reference schedule; LOG=2:05; arena=Delta Center
+DEN,DEN_028,TDP,2024-11-30 22:30,2024-12-01 01:00,America/Denver,America/Los_Angeles,,,,Salt Lake City,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAC
+DEN,DEN_029,GDP,2024-12-01 19:00,2024-12-01 21:16,America/Los_Angeles,America/Los_Angeles,LAC,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:16; arena=Intuit Dome
+DEN,DEN_030,TDP,2024-12-02 21:30,2024-12-03 02:00,America/Los_Angeles,America/Denver,,,,Los Angeles,Denver,inferred travel from Basketball-Reference schedule before game vs GSW
+DEN,DEN_031,GDP,2024-12-03 20:00,2024-12-03 22:26,America/Denver,America/Denver,GSW,HOME,Denver,,,Basketball-Reference schedule; LOG=2:26; arena=Ball Arena; notes=NBA Cup
+DEN,DEN_032,TDP,2024-12-04 18:30,2024-12-05 01:00,America/Denver,America/New_York,,,,Denver,Cleveland,inferred travel from Basketball-Reference schedule before game vs CLE
+DEN,DEN_033,GDP,2024-12-05 19:00,2024-12-05 21:05,America/New_York,America/New_York,CLE,AWAY,Cleveland,,,Basketball-Reference schedule; LOG=2:05; arena=Rocket Arena
+DEN,DEN_034,TDP,2024-12-06 22:30,2024-12-07 01:00,America/New_York,America/New_York,,,,Cleveland,Washington,inferred travel from Basketball-Reference schedule before game vs WAS
+DEN,DEN_035,GDP,2024-12-07 19:00,2024-12-07 21:22,America/New_York,America/New_York,WAS,AWAY,Washington,,,Basketball-Reference schedule; LOG=2:22; arena=Capital One Arena
+DEN,DEN_036,TDP,2024-12-07 23:22,2024-12-08 01:52,America/New_York,America/New_York,,,,Washington,Atlanta,inferred travel from Basketball-Reference schedule before game vs ATL
+DEN,DEN_037,GDP,2024-12-08 18:00,2024-12-08 20:14,America/New_York,America/New_York,ATL,AWAY,Atlanta,,,Basketball-Reference schedule; LOG=2:14; arena=State Farm Arena
+DEN,DEN_038,TDP,2024-12-12 22:30,2024-12-13 01:00,America/New_York,America/Denver,,,,Atlanta,Denver,inferred travel from Basketball-Reference schedule before game vs LAC
+DEN,DEN_039,GDP,2024-12-13 19:00,2024-12-13 21:13,America/Denver,America/Denver,LAC,HOME,Denver,,,Basketball-Reference schedule; LOG=2:13; arena=Ball Arena
+DEN,DEN_040,TDP,2024-12-15 22:30,2024-12-16 01:00,America/Denver,America/Los_Angeles,,,,Denver,Sacramento,inferred travel from Basketball-Reference schedule before game vs SAC
+DEN,DEN_041,GDP,2024-12-16 19:00,2024-12-16 21:19,America/Los_Angeles,America/Los_Angeles,SAC,AWAY,Sacramento,,,Basketball-Reference schedule; LOG=2:19; arena=Golden 1 Center
+DEN,DEN_042,TDP,2024-12-18 22:30,2024-12-19 01:00,America/Los_Angeles,America/Los_Angeles,,,,Sacramento,Portland,inferred travel from Basketball-Reference schedule before game vs POR
+DEN,DEN_043,GDP,2024-12-19 19:00,2024-12-19 21:14,America/Los_Angeles,America/Los_Angeles,POR,AWAY,Portland,,,Basketball-Reference schedule; LOG=2:14; arena=Moda Center
+DEN,DEN_044,TDP,2024-12-21 17:30,2024-12-22 00:00,America/Los_Angeles,America/Chicago,,,,Portland,New Orleans,inferred travel from Basketball-Reference schedule before game vs NOP
+DEN,DEN_045,GDP,2024-12-22 18:00,2024-12-22 20:39,America/Chicago,America/Chicago,NOP,AWAY,New Orleans,,,Basketball-Reference schedule; LOG=2:39; arena=Smoothie King Center; notes=OT
+DEN,DEN_046,TDP,2024-12-22 23:30,2024-12-23 02:00,America/Chicago,America/Denver,,,,New Orleans,Denver,inferred travel from Basketball-Reference schedule before game vs PHX
+DEN,DEN_047,GDP,2024-12-23 20:00,2024-12-23 22:05,America/Denver,America/Denver,PHX,HOME,Denver,,,Basketball-Reference schedule; LOG=2:05; arena=Ball Arena
+DEN,DEN_048,TDP,2024-12-25 00:00,2024-12-25 02:30,America/Denver,America/Phoenix,,,,Denver,Phoenix,inferred travel from Basketball-Reference schedule before game vs PHX
+DEN,DEN_049,GDP,2024-12-25 20:30,2024-12-25 22:45,America/Phoenix,America/Phoenix,PHX,AWAY,Phoenix,,,Basketball-Reference schedule; LOG=2:15; arena=Footprint Center
+DEN,DEN_050,TDP,2024-12-26 22:30,2024-12-27 01:00,America/Phoenix,America/Denver,,,,Phoenix,Denver,inferred travel from Basketball-Reference schedule before game vs CLE
+DEN,DEN_051,GDP,2024-12-27 19:00,2024-12-27 21:14,America/Denver,America/Denver,CLE,HOME,Denver,,,Basketball-Reference schedule; LOG=2:14; arena=Ball Arena
+DEN,DEN_052,GDP,2024-12-28 19:00,2024-12-28 21:19,America/Denver,America/Denver,DET,HOME,Denver,,,Basketball-Reference schedule; LOG=2:19; arena=Ball Arena
+DEN,DEN_053,TDP,2024-12-29 22:30,2024-12-30 01:00,America/Denver,America/Denver,,,,Denver,Salt Lake City,inferred travel from Basketball-Reference schedule before game vs UTA
+DEN,DEN_054,GDP,2024-12-30 19:00,2024-12-30 21:06,America/Denver,America/Denver,UTA,AWAY,Salt Lake City,,,Basketball-Reference schedule; LOG=2:06; arena=Delta Center
+DEN,DEN_055,TDP,2024-12-31 22:30,2025-01-01 01:00,America/Denver,America/Denver,,,,Salt Lake City,Denver,inferred travel from Basketball-Reference schedule before game vs ATL
+DEN,DEN_056,GDP,2025-01-01 19:00,2025-01-01 21:08,America/Denver,America/Denver,ATL,HOME,Denver,,,Basketball-Reference schedule; LOG=2:08; arena=Ball Arena
+DEN,DEN_057,GDP,2025-01-03 19:00,2025-01-03 21:02,America/Denver,America/Denver,SAS,HOME,Denver,,,Basketball-Reference schedule; LOG=2:02; arena=Ball Arena
+DEN,DEN_058,TDP,2025-01-03 23:02,2025-01-04 03:32,America/Denver,America/Chicago,,,,Denver,San Antonio,inferred travel from Basketball-Reference schedule before game vs SAS
+DEN,DEN_059,GDP,2025-01-04 19:00,2025-01-04 21:31,America/Chicago,America/Chicago,SAS,AWAY,San Antonio,,,Basketball-Reference schedule; LOG=2:31; arena=Frost Bank Center; notes=OT
+DEN,DEN_060,TDP,2025-01-06 23:30,2025-01-07 02:00,America/Chicago,America/Denver,,,,San Antonio,Denver,inferred travel from Basketball-Reference schedule before game vs BOS
+DEN,DEN_061,GDP,2025-01-07 20:00,2025-01-07 22:16,America/Denver,America/Denver,BOS,HOME,Denver,,,Basketball-Reference schedule; LOG=2:16; arena=Ball Arena
+DEN,DEN_062,GDP,2025-01-08 19:00,2025-01-08 21:11,America/Denver,America/Denver,LAC,HOME,Denver,,,Basketball-Reference schedule; LOG=2:11; arena=Ball Arena
+DEN,DEN_063,GDP,2025-01-10 19:00,2025-01-10 21:20,America/Denver,America/Denver,BKN,HOME,Denver,,,Basketball-Reference schedule; LOG=2:20; arena=Ball Arena
+DEN,DEN_064,TDP,2025-01-11 15:30,2025-01-11 20:00,America/Denver,America/Chicago,,,,Denver,Dallas,inferred travel from Basketball-Reference schedule before game vs DAL
+DEN,DEN_065,GDP,2025-01-12 14:00,2025-01-12 16:12,America/Chicago,America/Chicago,DAL,AWAY,Dallas,,,Basketball-Reference schedule; LOG=2:12; arena=American Airlines Center
+DEN,DEN_066,GDP,2025-01-14 20:30,2025-01-14 22:47,America/Chicago,America/Chicago,DAL,AWAY,Dallas,,,Basketball-Reference schedule; LOG=2:17; arena=American Airlines Center
+DEN,DEN_067,TDP,2025-01-15 00:47,2025-01-15 03:17,America/Chicago,America/Denver,,,,Dallas,Denver,inferred travel from Basketball-Reference schedule before game vs HOU
+DEN,DEN_068,GDP,2025-01-15 19:00,2025-01-15 21:07,America/Denver,America/Denver,HOU,HOME,Denver,,,Basketball-Reference schedule; LOG=2:07; arena=Ball Arena
+DEN,DEN_069,TDP,2025-01-16 19:30,2025-01-17 02:00,America/Denver,America/New_York,,,,Denver,Miami,inferred travel from Basketball-Reference schedule before game vs MIA
+DEN,DEN_070,GDP,2025-01-17 20:00,2025-01-17 22:01,America/New_York,America/New_York,MIA,AWAY,Miami,,,Basketball-Reference schedule; LOG=2:01; arena=Kaseya Center
+DEN,DEN_071,TDP,2025-01-18 21:30,2025-01-19 00:00,America/New_York,America/New_York,,,,Miami,Orlando,inferred travel from Basketball-Reference schedule before game vs ORL
+DEN,DEN_072,GDP,2025-01-19 18:00,2025-01-19 20:13,America/New_York,America/New_York,ORL,AWAY,Orlando,,,Basketball-Reference schedule; LOG=2:13; arena=Kia Center
+DEN,DEN_073,TDP,2025-01-20 23:30,2025-01-21 02:00,America/New_York,America/Denver,,,,Orlando,Denver,inferred travel from Basketball-Reference schedule before game vs PHI
+DEN,DEN_074,GDP,2025-01-21 20:00,2025-01-21 22:12,America/Denver,America/Denver,PHI,HOME,Denver,,,Basketball-Reference schedule; LOG=2:12; arena=Ball Arena
+DEN,DEN_075,GDP,2025-01-23 19:00,2025-01-23 21:12,America/Denver,America/Denver,SAC,HOME,Denver,,,Basketball-Reference schedule; LOG=2:12; arena=Ball Arena
+DEN,DEN_076,TDP,2025-01-24 15:30,2025-01-24 20:00,America/Denver,America/Chicago,,,,Denver,Minneapolis,inferred travel from Basketball-Reference schedule before game vs MIN
+DEN,DEN_077,GDP,2025-01-25 14:00,2025-01-25 16:10,America/Chicago,America/Chicago,MIN,AWAY,Minneapolis,,,Basketball-Reference schedule; LOG=2:10; arena=Target Center
+DEN,DEN_078,TDP,2025-01-26 22:30,2025-01-27 01:00,America/Chicago,America/Chicago,,,,Minneapolis,Chicago,inferred travel from Basketball-Reference schedule before game vs CHI
+DEN,DEN_079,GDP,2025-01-27 19:00,2025-01-27 20:59,America/Chicago,America/Chicago,CHI,AWAY,Chicago,,,Basketball-Reference schedule; LOG=1:59; arena=United Center
+DEN,DEN_080,TDP,2025-01-28 21:00,2025-01-29 01:30,America/Chicago,America/New_York,,,,Chicago,New York,inferred travel from Basketball-Reference schedule before game vs NYK
+DEN,DEN_081,GDP,2025-01-29 19:30,2025-01-29 21:50,America/New_York,America/New_York,NYK,AWAY,New York,,,Basketball-Reference schedule; LOG=2:20; arena=Madison Square Garden (IV)
+DEN,DEN_082,TDP,2025-01-30 23:00,2025-01-31 01:30,America/New_York,America/New_York,,,,New York,Philadelphia,inferred travel from Basketball-Reference schedule before game vs PHI
+DEN,DEN_083,GDP,2025-01-31 19:30,2025-01-31 21:49,America/New_York,America/New_York,PHI,AWAY,Philadelphia,,,Basketball-Reference schedule; LOG=2:19; arena=Wells Fargo Center
+DEN,DEN_084,TDP,2025-01-31 23:49,2025-02-01 02:19,America/New_York,America/New_York,,,,Philadelphia,Charlotte,inferred travel from Basketball-Reference schedule before game vs CHA
+DEN,DEN_085,GDP,2025-02-01 19:00,2025-02-01 21:10,America/New_York,America/New_York,CHA,AWAY,Charlotte,,,Basketball-Reference schedule; LOG=2:10; arena=Spectrum Center
+DEN,DEN_086,TDP,2025-02-02 22:30,2025-02-03 01:00,America/New_York,America/Denver,,,,Charlotte,Denver,inferred travel from Basketball-Reference schedule before game vs NOP
+DEN,DEN_087,GDP,2025-02-03 19:00,2025-02-03 21:09,America/Denver,America/Denver,NOP,HOME,Denver,,,Basketball-Reference schedule; LOG=2:09; arena=Ball Arena
+DEN,DEN_088,GDP,2025-02-05 19:00,2025-02-05 21:06,America/Denver,America/Denver,NOP,HOME,Denver,,,Basketball-Reference schedule; LOG=2:06; arena=Ball Arena
+DEN,DEN_089,GDP,2025-02-06 19:00,2025-02-06 21:09,America/Denver,America/Denver,ORL,HOME,Denver,,,Basketball-Reference schedule; LOG=2:09; arena=Ball Arena
+DEN,DEN_090,TDP,2025-02-07 22:30,2025-02-08 01:00,America/Denver,America/Phoenix,,,,Denver,Phoenix,inferred travel from Basketball-Reference schedule before game vs PHX
+DEN,DEN_091,GDP,2025-02-08 19:00,2025-02-08 21:04,America/Phoenix,America/Phoenix,PHX,AWAY,Phoenix,,,Basketball-Reference schedule; LOG=2:04; arena=Footprint Center
+DEN,DEN_092,TDP,2025-02-09 22:30,2025-02-10 01:00,America/Phoenix,America/Denver,,,,Phoenix,Denver,inferred travel from Basketball-Reference schedule before game vs POR
+DEN,DEN_093,GDP,2025-02-10 19:00,2025-02-10 21:10,America/Denver,America/Denver,POR,HOME,Denver,,,Basketball-Reference schedule; LOG=2:10; arena=Ball Arena
+DEN,DEN_094,GDP,2025-02-12 19:00,2025-02-12 21:13,America/Denver,America/Denver,POR,HOME,Denver,,,Basketball-Reference schedule; LOG=2:13; arena=Ball Arena
+DEN,DEN_095,GDP,2025-02-20 19:00,2025-02-20 20:58,America/Denver,America/Denver,CHA,HOME,Denver,,,Basketball-Reference schedule; LOG=1:58; arena=Ball Arena
+DEN,DEN_096,GDP,2025-02-22 18:30,2025-02-22 20:54,America/Denver,America/Denver,LAL,HOME,Denver,,,Basketball-Reference schedule; LOG=2:24; arena=Ball Arena
+DEN,DEN_097,TDP,2025-02-23 18:30,2025-02-24 01:00,America/Denver,America/Indiana/Indianapolis,,,,Denver,Indianapolis,inferred travel from Basketball-Reference schedule before game vs IND
+DEN,DEN_098,GDP,2025-02-24 19:00,2025-02-24 21:09,America/Indiana/Indianapolis,America/Indiana/Indianapolis,IND,AWAY,Indianapolis,,,Basketball-Reference schedule; LOG=2:09; arena=Gainbridge Fieldhouse
+DEN,DEN_099,TDP,2025-02-26 22:30,2025-02-27 01:00,America/Indiana/Indianapolis,America/Chicago,,,,Indianapolis,Milwaukee,inferred travel from Basketball-Reference schedule before game vs MIL
+DEN,DEN_100,GDP,2025-02-27 19:00,2025-02-27 21:15,America/Chicago,America/Chicago,MIL,AWAY,Milwaukee,,,Basketball-Reference schedule; LOG=2:15; arena=Fiserv Forum
+DEN,DEN_101,TDP,2025-02-27 23:15,2025-02-28 03:45,America/Chicago,America/New_York,,,,Milwaukee,Detroit,inferred travel from Basketball-Reference schedule before game vs DET
+DEN,DEN_102,GDP,2025-02-28 19:00,2025-02-28 21:14,America/New_York,America/New_York,DET,AWAY,Detroit,,,Basketball-Reference schedule; LOG=2:14; arena=Little Caesars Arena
+DEN,DEN_103,TDP,2025-03-01 16:30,2025-03-01 19:00,America/New_York,America/New_York,,,,Detroit,Boston,inferred travel from Basketball-Reference schedule before game vs BOS
+DEN,DEN_104,GDP,2025-03-02 13:00,2025-03-02 15:18,America/New_York,America/New_York,BOS,AWAY,Boston,,,Basketball-Reference schedule; LOG=2:18; arena=TD Garden
+DEN,DEN_105,TDP,2025-03-04 22:30,2025-03-05 01:00,America/New_York,America/Denver,,,,Boston,Denver,inferred travel from Basketball-Reference schedule before game vs SAC
+DEN,DEN_106,GDP,2025-03-05 19:00,2025-03-05 21:18,America/Denver,America/Denver,SAC,HOME,Denver,,,Basketball-Reference schedule; LOG=2:18; arena=Ball Arena
+DEN,DEN_107,GDP,2025-03-07 20:00,2025-03-07 22:34,America/Denver,America/Denver,PHX,HOME,Denver,,,Basketball-Reference schedule; LOG=2:34; arena=Ball Arena; notes=OT
+DEN,DEN_108,TDP,2025-03-08 12:30,2025-03-08 17:00,America/Denver,America/Chicago,,,,Denver,Oklahoma City,inferred travel from Basketball-Reference schedule before game vs OKC
+DEN,DEN_109,GDP,2025-03-09 12:00,2025-03-09 14:17,America/Chicago,America/Chicago,OKC,AWAY,Oklahoma City,,,Basketball-Reference schedule; LOG=2:17; arena=Paycom Center
+DEN,DEN_110,GDP,2025-03-10 19:00,2025-03-10 21:09,America/Chicago,America/Chicago,OKC,AWAY,Oklahoma City,,,Basketball-Reference schedule; LOG=2:09; arena=Paycom Center
+DEN,DEN_111,TDP,2025-03-11 23:30,2025-03-12 02:00,America/Chicago,America/Denver,,,,Oklahoma City,Denver,inferred travel from Basketball-Reference schedule before game vs MIN
+DEN,DEN_112,GDP,2025-03-12 20:00,2025-03-12 22:12,America/Denver,America/Denver,MIN,HOME,Denver,,,Basketball-Reference schedule; LOG=2:12; arena=Ball Arena
+DEN,DEN_113,GDP,2025-03-14 19:30,2025-03-14 21:48,America/Denver,America/Denver,LAL,HOME,Denver,,,Basketball-Reference schedule; LOG=2:18; arena=Ball Arena
+DEN,DEN_114,GDP,2025-03-15 19:00,2025-03-15 21:12,America/Denver,America/Denver,WAS,HOME,Denver,,,Basketball-Reference schedule; LOG=2:12; arena=Ball Arena
+DEN,DEN_115,TDP,2025-03-16 22:30,2025-03-17 01:00,America/Denver,America/Los_Angeles,,,,Denver,San Francisco,inferred travel from Basketball-Reference schedule before game vs GSW
+DEN,DEN_116,GDP,2025-03-17 19:00,2025-03-17 21:30,America/Los_Angeles,America/Los_Angeles,GSW,AWAY,San Francisco,,,Basketball-Reference schedule; LOG=2:30; arena=Chase Center
+DEN,DEN_117,TDP,2025-03-18 22:30,2025-03-19 01:00,America/Los_Angeles,America/Los_Angeles,,,,San Francisco,Los Angeles,inferred travel from Basketball-Reference schedule before game vs LAL
+DEN,DEN_118,GDP,2025-03-19 19:00,2025-03-19 21:15,America/Los_Angeles,America/Los_Angeles,LAL,AWAY,Los Angeles,,,Basketball-Reference schedule; LOG=2:15; arena=Crypto.com Arena
+DEN,DEN_119,TDP,2025-03-20 22:30,2025-03-21 01:00,America/Los_Angeles,America/Los_Angeles,,,,Los Angeles,Portland,inferred travel from Basketball-Reference schedule before game vs POR
+DEN,DEN_120,GDP,2025-03-21 19:00,2025-03-21 21:16,America/Los_Angeles,America/Los_Angeles,POR,AWAY,Portland,,,Basketball-Reference schedule; LOG=2:16; arena=Moda Center
+DEN,DEN_121,TDP,2025-03-22 17:30,2025-03-23 00:00,America/Los_Angeles,America/Chicago,,,,Portland,Houston,inferred travel from Basketball-Reference schedule before game vs HOU
+DEN,DEN_122,GDP,2025-03-23 18:00,2025-03-23 20:33,America/Chicago,America/Chicago,HOU,AWAY,Houston,,,Basketball-Reference schedule; LOG=2:33; arena=Toyota Center
+DEN,DEN_123,TDP,2025-03-23 22:33,2025-03-24 01:03,America/Chicago,America/Denver,,,,Houston,Denver,inferred travel from Basketball-Reference schedule before game vs CHI
+DEN,DEN_124,GDP,2025-03-24 19:00,2025-03-24 21:12,America/Denver,America/Denver,CHI,HOME,Denver,,,Basketball-Reference schedule; LOG=2:12; arena=Ball Arena
+DEN,DEN_125,GDP,2025-03-26 19:00,2025-03-26 21:04,America/Denver,America/Denver,MIL,HOME,Denver,,,Basketball-Reference schedule; LOG=2:04; arena=Ball Arena
+DEN,DEN_126,GDP,2025-03-28 19:00,2025-03-28 21:11,America/Denver,America/Denver,UTA,HOME,Denver,,,Basketball-Reference schedule; LOG=2:11; arena=Ball Arena
+DEN,DEN_127,GDP,2025-04-01 20:00,2025-04-01 23:09,America/Denver,America/Denver,MIN,HOME,Denver,,,Basketball-Reference schedule; LOG=3:09; arena=Ball Arena; notes=2OT
+DEN,DEN_128,GDP,2025-04-02 19:00,2025-04-02 21:07,America/Denver,America/Denver,SAS,HOME,Denver,,,Basketball-Reference schedule; LOG=2:07; arena=Ball Arena
+DEN,DEN_129,TDP,2025-04-03 22:30,2025-04-04 01:00,America/Denver,America/Los_Angeles,,,,Denver,San Francisco,inferred travel from Basketball-Reference schedule before game vs GSW
+DEN,DEN_130,GDP,2025-04-04 19:00,2025-04-04 21:08,America/Los_Angeles,America/Los_Angeles,GSW,AWAY,San Francisco,,,Basketball-Reference schedule; LOG=2:08; arena=Chase Center
+DEN,DEN_131,TDP,2025-04-05 19:30,2025-04-06 00:00,America/Los_Angeles,America/Denver,,,,San Francisco,Denver,inferred travel from Basketball-Reference schedule before game vs IND
+DEN,DEN_132,GDP,2025-04-06 18:00,2025-04-06 20:16,America/Denver,America/Denver,IND,HOME,Denver,,,Basketball-Reference schedule; LOG=2:16; arena=Ball Arena
+DEN,DEN_133,TDP,2025-04-08 22:30,2025-04-09 01:00,America/Denver,America/Los_Angeles,,,,Denver,Sacramento,inferred travel from Basketball-Reference schedule before game vs SAC
+DEN,DEN_134,GDP,2025-04-09 19:00,2025-04-09 21:22,America/Los_Angeles,America/Los_Angeles,SAC,AWAY,Sacramento,,,Basketball-Reference schedule; LOG=2:22; arena=Golden 1 Center
+DEN,DEN_135,TDP,2025-04-10 20:30,2025-04-11 01:00,America/Los_Angeles,America/Denver,,,,Sacramento,Denver,inferred travel from Basketball-Reference schedule before game vs MEM
+DEN,DEN_136,GDP,2025-04-11 19:00,2025-04-11 21:11,America/Denver,America/Denver,MEM,HOME,Denver,,,Basketball-Reference schedule; LOG=2:11; arena=Ball Arena
+DEN,DEN_137,TDP,2025-04-12 16:00,2025-04-12 20:30,America/Denver,America/Chicago,,,,Denver,Houston,inferred travel from Basketball-Reference schedule before game vs HOU
+DEN,DEN_138,GDP,2025-04-13 14:30,2025-04-13 16:36,America/Chicago,America/Chicago,HOU,AWAY,Houston,,,Basketball-Reference schedule; LOG=2:06; arena=Toyota Center
